@@ -1,65 +1,5 @@
 [
   {
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaWdyUWhPQnRiR210eElwazFOZ2pyWWgxN2FWX09VU0ZSZUpFcVlweFllV2E4aF9CcXpwQkhybkVzMjkwdTBOY3JTRFBXdlZBOXVvU2l5cjBKX1Znel9XR2JJb0gwbVlQOV9TenpJUkY2ZG1YcXEtRWdNWTQ0MDJTM3pQdnRHSkE0WXlWQjA5Y2JXQkpUN2hoSkkyTXhrTE1FdnUyblFjWDdqWHZTMGM1LVU4V2oxZnpqZzBj",
-    "title": "Moscow Accepts European Ingress into US-Brokered Ukraine Peace Framework",
-    "topic_slug": "us-russia-europe-peace-talks-framework",
-    "timestamp": "2026-11-13T06:03:27.896Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/cqdj1ellpd70o",
-    "title": "FBI Unmasks $400M 'FaceStealer' Campaign Using Real-Time Generative Video Clones",
-    "topic_slug": "fbi-north-korea-facestealer-deepfake-hack",
-    "timestamp": "2026-11-13T06:03:27.896Z"
-  },
-  {
-    "url": "https://arstechnica.com/google/2026/11/google-rolls-out-gemini-4-hydrogen-finally-replacing-3-8-flash/",
-    "title": "Google Releases Gemini 4 Hydrogen, Slashing Inference Latency by 40% for Edge Devices",
-    "topic_slug": "google-gemini-4-hydrogen-deployment",
-    "timestamp": "2026-11-13T06:03:27.896Z"
-  },
-  {
-    "url": "https://arstechnica.com/ai/2026/11/faa-expands-ai-advice-to-manage-air-traffic-congestion-across-entire-us-airspace/",
-    "title": "FAA Expands Predictive AI Routing to Entire US Airspace to Counter Terminal Congestion",
-    "topic_slug": "faa-nationwide-ai-air-traffic-management",
-    "timestamp": "2026-11-13T06:03:27.896Z"
-  },
-  {
-    "url": "https://thefinancialexpress.com.bd/economy/bangladesh/central-bank-tightens-fx-dealing-guidelines",
-    "title": "Bangladesh Bank Enforces Automated Real-Time FX Matching to Compress Parallel Currency Spread",
-    "topic_slug": "bangladesh-bank-interbank-fx-crawling-peg-reform",
-    "timestamp": "2026-11-13T06:03:27.896Z"
-  },
-  {
-    "url": "https://www.tbsnews.net/economy/nbr-makes-online-tax-returns-mandatory-all-corporate-employees",
-    "title": "NBR Gazettes Compulsory Digital e-Return Submission for Salaried Professionals and Corporate TINs",
-    "topic_slug": "nbr-mandatory-digital-ereturn-gazette",
-    "timestamp": "2026-11-13T06:03:27.896Z"
-  },
-  {
-    "url": "https://www.thedailystar.net/business/economy/news/power-division-approves-dynamic-energy-pricing-framework",
-    "title": "Power Division Introduces Quarterly Dynamic Tariff Formula Linked to Global LNG Prices",
-    "topic_slug": "bpdb-quarterly-dynamic-fuel-tariff-formula",
-    "timestamp": "2026-11-13T06:03:27.896Z"
-  },
-  {
-    "url": "https://vsrp.kaust.edu.sa/",
-    "title": "KAUST Visiting Student Research Program (VSRP) 2027: Fully-Funded Global Engineering Labs",
-    "topic_slug": "kaust-vsrp-undergraduate-research-internship-2027",
-    "timestamp": "2026-11-13T06:03:27.896Z"
-  },
-  {
-    "url": "https://www.mitacs.ca/our-programs/globalink-research-internship-students/",
-    "title": "Mitacs Globalink Research Internship (GRI) Canada 2027: 12-Week Undergrad Placement",
-    "topic_slug": "mitacs-globalink-research-internship-canada-2027",
-    "timestamp": "2026-11-13T06:03:27.896Z"
-  },
-  {
-    "url": "https://idea.gov.bd/",
-    "title": "iDEA Project & Startup Bangladesh: BDT 10–50 Lakh Equity-Free Pre-Seed Capital Call",
-    "topic_slug": "bangladesh-startup-bangladesh-idea-seed-grant-2027",
-    "timestamp": "2026-11-13T06:03:27.896Z"
-  },
-  {
     "url": "https://www.bbc.co.uk/news/articles/cmdx1vpprk9vo",
     "title": "Nvidia Fallout Intensifies Over Singapore Smuggling Nexus and Alleged Espionage Network",
     "topic_slug": "nvidia-megaspeed-export-control-fallout",
@@ -418,5 +358,65 @@
     "title": "BTRC Telecom & Cyber Innovation Research Grant 2027: Funding for Domestic Wireless and AI R&D",
     "topic_slug": "opp-btrc-telecom-ai-research-grant-2027",
     "timestamp": "2026-11-26T21:15:43.507Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
+    "title": "OpenAI Counter-Sues Apple Over Alleged Frontier AI Model IP Theft and Staff Poaching",
+    "topic_slug": "openai-countersues-apple-frontier-trade-secrets-talent-war",
+    "timestamp": "2026-11-28T19:48:53.137Z"
+  },
+  {
+    "url": "https://www.bb.org.bd",
+    "title": "Bangladesh Bank Imposes Strict Single-Borrower Caps and Forensic Audits Across 10 Commercial Banks",
+    "topic_slug": "bangladesh-bank-forex-single-borrower-bank-audit-2026",
+    "timestamp": "2026-11-28T19:48:53.137Z"
+  },
+  {
+    "url": "https://www.ft.com",
+    "title": "Coordinated Cyber Offensives Disrupt UK Department for Work & Pensions and European Public Systems",
+    "topic_slug": "coordinated-cyberattacks-uk-dwp-european-infrastructure",
+    "timestamp": "2026-11-28T19:48:53.137Z"
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
+    "title": "Intel Pressured to Concede Federal Equity Stake to Finalize $8.5 Billion CHIPS Act Outlays",
+    "topic_slug": "intel-chips-act-federal-equity-subsidies-restructuring",
+    "timestamp": "2026-11-28T19:48:53.137Z"
+  },
+  {
+    "url": "https://www.tbsnews.net",
+    "title": "Energy Division & BERC Finalize Dynamic Formula for Industrial Fuel and Domestic LPG Prices",
+    "topic_slug": "bangladesh-berc-dynamic-fuel-pricing-lpg-subsidies-2026",
+    "timestamp": "2026-11-28T19:48:53.137Z"
+  },
+  {
+    "url": "https://dpp.gov.bd/bgpress",
+    "title": "Ministry of Public Administration Gazettes Overhauled Civil Service Recruitment & Viva Framework",
+    "topic_slug": "bangladesh-bcs-recruitment-quota-transparency-gazette-2026",
+    "timestamp": "2026-11-28T19:48:53.137Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno",
+    "title": "UN Arbitration Rejects Argentina's Petition to Block Falklands Offshore Oil Exploration",
+    "topic_slug": "un-falklands-oil-drilling-argentina-dismissal",
+    "timestamp": "2026-11-28T19:48:53.137Z"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
+    "title": "MIT Technology Review Opens Nominations for Global 'Innovators Under 35' (TR35) 2027 Class",
+    "topic_slug": "opp-mit-technology-review-innovators-under-35-2027",
+    "timestamp": "2026-11-28T19:48:53.137Z"
+  },
+  {
+    "url": "https://www.daad.de/en/study-and-research-in-germany/scholarships/",
+    "title": "DAAD EPOS Postgraduate Scholarships Open for Engineering & Development Master's in Germany (2027/28)",
+    "topic_slug": "opp-daad-epos-germany-engineering-scholarships-2027",
+    "timestamp": "2026-11-28T19:48:53.137Z"
+  },
+  {
+    "url": "https://mtt.org/students/",
+    "title": "IEEE MTT-S Undergraduate Research Scholarship 2027: $1,500 Grant + IMS Conference Travel Funding",
+    "topic_slug": "opp-ieee-mtts-undergraduate-research-fellowship-2027",
+    "timestamp": "2026-11-28T19:48:53.137Z"
   }
 ]
