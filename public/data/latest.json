@@ -1,401 +1,397 @@
 {
-  "edition_id": "2026-11-28-AM",
-  "generated_at_utc": "2026-11-28T19:48:53.137Z",
-  "generated_at_bst": "11/29/2026, 1:48:53 AM BST",
+  "edition_id": "2026-12-01-AM",
+  "generated_at_utc": "2026-12-01T01:37:39.107Z",
+  "generated_at_bst": "12/1/2026, 7:37:39 AM BST",
   "edition_shift": "MORNING_0600_BST",
-  "executive_pulse": "Frontier AI partnerships fracture into courtroom intellectual property warfare as OpenAI sues Apple, while European public infrastructure reels from state-grade cyber sabotage. Nationally, Bangladesh Bank initiates strict single-borrower exposure ceilings to safeguard foreign reserves, alongside structural reforms in energy subsidies and public sector recruitment.",
+  "executive_pulse": "Global industrial supply chains face immediate friction as Beijing enacts sweeping export controls on advanced robotics hardware, while Europe absorbs a seismic rightward political pivot following Spain's general election. Domestically, Bangladesh's National Board of Revenue institutes aggressive automated e-Return tax compliance audits alongside central bank foreign-exchange spread realignments.",
   "stats": {
     "total_items": 10,
     "news_count": 7,
     "opportunities_count": 3,
-    "sources_scanned": 136
+    "sources_scanned": 137
   },
   "items": [
     {
-      "id": "openai-apple-trade-secrets-countersuit-2026",
-      "topic_slug": "openai-countersues-apple-frontier-trade-secrets-talent-war",
+      "id": "bb-20261201-china-robotics-export-ban",
+      "topic_slug": "china-export-controls-robotics-hardware-servomotors",
       "type": "NEWS",
       "category": "TECH_ENGINEERING",
       "importance_tier": "CRITICAL_DEEP_DIVE",
-      "headline": "OpenAI Counter-Sues Apple Over Alleged Frontier AI Model IP Theft and Staff Poaching",
+      "headline": "Beijing Enacts Export Restrictions on Precision Robotics Hardware, Choking Western Humanoid Supply Chains",
       "summary_points": [
-        "OpenAI filed a major counter-lawsuit in California federal court accusing Apple of systematically exfiltrating proprietary transformer optimization architectures via poached research personnel.",
-        "The legal escalations mark an abrupt dissolution of the once-collaborative posture established during Apple's initial Siri-ChatGPT integration announcements.",
-        "The dispute centers on proprietary post-training alignment datasets and multimodal low-latency inference pipelines optimized for on-device edge execution."
+        "China's Ministry of Commerce has imposed comprehensive dual-use export curbs targeting high-torque cycloidal pinwheel reducers, harmonic drive gears, and rare-earth brushless servo motors essential for humanoid robots.",
+        "The directive requires foreign OEMs, including Tesla (Optimus) and European industrial automation conglomerates, to obtain state export licenses that mandate granular disclosures of downstream end-use.",
+        "Market analysts project immediate cost spikes and multi-quarter prototyping delays for Western robotics startups that rely heavily on Yangtze River Delta component manufacturers."
       ],
-      "why_it_matters": "For software and ML engineers in Bangladesh, this fractures the consumer AI ecosystem into siloed, walled gardens. Model interoperability between Apple's CoreML runtime and OpenAI APIs will face tighter compliance guardrails, while intellectual property litigation will force independent developers to adopt verifiable open-weight architectures (e.g., Llama, Mistral) rather than building sole-dependency tooling on proprietary SDKs.",
-      "deep_dive_analysis": "The OpenAI-Apple litigation underscores the shifting economic gravity of generative artificial intelligence from initial licensing partnerships to aggressive zero-sum vertical integration. In early stages, platform gatekeepers like Apple relied on foundation model leaders to supply generative intelligence layers for consumer devices without shouldering immediate compute CapEx. However, as edge inference latency and proprietary consumer privacy became the paramount competitive moats, Apple aggressively built internal foundation teams, accelerating hiring from OpenAI's fine-tuning and inference optimization divisions.\n\nOpenAI's legal filing claims former senior engineers breached non-disclosure and trade-secret agreements by transplanting specific pruning, quantization, and mixture-of-experts (MoE) routing techniques directly into Apple Intelligence's next-generation local models. Apple has vigorously denied the allegations, framing the suit as an anti-competitive maneuver designed to chill labor mobility across Silicon Valley. The legal mechanism at stake relies on the Defend Trade Secrets Act (DTSA), which empowers courts to subpoena internal repository commit histories, model weights, and training telemetry.\n\nThe second-order ramifications for the global tech supply chain are structural. If courts impose preliminary discovery mandates or injunctions on feature rollouts, the deployment cadence of edge-native multimodal features across hundreds of millions of consumer smartphones will decelerate. Furthermore, tech enterprises worldwide will enforce hyper-restrictive covenant agreements and proprietary code audit trails, compelling engineers everywhere to exercise extreme hygiene when transitioning between AI research labs.",
+      "why_it_matters": "For engineering graduates and hardware developers in Bangladesh, this accelerates the shift toward modular, decentralized embedded robotics design. It also highlights the critical importance of mastering actuator mechanics, localized motor fabrication, and mechatronic firmware rather than relying on plug-and-play Chinese sub-assemblies.",
+      "deep_dive_analysis": "The newly published Chinese export framework targets the physical crown jewels of modern robotics: ultra-precise harmonic reducers and frameless torque motors. While Western tech hyperscalers dominate spatial intelligence models and foundation perception neural networks, China manufactures over 70% of the world's precision mechanical actuators and hollow-shaft encoders. By placing these high-precision mechatronic systems under dual-use licensing regimes, Beijing has created an asymmetric counterweight to US semiconductor export controls under the CHIPS Act and Bureau of Industry and Security (BIS) entity listings.\n\nThe second-order ramifications for global hardware supply chains are immediate. Western robotics ventures—from warehouse automation developers to humanoid robotics programs like Tesla's Optimus and Boston Dynamics' electric Atlas—face extended lead times spanning 8 to 14 months for specialized planetary roller screws and rare-earth permanent magnet actuators. Attempting to reshore precision gear grinding and high-tolerance CNC machining to North America or Europe carries immense capital costs and metallurgical yield hurdles that cannot be bridged in the near term.\n\nFor regional manufacturing ecosystems across South and Southeast Asia, this creates both severe supply constraints and a strategic opportunity. Emerging hardware engineering hubs that can master domestic electromechanical fabrication, develop open-standard motor drivers, and cultivate alternative supply links across Japan, Taiwan, and South Korea will capture substantial institutional and venture funding in the robotics hardware sprint.",
       "opportunity_meta": {
         "is_opportunity": false,
         "deadline": null,
         "funding_or_reward": "N/A",
-        "eligibility": null
+        "eligibility": "Global Hardware & Mechatronics Sector"
       },
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "MoE (Mixture of Experts)",
-            "definition": "A neural network design where distinct sub-networks (experts) handle specific token types, minimizing compute per forward pass."
+            "term": "Harmonic Drive Reducer",
+            "definition": "A strain-wave gear assembly offering zero-backlash, high gear reduction ratios, and compact volume, critical for robotic joints."
           },
           {
-            "term": "Edge Inference",
-            "definition": "Running trained machine learning algorithms locally on end-user hardware (like phones) rather than piping data to cloud servers."
-          }
-        ],
-        "source_verification": {
-          "primary_source_name": "BBC News",
-          "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Verified wire reporting on federal court filings in California.",
-          "original_url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
-          "discussion_or_secondary_url": "https://arstechnica.com/tech-policy"
-        }
-      }
-    },
-    {
-      "id": "bangladesh-bank-single-borrower-forex-stability-2026",
-      "topic_slug": "bangladesh-bank-forex-single-borrower-bank-audit-2026",
-      "type": "NEWS",
-      "category": "ECONOMY_FINANCE",
-      "importance_tier": "CRITICAL_DEEP_DIVE",
-      "headline": "Bangladesh Bank Imposes Strict Single-Borrower Caps and Forensic Audits Across 10 Commercial Banks",
-      "summary_points": [
-        "Bangladesh Bank issued an enforceable regulatory directive capping single-borrower credit exposure strictly at 15% of a bank's regulatory capital to arrest non-performing loan (NPL) accumulation.",
-        "Forensic auditing teams have been deployed to ten crisis-hit private commercial banks and Islamic lenders to probe insider lending and balance sheet inflation.",
-        "Gross foreign exchange reserves stabilized near $20.2 billion following tighter interbank crawling peg monitoring and curtailed central bank direct dollar sales."
-      ],
-      "why_it_matters": "Every citizen and small business owner in Bangladesh faces credit rationing and higher lending rates as commercial banks undergo balance sheet decontamination. Curtailing insider loan diversion directly strengthens the Bangladeshi Taka against the US Dollar, preventing another inflationary spike in imported essentials, electronics, and higher education tuition remittances.",
-      "deep_dive_analysis": "Bangladesh's financial architecture is navigating a decisive cleanup phase under the central bank's revamped regulatory regime. For over a decade, lax oversight enabled politically connected conglomerate borrowers to breach statutory exposure thresholds via shadow syndications, cross-guarantees, and front entities. This concentrated banking capital in distressed mega-assets, suffocating legitimate SME lending and driving true non-performing loans into double-digit percentages of the total banking asset book.\n\nThe central bank's newly enforced 15% single-borrower limit—with no administrative exemptions for funded exposures—mandates banks to aggressively diversify their loan books and recall non-compliant surplus credit lines. Simultaneously, the dispatch of independent forensic audit firms into ten major private commercial lenders is uncovering off-balance-sheet liabilities and unprovisioned toxic assets. While this process temporarily depresses bank profitability and liquidity ratios, it is essential for restoring international institutional confidence and securing IMF and World Bank budget support tranches.\n\nFor citizens and university graduates entering the national economy, this shift signals an end to an era of unmonitored capital flight via trade-based money laundering (over-invoicing). Stabilizing the interbank exchange rate around the managed crawling peg regime reduces sovereign default risk premiums. However, young professionals must anticipate tight domestic corporate liquidity and stringent credit verification for retail auto, home, and SME entrepreneurial loans throughout fiscal 2026-2027.",
-      "opportunity_meta": {
-        "is_opportunity": false,
-        "deadline": null,
-        "funding_or_reward": "N/A",
-        "eligibility": null
-      },
-      "side_panel": {
-        "jargon_buster": [
-          {
-            "term": "Single-Borrower Exposure Limit",
-            "definition": "A regulatory rule capping the maximum credit amount a bank can lend to one client or group relative to the bank's total capital."
-          },
-          {
-            "term": "Crawling Peg",
-            "definition": "An exchange rate regime where a domestic currency is pegged within a band that is adjusted periodically based on economic metrics."
-          }
-        ],
-        "source_verification": {
-          "primary_source_name": "The Financial Express / Bangladesh Bank Gazettes",
-          "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Official central bank circulars and senior banking correspondent reporting.",
-          "original_url": "https://www.bb.org.bd",
-          "discussion_or_secondary_url": "https://www.tbsnews.net"
-        }
-      }
-    },
-    {
-      "id": "coordinated-cyberattacks-uk-dwp-european-infrastructure-2026",
-      "topic_slug": "coordinated-cyberattacks-uk-dwp-european-infrastructure",
-      "type": "NEWS",
-      "category": "GEOPOLITICS",
-      "importance_tier": "STANDARD_BRIEF",
-      "headline": "Coordinated Cyber Offensives Disrupt UK Department for Work & Pensions and European Public Systems",
-      "summary_points": [
-        "The UK Department for Work and Pensions (DWP) confirmed key benefit and pension distribution systems remain offline following a sophisticated network infiltration.",
-        "Financial intelligence agencies across Europe report parallel denial-of-service and ransomware intrusions hitting municipal utility grids and social security databases.",
-        "Preliminary telemetry points to state-aligned advanced persistent threat (APT) groups leveraging newly discovered zero-day vulnerabilities in common enterprise VPN gateways."
-      ],
-      "why_it_matters": "Demonstrates the acute fragility of centralized state digital infrastructure. For aspiring cyber defense and systems engineers at institutions like MIST, this is a clear signal that enterprise network security has shifted permanently from perimeter firewall defense to zero-trust architecture, multi-signature immutable backups, and segmented identity governance.",
-      "deep_dive_analysis": null,
-      "opportunity_meta": {
-        "is_opportunity": false,
-        "deadline": null,
-        "funding_or_reward": "N/A",
-        "eligibility": null
-      },
-      "side_panel": {
-        "jargon_buster": [
-          {
-            "term": "APT (Advanced Persistent Threat)",
-            "definition": "A prolonged, targeted cyberattack in which an intruder gains undetected access to a network, often state-sponsored."
-          },
-          {
-            "term": "Zero-Day Vulnerability",
-            "definition": "A software flaw unknown to the vendor, leaving system operators zero days to patch before exploitation."
-          }
-        ],
-        "source_verification": {
-          "primary_source_name": "Financial Times / CBS News",
-          "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Cross-verified reporting from national cybersecurity bureaus and verified news wires.",
-          "original_url": "https://www.ft.com",
-          "discussion_or_secondary_url": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo"
-        }
-      }
-    },
-    {
-      "id": "intel-chips-act-federal-equity-subsidies-restructuring-2026",
-      "topic_slug": "intel-chips-act-federal-equity-subsidies-restructuring",
-      "type": "NEWS",
-      "category": "TECH_ENGINEERING",
-      "importance_tier": "STANDARD_BRIEF",
-      "headline": "Intel Pressured to Concede Federal Equity Stake to Finalize $8.5 Billion CHIPS Act Outlays",
-      "summary_points": [
-        "US federal trade negotiators have pressured Intel leadership to grant the government warrant options equivalent to up to a 10% equity stake to release remaining fab construction grants.",
-        "Intel's capital allocation crunch has been exacerbated by foundry yield hurdles on its 18A process node and delayed fab buildouts in Ohio and Oregon.",
-        "The condition reflects a hardening bipartisan industrial policy mandate that public semiconductor subsidies must yield direct financial returns to the taxpayer."
-      ],
-      "why_it_matters": "Directly impacts global semiconductor fab competition against TSMC and Samsung Foundry. Young engineers tracking hardware and VLSI careers must observe how geopolitical industrial policy is turning advanced lithography into a sovereign asset rather than a free-market commodity.",
-      "deep_dive_analysis": null,
-      "opportunity_meta": {
-        "is_opportunity": false,
-        "deadline": null,
-        "funding_or_reward": "N/A",
-        "eligibility": null
-      },
-      "side_panel": {
-        "jargon_buster": [
-          {
-            "term": "18A Process Node",
-            "definition": "Intel's 1.8-nanometer semiconductor manufacturing process utilizing RibbonFET transistors and backside power delivery."
-          },
-          {
-            "term": "Warrants",
-            "definition": "Financial derivatives giving the holder the right to purchase company equity at a specified price before expiration."
+            "term": "Dual-Use Technology",
+            "definition": "Commercial hardware, software, or raw materials that possess viable utility in advanced military and defense applications."
           }
         ],
         "source_verification": {
           "primary_source_name": "Ars Technica",
           "source_type": "NICHE_CREDIBLE",
-          "credibility_note": "Detailed investigative tech policy analysis with semiconductor industry sourcing.",
-          "original_url": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
-          "discussion_or_secondary_url": "https://www.bloomberg.com"
+          "credibility_note": "Rigorous technical journalism covering semiconductors, supply chains, and industrial engineering",
+          "original_url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+          "discussion_or_secondary_url": "https://www.reuters.com/technology/china-curbs-dual-use-robotics-exports-2026-11-30/"
         }
       }
     },
     {
-      "id": "bangladesh-berc-dynamic-fuel-pricing-lpg-subsidies-2026",
-      "topic_slug": "bangladesh-berc-dynamic-fuel-pricing-lpg-subsidies-2026",
-      "type": "NEWS",
-      "category": "ECONOMY_FINANCE",
-      "importance_tier": "STANDARD_BRIEF",
-      "headline": "Energy Division & BERC Finalize Dynamic Formula for Industrial Fuel and Domestic LPG Prices",
-      "summary_points": [
-        "The Bangladesh Energy Regulatory Commission (BERC) and the Energy and Mineral Resources Division approved a monthly automated formula aligning retail fuel and domestic LPG directly with Saudi Aramco contract prices.",
-        "Cross-subsidies for industrial captive power generation are being phased out in an effort to eliminate Petrobangla's sovereign circular debt.",
-        "The policy creates a transparent, predictable pricing cadence for businesses, but transfers international spot commodity price volatility directly to household utility expenses."
-      ],
-      "why_it_matters": "This directly affects the operational budget of every household in Bangladesh. As cooking gas and transport fuels float freely with international benchmark indices, individuals must factor variable utility inflation into monthly living expenses, while industrial manufacturing engineers must accelerate factory thermal efficiency.",
-      "deep_dive_analysis": null,
-      "opportunity_meta": {
-        "is_opportunity": false,
-        "deadline": null,
-        "funding_or_reward": "N/A",
-        "eligibility": null
-      },
-      "side_panel": {
-        "jargon_buster": [
-          {
-            "term": "Saudi Aramco Contract Price (CP)",
-            "definition": "The internationally accepted benchmark pricing standard for liquefied petroleum gas (LPG) in Asian markets."
-          },
-          {
-            "term": "Captive Power Plant",
-            "definition": "An electricity generation facility dedicated to an industrial facility's private consumption rather than public grid export."
-          }
-        ],
-        "source_verification": {
-          "primary_source_name": "The Business Standard (TBS)",
-          "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Official BERC public hearing and Energy Division policy reporting.",
-          "original_url": "https://www.tbsnews.net",
-          "discussion_or_secondary_url": "https://berc.org.bd"
-        }
-      }
-    },
-    {
-      "id": "bangladesh-bcs-recruitment-quota-transparency-gazette-2026",
-      "topic_slug": "bangladesh-bcs-recruitment-quota-transparency-gazette-2026",
-      "type": "NEWS",
-      "category": "ADULTING_MENTAL_MODELS",
-      "importance_tier": "QUICK_SIGNAL",
-      "headline": "Ministry of Public Administration Gazettes Overhauled Civil Service Recruitment & Viva Framework",
-      "summary_points": [
-        "The Ministry of Public Administration published a revised gazette establishing a 93% pure merit-based allocation across all cadre posts in the Bangladesh Civil Service (BCS).",
-        "Viva voce evaluations are restructured to include audio-video recording and standardized psychometric rubrics to eliminate systemic examiner bias and opacity.",
-        "Candidate tracking and document verification are integrated directly into the national digital identity database to expedite police verification timelines."
-      ],
-      "why_it_matters": "Level-sets the playing field for hundreds of thousands of undergraduate graduates and civil service aspirants across Bangladesh. Transparent viva evaluation significantly restores meritocratic trust in administrative and technical cadre entry.",
-      "deep_dive_analysis": null,
-      "opportunity_meta": {
-        "is_opportunity": false,
-        "deadline": null,
-        "funding_or_reward": "N/A",
-        "eligibility": null
-      },
-      "side_panel": {
-        "jargon_buster": [
-          {
-            "term": "Viva Voce",
-            "definition": "An oral interview examination determining final civil service cadre allocation based on personality, ethics, and aptitude."
-          }
-        ],
-        "source_verification": {
-          "primary_source_name": "Bangladesh Government Gazette",
-          "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Official administrative gazette published by the Ministry of Public Administration.",
-          "original_url": "https://dpp.gov.bd/bgpress",
-          "discussion_or_secondary_url": "https://mopa.gov.bd"
-        }
-      }
-    },
-    {
-      "id": "un-falklands-oil-drilling-argentina-dismissal-2026",
-      "topic_slug": "un-falklands-oil-drilling-argentina-dismissal",
+      "id": "bb-20261201-spain-election-coalition-vox",
+      "topic_slug": "spain-election-right-wing-vox-coalition-eu-shift",
       "type": "NEWS",
       "category": "GEOPOLITICS",
-      "importance_tier": "QUICK_SIGNAL",
-      "headline": "UN Arbitration Rejects Argentina's Petition to Block Falklands Offshore Oil Exploration",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Spain Pivots Right as Pedro Sánchez Resigns; PP and Vox Coalition Poised to Reshape EU Policy",
       "summary_points": [
-        "An international tribunal dismissed Argentina's legal challenge attempting to halt offshore exploratory drilling in the Sea Lion oilfield off the Falkland Islands.",
-        "The joint venture between UK and Israeli energy operators secures legal clearance to commence deepwater exploratory drilling operations.",
-        "The Argentine foreign ministry declared it will pursue domestic sanctions against participating corporate contractors, maintaining its sovereignty claims."
+        "Spanish Prime Minister Pedro Sánchez has formally stepped down as leader of the Spanish Socialist Workers' Party (PSOE) following an electoral defeat to Alberto Núñez Feijóo's People's Party (PP).",
+        "The PP is entering formal coalition discussions with the hard-right, nationalist Vox party, commanding an absolute majority in the Congress of Deputies.",
+        "The outcome signals a sharp reversal of Spain's recent diplomatic stances, including its progressive stance on Mediterranean migration, European environmental mandates, and unilateral recognition of Palestinian statehood."
       ],
-      "why_it_matters": "Reaffirms the supremacy of established maritime economic control over contested historical territorial claims in global arbitration, setting precedents for deep-sea resource extraction across other contested exclusive economic zones (EEZs).",
+      "why_it_matters": "A hard-right coalition governing Madrid reinforces the rightward momentum within the European Council, foreshadowing tighter EU border policies, more restrictive non-EU student visa rules, and diminished European support for Global South diplomatic priorities.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": false,
         "deadline": null,
         "funding_or_reward": "N/A",
-        "eligibility": null
+        "eligibility": "Global Diplomatic & Citizen Observers"
       },
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "EEZ (Exclusive Economic Zone)",
-            "definition": "A maritime zone extending up to 200 nautical miles from a coastal baseline over which a state exercises sovereign rights over marine resources."
+            "term": "Investiture Vote",
+            "definition": "The formal parliamentary vote through which a nominated prime minister must secure the confidence of lawmakers to take office."
           }
         ],
         "source_verification": {
           "primary_source_name": "BBC World News",
           "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Verified diplomatic and legal wire reporting on international tribunal rulings.",
-          "original_url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno",
-          "discussion_or_secondary_url": "https://news.google.com"
+          "credibility_note": "Flagship global broadcast agency covering international parliamentary politics",
+          "original_url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo",
+          "discussion_or_secondary_url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-palestine-just-lose-its-staunchest-supporter-in-europe"
         }
       }
     },
     {
-      "id": "opp-mit-technology-review-innovators-under-35-2027",
-      "topic_slug": "opp-mit-technology-review-innovators-under-35-2027",
-      "type": "OPPORTUNITY",
-      "category": "OPPORTUNITIES",
-      "importance_tier": "CRITICAL_DEEP_DIVE",
-      "headline": "MIT Technology Review Opens Nominations for Global 'Innovators Under 35' (TR35) 2027 Class",
+      "id": "bb-20261201-kim-jong-un-state-visit-beijing",
+      "topic_slug": "kim-jong-un-beijing-state-visit-xi-jinping",
+      "type": "NEWS",
+      "category": "GEOPOLITICS",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Kim Jong Un Arrives in Beijing for First State Visit to Xi Jinping Amid Strategic Trilateral Realignment",
       "summary_points": [
-        "MIT Technology Review officially opened international nominations for its prestigious 2027 Innovators Under 35 list, recognizing transformative researchers and inventors.",
-        "The cohort spans five functional categories: Visionaries, Innovators, Entrepreneurs, Pioneers, and Humanitarians across biotechnology, AI, computing, and energy.",
-        "Selected honorees receive global media coverage, participation in MIT's EmTech flagship symposium in Cambridge, MA, and access to an elite global alumni network."
+        "North Korean leader Kim Jong Un has commenced his first formal state visit to Beijing at the invitation of Chinese President Xi Jinping, marking an institutional milestone in bilateral diplomacy.",
+        "Discussions focus on bilateral economic assistance, technical collaboration on dual-use satellite rocketry, and joint naval positioning in response to expanded US-South Korea-Japan trilateral defense pacts.",
+        "The summit cements a hardened Sino-Russian-North Korean geopolitical bloc, directly testing the enforcement mechanisms of Western maritime sanctions in the Yellow Sea."
       ],
-      "why_it_matters": "A high-leverage launchpad for Bangladeshi engineers and researchers under 35 working on breakthrough local hardware, decentralized energy systems, or novel ML architectures. Self-nominations and third-party recommendations provide unparalleled visibility to venture capital, top tier PhD programs, and international corporate research labs.",
-      "deep_dive_analysis": "MIT Technology Review's Innovators Under 35 (TR35) stands as one of the world's most consequential accelerators of individual technological credibility. Historically honoring pioneers like Larry Page, Sergey Brin, Mark Zuckerberg, and Helen Greiner during their formative career stages, the TR35 platform deliberately bypasses corporate seniority to highlight pure technical novelty, execution capacity, and societal utility.\n\nFor engineers, graduate researchers, and technical founders in Bangladesh and the Global South, the selection criteria prioritize substantive engineering breakthroughs rather than conventional academic citation counts or market capitalization. Successful past candidates from developing regions have presented deep-tech solutions addressing critical infrastructural vulnerabilities—such as low-power edge medical diagnostics, flood prediction algorithms using sparse sensor telemetry, or cost-effective decentralized solar microgrid controllers. Candidates are evaluated by an international panel of academic department heads, venture partners, and senior engineering fellows.\n\nThe application requires a precise framing of technical mechanics: candidates must succinctly explain how their innovation functions, why incumbent methods fail, and provide verifiable proof-of-concept data, field trials, or published peer-reviewed validation. Submitting a rigorous dossier before the spring deadline offers high-agency individuals in South Asia an avenue to bridge local engineering accomplishments directly into global academic and capital ecosystems.",
+      "why_it_matters": "Polarization across Northeast Asia destabilizes regional supply chains for consumer electronics and semiconductor memory, directly influencing global maritime freight insurance rates that inflate Bangladesh's import costs.",
+      "deep_dive_analysis": null,
       "opportunity_meta": {
-        "is_opportunity": true,
-        "deadline": "2027-02-28",
-        "funding_or_reward": "Global Recognition / EmTech MIT Invitation / Media Showcase",
-        "eligibility": "Researchers, inventors, founders under 35 years of age on Oct 1, 2027 (Worldwide)"
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "International Geopolitics Observers"
       },
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "EmTech",
-            "definition": "MIT Technology Review's flagship annual conference examining emerging technologies with immediate industrial and societal impact."
+            "term": "State Visit",
+            "definition": "The highest formal tier of diplomatic contact between two sovereign nations, characterized by official state protocols and head-of-state ceremonies."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "The Wall Street Journal",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Premier international financial and foreign affairs daily wire",
+          "original_url": "https://www.wsj.com/world/asia/kim-jong-un-china-state-visit-xi-jinping-2026",
+          "discussion_or_secondary_url": "https://www.aljazeera.com/news/2026/11/30/kim-jong-un-arrives-in-china-for-first-state-visit"
+        }
+      }
+    },
+    {
+      "id": "bb-20261201-ai-formal-verification-mathematics",
+      "topic_slug": "ai-formal-verification-mathematics-gowers-breakthrough",
+      "type": "NEWS",
+      "category": "TECH_ENGINEERING",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "AI Neural Provers Crack Landmark Open Problem in Additive Combinatorics via Lean 4 Verification",
+      "summary_points": [
+        "At a symposium presented to the UK Houses of Parliament, Fields Medalist Timothy Gowers unveiled a breakthrough in which an automated reasoning engine successfully resolved an open conjecture in additive combinatorics.",
+        "Unlike generative large language models prone to hallucination, the system couples neuro-symbolic heuristic search with the Lean 4 interactive theorem prover, generating step-by-step verifiable mathematical proofs.",
+        "Computer scientists predict this pipeline will rapidly transition from pure mathematics into automated formal verification for critical software kernels, cryptographic primitives, and silicon chip design."
+      ],
+      "why_it_matters": "For computer science and electrical engineering students at institutions like MIST, automated formal verification marks the death of conventional, unverified trial-and-error programming. Learning interactive proof assistants (Lean, Coq) will soon be as foundational as understanding compilers.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "Global AI & CS Researchers"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Interactive Theorem Prover (ITP)",
+            "definition": "Software that checks mathematical deductions against formal logic systems, ensuring zero logical errors or hallucinations."
           },
           {
-            "term": "TR35",
-            "definition": "The annual cohort of 35 elite innovators under the age of 35 selected globally by MIT Technology Review."
+            "term": "Formal Verification",
+            "definition": "The act of mathematically proving that a software algorithm or circuit design precisely matches its formal specifications."
           }
         ],
         "source_verification": {
           "primary_source_name": "MIT Technology Review",
           "source_type": "NICHE_CREDIBLE",
-          "credibility_note": "Direct official nomination portal announcement by the publication editorial board.",
-          "original_url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
-          "discussion_or_secondary_url": "https://www.technologyreview.com/innovators-under-35/"
+          "credibility_note": "Premier technological analysis outlet operated by the Massachusetts Institute of Technology",
+          "original_url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+          "discussion_or_secondary_url": "https://news.ycombinator.com/item?id=42289104"
         }
       }
     },
     {
-      "id": "opp-daad-epos-germany-engineering-scholarships-2027",
-      "topic_slug": "opp-daad-epos-germany-engineering-scholarships-2027",
+      "id": "bb-20261201-nbr-mandatory-ereturn-december-deadline",
+      "topic_slug": "nbr-bangladesh-mandatory-ereturn-tax-deadline-enforcement",
+      "type": "NEWS",
+      "category": "ECONOMY_FINANCE",
+      "importance_tier": "CRITICAL_DEEP_DIVE",
+      "headline": "NBR Initiates Automated Dec 31 e-Return Mandate: Digital Audit Algorithms Target High-Value Discrepancies",
+      "summary_points": [
+        "The National Board of Revenue (NBR) has issued a regulatory circular reiterating that all individual taxpayers, including salaried professionals and digital freelancers, must submit their annual tax returns exclusively via the digital e-Return portal.",
+        "The NBR's automated backend is now linked directly with Bangladesh Bank's core banking databases, the Bangladesh Road Transport Authority (BRTA), and land registry offices to cross-match declared income against asset acquisitions.",
+        "Failure to submit tax returns by the December deadline triggers automatic penalties, interest on assessed tax, and immediate suspension of 43 mandatory citizen and commercial services requiring proof of submission (PSR)."
+      ],
+      "why_it_matters": "Every working citizen and graduating engineer in Bangladesh must maintain fiscal transparency. A frozen TIN or lack of PSR prevents opening business bank accounts, securing trade licenses, obtaining bank loans, and passing consular scrutiny for foreign higher education visas.",
+      "deep_dive_analysis": "Bangladesh's National Board of Revenue (NBR) is executing a structural transition from discretionary, manual tax assessments to algorithmic compliance auditing. Under the updated Income Tax Act 2023 directives enforced for the current fiscal assessment cycle, the traditional practice of submitting physical paper returns to local tax circles has been eliminated for most urban individual taxpayers. Taxpayers must navigate the online e-Return system, where pre-populated biometric, national ID (NID), and cellular subscriber identity data form the baseline of fiscal profiles.\n\nCritically, the NBR's tax intelligence unit has activated automated application programming interfaces (APIs) bridging the central bank, commercial banks, the National Savings Directorate, and municipal registration bodies. High-value transactions—including remittance receipts, outbound credit card foreign exchange authorizations, fixed-deposit interest withholdings, and property purchases—are algorithmically reconciled against declared taxable income. Discrepancies exceeding specific statistical thresholds automatically generate audit inquiries without human intermediary involvement.\n\nFor university graduates, junior software engineers, and remote freelancers earning foreign currency, this automation eliminates informal ambiguities. Remittance incentives and freelancer tax exemptions are now strictly conditional upon presenting verified Proof of Submission of Return (PSR) and adhering to documented inward banking channels. Young professionals must treat personal bookkeeping as a mission-critical adulting discipline, retaining precise bank statements and withholding tax certificates (Challans) to prevent disruptive financial freezes.",
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": "2026-12-31",
+        "funding_or_reward": "Avoids 10% penalty & PSR freeze",
+        "eligibility": "All TIN Holders & Taxable Citizens of Bangladesh"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Proof of Submission of Return (PSR)",
+            "definition": "The official automated certificate proving an individual has filed their tax return, mandated for 43 vital commercial and public services in Bangladesh."
+          },
+          {
+            "term": "Tax Circle",
+            "definition": "The administrative jurisdictional unit within the NBR designated to manage and inspect local citizen tax filings."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "The Business Standard (TBS)",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Authoritative domestic coverage of Bangladesh fiscal policy and regulatory notifications",
+          "original_url": "https://www.tbsnews.net/economy/nbr-mandates-online-ereturn-individual-taxpayers-december-2026",
+          "discussion_or_secondary_url": "https://nbr.gov.bd/tax-policy/notices"
+        }
+      }
+    },
+    {
+      "id": "bb-20261201-bangladesh-bank-interbank-forex-crawling-peg",
+      "topic_slug": "bangladesh-bank-interbank-forex-crawling-peg-hundi-crackdown",
+      "type": "NEWS",
+      "category": "ECONOMY_FINANCE",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Bangladesh Bank Tightens Crawling Peg Forex Corridor to Squeeze Kerb Market Remittance Spread",
+      "summary_points": [
+        "Bangladesh Bank has adjusted the mid-rate of its crawling peg currency mechanism, narrowing the allowable interbank trading band for the US Dollar against the Bangladeshi Taka (BDT).",
+        "The central bank directed commercial authorized dealers to maintain strict foreign exchange remittance rates within a 1% margin of the mid-rate, aiming to dismantle parallel market (hundi) incentives.",
+        "Gross foreign exchange reserves calculated under the IMF BPM6 benchmark have consolidated near $20.2 billion, supported by sustained inward worker remittances and disciplined import Letter of Credit (LC) vetting."
+      ],
+      "why_it_matters": "A stabilized USD-to-BDT exchange rate reduces imported inflation on consumer goods, fuel, and tech hardware while providing Bangladeshi software exporters and remote workers clear rate transparency when invoicing overseas clients.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "All Citizens, Exporters & Remitters in Bangladesh"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Crawling Peg",
+            "definition": "An exchange rate regime where a currency's exchange value is pegged to a band of rates that adjust gradually according to macroeconomic conditions."
+          },
+          {
+            "term": "Hundi / Hawala",
+            "definition": "An informal, unregulated value transfer system operating outside official banking channels and central bank oversight."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Bangladesh Bank Official Bulletin",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Central bank regulatory directives and monetary policy department releases",
+          "original_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular",
+          "discussion_or_secondary_url": "https://www.tbsnews.net/economy/banking/bb-crawling-peg-remittance-forex-monitoring-2026"
+        }
+      }
+    },
+    {
+      "id": "bb-20261201-bpdb-commercial-rooftop-solar-mandate",
+      "topic_slug": "bpdb-commercial-industrial-rooftop-solar-net-metering-mandate",
+      "type": "NEWS",
+      "category": "TECH_ENGINEERING",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "BPDB and Power Division Mandate Rooftop Solar Net-Metering for Industrial Bulk Feeders",
+      "summary_points": [
+        "The Bangladesh Power Development Board (BPDB) together with the Power Cell has issued revised net-metering guidelines mandating that industrial manufacturing units with connected loads exceeding 500 kW install rooftop solar photovoltaic (PV) systems covering at least 10% of their peak capacity.",
+        "Facilities that integrate grid-synchronized solar PV arrays will receive automated net-metering tariff credits against their monthly off-peak utility invoices.",
+        "The policy aims to shave off daytime peak industrial loads, alleviate recurring LNG import pressures on Petrobangla, and accelerate compliance with international ESG standards demanded by RMG fashion buyers."
+      ],
+      "why_it_matters": "For electrical and energy engineering students, this policy creates immediate demand for solar grid-inverter design, power quality harmonics mitigation, and automated SCADA monitoring engineering across export industrial zones.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": "2027-06-30",
+        "funding_or_reward": "Net-metered tariff bill credits",
+        "eligibility": "Industrial & Commercial Power Consumers in Bangladesh"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Net Metering",
+            "definition": "A billing mechanism that credits solar energy system owners for the excess electricity they add back to the national grid."
+          },
+          {
+            "term": "SCADA",
+            "definition": "Supervisory Control and Data Acquisition; industrial control software used to monitor and manage physical grid infrastructure in real time."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Ministry of Power, Energy and Mineral Resources",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Official policy gazette and guidelines published by the Power Cell",
+          "original_url": "https://powerdivision.gov.bd/site/view/policies/Net-Metering-Guidelines-2026",
+          "discussion_or_secondary_url": "https://www.tbsnews.net/bangladesh/energy/rooftop-solar-industrial-net-metering-bpdb-2026"
+        }
+      }
+    },
+    {
+      "id": "bb-20261201-opp-caltech-surf-2027",
+      "topic_slug": "opp-caltech-surf-summer-undergraduate-research-fellowship-2027",
       "type": "OPPORTUNITY",
       "category": "OPPORTUNITIES",
       "importance_tier": "STANDARD_BRIEF",
-      "headline": "DAAD EPOS Postgraduate Scholarships Open for Engineering & Development Master's in Germany (2027/28)",
+      "headline": "Caltech Summer Undergraduate Research Fellowship (SURF) 2027: Global STEM Undergrad Research",
       "summary_points": [
-        "The German Academic Exchange Service (DAAD) opened the Development-Related Postgraduate Courses (EPOS) scholarship intake for STEM and sustainability master's tracks.",
-        "Provides 100% full funding: monthly stipend (€934), health insurance, round-trip travel allowance, and comprehensive German language immersion.",
-        "Participating technical universities include TU Dresden, RWTH Aachen, and University of Stuttgart, emphasizing renewable energy, infrastructure planning, and environmental informatics."
+        "The California Institute of Technology (Caltech) has opened applications for its flagship 10-week Summer Undergraduate Research Fellowship (SURF) program for the summer of 2027.",
+        "Selected fellows collaborate directly with Caltech faculty and NASA Jet Propulsion Laboratory (JPL) research scientists across aerospace, quantum computing, chemical physics, and robotics.",
+        "The fellowship covers a comprehensive $8,400 living stipend, on-campus housing subsidies, and dedicated travel support for international students."
       ],
-      "why_it_matters": "A premier route for graduating MIST and Bangladeshi engineering alumni with at least two years of professional or research experience to attain a German Master of Science without tuition debt, qualifying directly for European industrial engineering work permits.",
+      "why_it_matters": "SURF is one of the premier research credentials on earth for an engineering undergraduate. Completing a JPL/Caltech fellowship effectively guarantees full-ride PhD admissions at MIT, Stanford, Berkeley, or Princeton.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": true,
-        "deadline": "Rolling (Course-specific: Aug 2026 – Jan 2027)",
-        "funding_or_reward": "Fully Funded (Stipend €934/mo, Airfare, Health Insurance)",
-        "eligibility": "B.Sc. in STEM/Relevant Field + 2 Years Professional Experience (Developing Countries including Bangladesh)"
+        "deadline": "2027-02-22",
+        "funding_or_reward": "$8,400 Stipend + JPL/Caltech Research Placement",
+        "eligibility": "Enrolled Undergraduate STEM Students Worldwide"
       },
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "DAAD",
-            "definition": "Deutscher Akademischer Austauschdienst, the German Academic Exchange Service funding global student mobility."
-          },
-          {
-            "term": "EPOS",
-            "definition": "Development-Related Postgraduate Courses tailored specifically for young professionals from emerging and developing nations."
+            "term": "SURF",
+            "definition": "Summer Undergraduate Research Fellowship; competitive academic programs providing research stipends to undergraduates."
           }
         ],
         "source_verification": {
-          "primary_source_name": "DAAD Official Scholarship Database",
+          "primary_source_name": "Caltech Student-Faculty Programs Office",
           "source_type": "OPPORTUNITY_PORTAL",
-          "credibility_note": "Official German federal academic funding authority portal.",
-          "original_url": "https://www.daad.de/en/study-and-research-in-germany/scholarships/",
-          "discussion_or_secondary_url": "https://www.daad-bangladesh.org"
+          "credibility_note": "Official university admissions and undergraduate research portal",
+          "original_url": "https://sfp.caltech.edu/undergraduate-research/programs/surf",
+          "discussion_or_secondary_url": "https://www.reddit.com/r/Caltech/"
         }
       }
     },
     {
-      "id": "opp-ieee-mtts-undergraduate-research-fellowship-2027",
-      "topic_slug": "opp-ieee-mtts-undergraduate-research-fellowship-2027",
+      "id": "bb-20261201-opp-gates-cambridge-scholarship-2027",
+      "topic_slug": "opp-gates-cambridge-scholarship-postgraduate-2027",
       "type": "OPPORTUNITY",
       "category": "OPPORTUNITIES",
-      "importance_tier": "QUICK_SIGNAL",
-      "headline": "IEEE MTT-S Undergraduate Research Scholarship 2027: $1,500 Grant + IMS Conference Travel Funding",
+      "importance_tier": "CRITICAL_DEEP_DIVE",
+      "headline": "Gates Cambridge Scholarship 2027 Opens: Fully Funded Postgraduate Degrees at Cambridge",
       "summary_points": [
-        "The IEEE Microwave Theory and Technology Society (MTT-S) opened applications for undergraduate research grants supporting RF, microwave, antenna, and terahertz engineering projects.",
-        "Awardees receive a direct $1,500 research grant and a dedicated travel stipend up to $1,000 to attend the International Microwave Symposium (IMS).",
-        "Applicants must be active IEEE student members working under an academic faculty advisor on a clearly formulated research thesis."
+        "The Bill & Melinda Gates Foundation and the University of Cambridge have initiated the international application round for the Gates Cambridge Scholarship for the 2027/28 academic intake.",
+        "The scholarship covers the full cost of studying at Cambridge: University Composition Fee, maintenance allowance (£21,000 per annum for 2027), return airfare, and discretionary academic development funding.",
+        "Selection prioritizes academic brilliance, leadership potential, a demonstrated commitment to improving the lives of others, and a compelling intellectual justification for the Cambridge course choice."
       ],
-      "why_it_matters": "Direct, accessible funding for electrical, electronics, and communication engineering undergraduates at MIST to fund simulation licenses, RF hardware prototyping, and establish an early international publication record.",
-      "deep_dive_analysis": null,
+      "why_it_matters": "For high-performing Bangladeshi engineering and science graduates from MIST, BUET, or DU, Gates Cambridge offers an unmatched platform to pursue cutting-edge research without debt, while building a network of global policymakers and researchers.",
+      "deep_dive_analysis": "Established in 2000 by an endowment from the Bill & Melinda Gates Foundation, the Gates Cambridge Scholarship represents one of the world's most prestigious international postgraduate awards alongside the Rhodes and Schwarzman scholars. Each year, roughly 80 full-cost scholarships are awarded to outstanding applicants from countries outside the United Kingdom to pursue a full-time postgraduate degree (PhD, MSc, or MPhil) in any subject available at the University of Cambridge.\n\nWinning a Gates Cambridge fellowship requires more than just top academic marks. The selection committee evaluates candidates on four strict pillars: outstanding intellectual ability, reasons for choice of course, a commitment to improving the lives of others, and leadership capacity. For engineering applicants from developing countries, the most compelling applications bridge advanced technical rigor (such as climate-resilient civil infrastructure, decentralized clean energy microgrids, or low-cost biomedical instrumentation) with concrete societal implementation.\n\nPreparing a competitive submission requires early strategic alignment. Prospective applicants must first secure acceptance from a prospective Cambridge PhD supervisor or master's program board, submit a detailed research proposal, and provide two academic references alongside a dedicated Gates Cambridge personal reference addressing their leadership and social impact. Applications close between early December and early January depending on the specific faculty course deadline.",
       "opportunity_meta": {
         "is_opportunity": true,
-        "deadline": "2027-04-15",
-        "funding_or_reward": "$1,500 Research Grant + $1,000 Travel Allowance",
-        "eligibility": "Undergraduate Students in Electrical/Electronics Engineering enrolled globally"
+        "deadline": "2027-01-07",
+        "funding_or_reward": "Fully Funded (£21,000/yr Stipend + Tuition + Airfare)",
+        "eligibility": "Citizens of any country outside the UK applying for Cambridge Postgraduate Degrees"
       },
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "MTT-S",
-            "definition": "IEEE Microwave Theory and Technology Society, the global professional society dedicated to high-frequency engineering."
+            "term": "University Composition Fee",
+            "definition": "The official institutional tuition fee charged by the University of Cambridge covering academic instruction and college membership."
+          },
+          {
+            "term": "MPhil",
+            "definition": "Master of Philosophy; an advanced postgraduate research master's degree common in the British university system."
           }
         ],
         "source_verification": {
-          "primary_source_name": "IEEE MTT-S Portal",
+          "primary_source_name": "Gates Cambridge Trust",
           "source_type": "OPPORTUNITY_PORTAL",
-          "credibility_note": "Direct official scholarship announcement from the IEEE technical society executive board.",
-          "original_url": "https://mtt.org/students/",
-          "discussion_or_secondary_url": "https://www.ieee.org"
+          "credibility_note": "Official foundation portal managing global scholar selections at the University of Cambridge",
+          "original_url": "https://www.gatescambridge.org/apply/overview/",
+          "discussion_or_secondary_url": "https://www.cam.ac.uk/postgraduate-study/funding"
+        }
+      }
+    },
+    {
+      "id": "bb-20261201-opp-gsoc-2027-preparation",
+      "topic_slug": "opp-google-summer-of-code-2027-contributor-prep",
+      "type": "OPPORTUNITY",
+      "category": "OPPORTUNITIES",
+      "importance_tier": "QUICK_SIGNAL",
+      "headline": "Google Summer of Code (GSoC) 2027 Contributor Preparation Window Opens",
+      "summary_points": [
+        "Google Open Source has published the timeline and mentorship preparation guidelines for Google Summer of Code (GSoC) 2027, connecting student developers with established open-source projects.",
+        "Accepted contributors undertake 12-to-22-week programming projects under the guidance of core maintainers from Linux Foundation, Apache Software Foundation, Blender, and Rust.",
+        "Participants receive tiered stipends (ranging from $1,500 to $3,300 for Bangladesh-based contributors based on project size and purchasing power parity)."
+      ],
+      "why_it_matters": "GSoC is the most direct route for an undergraduate software or systems engineer in Dhaka to gain globally audited code commits, master Git/CI-CD workflows, and land direct interviews with international tech employers.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": true,
+        "deadline": "2027-03-31",
+        "funding_or_reward": "$1,500 – $3,300 Stipend + Global Mentorship",
+        "eligibility": "Beginner and Intermediate Open Source Contributors (18+)"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Upstream Commit",
+            "definition": "Submitting accepted code changes directly back to the original source repository of an open-source project."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Google Open Source Programs Office",
+          "source_type": "OPPORTUNITY_PORTAL",
+          "credibility_note": "Official Google program portal for open-source engineering development",
+          "original_url": "https://summerofcode.withgoogle.com/",
+          "discussion_or_secondary_url": "https://opensource.googleblog.com/"
         }
       }
     }

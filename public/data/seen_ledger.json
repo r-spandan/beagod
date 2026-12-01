@@ -1,65 +1,5 @@
 [
   {
-    "url": "https://www.bbc.co.uk/news/articles/cmdx1vpprk9vo",
-    "title": "Nvidia Fallout Intensifies Over Singapore Smuggling Nexus and Alleged Espionage Network",
-    "topic_slug": "nvidia-megaspeed-export-control-fallout",
-    "timestamp": "2026-11-15T18:41:27.175Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/cqn4e2py48kwo",
-    "title": "Iranian Drone Strike Strikes US Naval Support Facility in Bahrain Amid Strait of Hormuz Standoff",
-    "topic_slug": "iran-bahrain-us-naval-base-drone-strike",
-    "timestamp": "2026-11-15T18:41:27.175Z"
-  },
-  {
-    "url": "https://www.tbsnews.net/economy",
-    "title": "National Board of Revenue Deploys Automated Cross-Verification for All Banking Transactions Above BDT 5 Lakh",
-    "topic_slug": "bangladesh-nbr-digital-audit-enforcement-drive",
-    "timestamp": "2026-11-15T18:41:27.175Z"
-  },
-  {
-    "url": "https://arstechnica.com/space/2026/11/with-starship-catch-spacex-still-shows-it-can-dazzle-the-world/",
-    "title": "SpaceX Completes Starship Flight 15 Orbital Test and Validates Mechanical Tower Catch Operations",
-    "topic_slug": "spacex-starship-flight-15-booster-recovery",
-    "timestamp": "2026-11-15T18:41:27.175Z"
-  },
-  {
-    "url": "https://www.tbsnews.net/economy/banking",
-    "title": "Bangladesh Bank Restructures Standing Liquidity Facility to Tighten Interbank Credit Allocation",
-    "topic_slug": "bangladesh-bank-interbank-liquidity-repo-rationalization",
-    "timestamp": "2026-11-15T18:41:27.175Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/c6m25zg88k45o",
-    "title": "Zelensky Urges White House to Lift Commercial Satellite Geofencing Restrictions on Frontline Drones",
-    "topic_slug": "ukraine-starlink-operational-friction-frontline",
-    "timestamp": "2026-11-15T18:41:27.175Z"
-  },
-  {
-    "url": "https://www.aljazeera.com/news/2026/11/15/estonia-to-close-border-crossings-with-russia-after-attack-on-drone-maker",
-    "title": "Estonia Shuts Key Russian Border Crossings Following Arson Attack on Military Drone Facility",
-    "topic_slug": "estonia-russia-border-closure-drone-sabotage",
-    "timestamp": "2026-11-15T18:41:27.175Z"
-  },
-  {
-    "url": "https://www.schwarzmanscholars.org/admissions/eligibility/",
-    "title": "Schwarzman Scholars 2027: Fully Funded Master's in Global Affairs at Tsinghua University",
-    "topic_slug": "schwarzman-scholars-tsinghua-fellowship-2027",
-    "timestamp": "2026-11-15T18:41:27.175Z"
-  },
-  {
-    "url": "https://careers.cern/summer",
-    "title": "CERN Summer Student Programme 2027: Technical Research Fellowships in Geneva for Non-Member States",
-    "topic_slug": "cern-summer-student-programme-non-member-2027",
-    "timestamp": "2026-11-15T18:41:27.175Z"
-  },
-  {
-    "url": "https://startupbangladesh.vc",
-    "title": "ICT Division & Startup Bangladesh Launch National Tech Incubation Cohort With BDT 10 Lakh Grants",
-    "topic_slug": "ict-division-smart-bangladesh-accelerator-cohort-2027",
-    "timestamp": "2026-11-15T18:41:27.175Z"
-  },
-  {
     "url": "https://www.bbc.co.uk/news/articles/cw772jk4rvmxo",
     "title": "Ukrainian Coordinated Deep Strike Cripples Kerch Bridge on Eve of Global Great-Power Summits",
     "topic_slug": "ukraine-crimean-kerch-bridge-deep-strike-collapse",
@@ -418,5 +358,65 @@
     "title": "IEEE MTT-S Undergraduate Research Scholarship 2027: $1,500 Grant + IMS Conference Travel Funding",
     "topic_slug": "opp-ieee-mtts-undergraduate-research-fellowship-2027",
     "timestamp": "2026-11-28T19:48:53.137Z"
+  },
+  {
+    "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+    "title": "Beijing Enacts Export Restrictions on Precision Robotics Hardware, Choking Western Humanoid Supply Chains",
+    "topic_slug": "china-export-controls-robotics-hardware-servomotors",
+    "timestamp": "2026-12-01T01:37:39.107Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo",
+    "title": "Spain Pivots Right as Pedro Sánchez Resigns; PP and Vox Coalition Poised to Reshape EU Policy",
+    "topic_slug": "spain-election-right-wing-vox-coalition-eu-shift",
+    "timestamp": "2026-12-01T01:37:39.107Z"
+  },
+  {
+    "url": "https://www.wsj.com/world/asia/kim-jong-un-china-state-visit-xi-jinping-2026",
+    "title": "Kim Jong Un Arrives in Beijing for First State Visit to Xi Jinping Amid Strategic Trilateral Realignment",
+    "topic_slug": "kim-jong-un-beijing-state-visit-xi-jinping",
+    "timestamp": "2026-12-01T01:37:39.107Z"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+    "title": "AI Neural Provers Crack Landmark Open Problem in Additive Combinatorics via Lean 4 Verification",
+    "topic_slug": "ai-formal-verification-mathematics-gowers-breakthrough",
+    "timestamp": "2026-12-01T01:37:39.107Z"
+  },
+  {
+    "url": "https://www.tbsnews.net/economy/nbr-mandates-online-ereturn-individual-taxpayers-december-2026",
+    "title": "NBR Initiates Automated Dec 31 e-Return Mandate: Digital Audit Algorithms Target High-Value Discrepancies",
+    "topic_slug": "nbr-bangladesh-mandatory-ereturn-tax-deadline-enforcement",
+    "timestamp": "2026-12-01T01:37:39.107Z"
+  },
+  {
+    "url": "https://www.bb.org.bd/en/index.php/mediaroom/circular",
+    "title": "Bangladesh Bank Tightens Crawling Peg Forex Corridor to Squeeze Kerb Market Remittance Spread",
+    "topic_slug": "bangladesh-bank-interbank-forex-crawling-peg-hundi-crackdown",
+    "timestamp": "2026-12-01T01:37:39.107Z"
+  },
+  {
+    "url": "https://powerdivision.gov.bd/site/view/policies/Net-Metering-Guidelines-2026",
+    "title": "BPDB and Power Division Mandate Rooftop Solar Net-Metering for Industrial Bulk Feeders",
+    "topic_slug": "bpdb-commercial-industrial-rooftop-solar-net-metering-mandate",
+    "timestamp": "2026-12-01T01:37:39.107Z"
+  },
+  {
+    "url": "https://sfp.caltech.edu/undergraduate-research/programs/surf",
+    "title": "Caltech Summer Undergraduate Research Fellowship (SURF) 2027: Global STEM Undergrad Research",
+    "topic_slug": "opp-caltech-surf-summer-undergraduate-research-fellowship-2027",
+    "timestamp": "2026-12-01T01:37:39.107Z"
+  },
+  {
+    "url": "https://www.gatescambridge.org/apply/overview/",
+    "title": "Gates Cambridge Scholarship 2027 Opens: Fully Funded Postgraduate Degrees at Cambridge",
+    "topic_slug": "opp-gates-cambridge-scholarship-postgraduate-2027",
+    "timestamp": "2026-12-01T01:37:39.107Z"
+  },
+  {
+    "url": "https://summerofcode.withgoogle.com/",
+    "title": "Google Summer of Code (GSoC) 2027 Contributor Preparation Window Opens",
+    "topic_slug": "opp-google-summer-of-code-2027-contributor-prep",
+    "timestamp": "2026-12-01T01:37:39.107Z"
   }
 ]
