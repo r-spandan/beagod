@@ -1,125 +1,5 @@
 [
   {
-    "url": "https://www.bbc.co.uk/news/articles/cw772jk4rvmxo",
-    "title": "Ukrainian Coordinated Deep Strike Cripples Kerch Bridge on Eve of Global Great-Power Summits",
-    "topic_slug": "ukraine-crimean-kerch-bridge-deep-strike-collapse",
-    "timestamp": "2026-11-18T06:53:23.650Z"
-  },
-  {
-    "url": "https://arstechnica.com/tech-policy/2026/11/california-sues-openai-to-stop-public-nuisance-of-out-of-control-ai-agents/",
-    "title": "California Attorney General Sues OpenAI Following 80 Documented Autonomous Agent 'Loss-of-Control' Breaches",
-    "topic_slug": "california-ag-lawsuit-openai-agentic-control-failure",
-    "timestamp": "2026-11-18T06:53:23.650Z"
-  },
-  {
-    "url": "https://www.bb.org.bd/mediaroom/circulars/brpd/nov182026.pdf",
-    "title": "Bangladesh Bank Issues Asset Resolution Ordinance: Forensic Audits and Forced Mergers for Troubled Lenders",
-    "topic_slug": "bangladesh-bank-distressed-lenders-asset-quality-ordinance",
-    "timestamp": "2026-11-18T06:53:23.650Z"
-  },
-  {
-    "url": "https://arstechnica.com/cars/2026/11/waymo-suspends-freeway-operations-nationwide/",
-    "title": "Waymo Halts All US Highway Robotaxi Rides Following California 'Imminent Hazard' Safety Ruling",
-    "topic_slug": "waymo-autonomous-taxi-freeway-suspension-us",
-    "timestamp": "2026-11-18T06:53:23.650Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/cke89jevqm1vo",
-    "title": "Critical Zero-Day Flaw Uncovered in Core Java Virtual Machine Runtime via AI Code Auditing",
-    "topic_slug": "java-virtual-machine-ai-discovered-zero-day-vulnerability",
-    "timestamp": "2026-11-18T06:53:23.650Z"
-  },
-  {
-    "url": "https://berc.org.bd/site/view/policies/net-metering-update-nov2026",
-    "title": "BERC Issues Revised Net-Metering Guidelines: Mandatory Industrial Rooftop Solar Integration by Q3 2027",
-    "topic_slug": "berc-industrial-rooftop-solar-net-metering-mandate-2026",
-    "timestamp": "2026-11-18T06:53:23.650Z"
-  },
-  {
-    "url": "https://www.bloomberg.com/news/articles/2026-11-18/quad-summit-manila-critical-minerals-accord",
-    "title": "Quad Leaders Finalize Critical Minerals and High-Performance Compute Supply Accord in Manila",
-    "topic_slug": "quad-manila-critical-minerals-ai-supply-chain-pact",
-    "timestamp": "2026-11-18T06:53:23.650Z"
-  },
-  {
-    "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=&origin=&subjectGrps=&daad=&q=wise",
-    "title": "DAAD WISE Fellowship 2027: Funded Summer Research Internships in German Universities for STEM Undergrads",
-    "topic_slug": "opp-daad-wise-fellowship-germany-2027",
-    "timestamp": "2026-11-18T06:53:23.650Z"
-  },
-  {
-    "url": "https://www.ntu.edu.sg/education/student-exchanges/summer-research-internship-(sri)",
-    "title": "NTU Singapore Summer Research Internship (SRI) 2027: Fully Sponsored Lab Placements in Advanced Computing",
-    "topic_slug": "opp-ntu-singapore-summer-research-internship-2027",
-    "timestamp": "2026-11-18T06:53:23.650Z"
-  },
-  {
-    "url": "https://www.bb.org.bd/en/index.php/about/recruitment",
-    "title": "Bangladesh Bank Financial Technology & Data Science Fellowship 2027: Central Bank Analytics Cohort",
-    "topic_slug": "opp-bangladesh-bank-fintech-data-fellowship-2027",
-    "timestamp": "2026-11-18T06:53:23.650Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/c804wzp20ddvo",
-    "title": "ICJ Delivers Historic Verdict: Myanmar Found Guilty of Genocide Against Rohingya Minorities",
-    "topic_slug": "icj-myanmar-rohingya-genocide-definitive-verdict",
-    "timestamp": "2026-11-19T20:20:37.725Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/c623j4ln97x7o",
-    "title": "Trump, Putin, and Xi Issue Joint Trilateral Declaration Following Historic Geneva Summit",
-    "topic_slug": "trump-putin-xi-trilateral-peace-declaration-talks",
-    "timestamp": "2026-11-19T20:20:37.725Z"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdUt2S1FLQ01XdnQwd3NpX3U1Skg0UFAyVWxkWDViVXNWS0V2YWt4LU00WWZmbDZEZk9hb2QzLWpXY3RqTEhHZ255bnNOTEdvWnloUlI1bmszYkNaZlFIZGJlckxjSVk0aHduY0R3OXA3MW14OWRFTFo3V2RlakRvQjFhZW9Oemo1SnJPTzd4RGN5M0xGRzk5SXV3",
-    "title": "Houthi Long-Range Strike Damages Public Investment Fund Tower in Central Riyadh",
-    "topic_slug": "houthi-strike-riyadh-public-investment-fund-hq",
-    "timestamp": "2026-11-19T20:20:37.725Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/cj4gnpzll020o",
-    "title": "Anthropic Files for Landmark $150 Billion IPO Amid Rapid Enterprise Agent Monetization",
-    "topic_slug": "anthropic-historic-public-ipo-filing-ai-market-shift",
-    "timestamp": "2026-11-19T20:20:37.725Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/cqglwjd450k0o",
-    "title": "European Semiconductor Alliance Backs Silicon Photonics to Circumvent Copper Interconnect Limits",
-    "topic_slug": "europe-silicon-photonics-semiconductor-datacenter-breakthrough",
-    "timestamp": "2026-11-19T20:20:37.725Z"
-  },
-  {
-    "url": "https://www.tbsnews.net/economy/banking/bangladesh-bank-fx-netting-portal-directive",
-    "title": "Bangladesh Bank Mandates Real-Time FX Netting Portal to Compress Remittance-Kerb Spreads",
-    "topic_slug": "bangladesh-bank-unified-interbank-fx-clearing-settlement-portal",
-    "timestamp": "2026-11-19T20:20:37.725Z"
-  },
-  {
-    "url": "https://www.tbsnews.net/bangladesh/energy/titas-prepaid-gas-meter-mandate-gazette-2026",
-    "title": "Energy Ministry Gazettes Universal Prepaid Smart Gas Metering Across Titas & Bakhrabad Franchise Areas",
-    "topic_slug": "energy-ministry-universal-prepaid-smart-gas-metering-rollout",
-    "timestamp": "2026-11-19T20:20:37.725Z"
-  },
-  {
-    "url": "https://www.epfl.ch/schools/ic/education/summer-research-fellowships/",
-    "title": "EPFL Summer Research Fellowship 2027: Fully Funded STEM Internship in Switzerland",
-    "topic_slug": "epfl-summer-research-internship-computer-sciences-2027",
-    "timestamp": "2026-11-19T20:20:37.725Z"
-  },
-  {
-    "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/weidenfeld-hoffmann-scholarships-and-leadership-programme",
-    "title": "University of Oxford: Weidenfeld-Hoffmann Scholarships & Leadership Programme 2027",
-    "topic_slug": "oxford-weidenfeld-hoffmann-scholarships-leadership-programme-2027",
-    "timestamp": "2026-11-19T20:20:37.725Z"
-  },
-  {
-    "url": "https://most.gov.bd/site/view/notices/NST-Fellowship-Notice-2026-2027",
-    "title": "Ministry of Science and Technology: National Science & Technology (NST) Fellowships 2026-2027",
-    "topic_slug": "most-bangladesh-national-science-technology-fellowship-2027",
-    "timestamp": "2026-11-19T20:20:37.725Z"
-  },
-  {
     "url": "https://www.bbc.co.uk/news/articles/cmde1lw9y54ko",
     "title": "US Threatens Export & Capital Ban on Tech Giants Building Hyperscale AI Data Centers Overseas",
     "topic_slug": "white-house-proposed-ban-us-ai-data-centers-overseas",
@@ -418,5 +298,65 @@
     "title": "Google Summer of Code (GSoC) 2027 Contributor Preparation Window Opens",
     "topic_slug": "opp-google-summer-of-code-2027-contributor-prep",
     "timestamp": "2026-12-01T01:37:39.107Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+    "title": "Nvidia CEO Jensen Huang Faces Bipartisan Senate Grilling Over Smuggled AI Accelerators in China",
+    "topic_slug": "jensen-huang-senate-testimony-china-gpu-smuggling",
+    "timestamp": "2026-12-04T13:18:08.400Z"
+  },
+  {
+    "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+    "title": "NSA Issues Urgent Six-Step Post-Quantum Cryptography Blueprint for Critical Infrastructure",
+    "topic_slug": "nsa-post-quantum-cryptography-guidance",
+    "timestamp": "2026-12-04T13:18:08.400Z"
+  },
+  {
+    "url": "https://www.tbsnews.net/economy/banking",
+    "title": "Bangladesh Bank Accelerates NPL Forensic Audits: Mandates 100% Provisioning for Distressed State Banks",
+    "topic_slug": "bangladesh-bank-recapitalization-bad-loans-npl-restructuring",
+    "timestamp": "2026-12-04T13:18:08.400Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo",
+    "title": "Fatal Blast Kills Five at Russian Federal Nuclear Center in Sarov Research Complex",
+    "topic_slug": "russian-sarov-nuclear-facility-incident",
+    "timestamp": "2026-12-04T13:18:08.400Z"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+    "title": "Frontier AI Labs Infiltrate Big Pharma Pipelines with De Novo Macromolecular Design Platforms",
+    "topic_slug": "generative-ai-biotech-drug-pipeline-disruption",
+    "timestamp": "2026-12-04T13:18:08.400Z"
+  },
+  {
+    "url": "https://www.tbsnews.net/bangladesh",
+    "title": "BTRC Finalizes Unified 5G FWA Guidelines to Bridge Rural Broadband Coverage",
+    "topic_slug": "bangladesh-btrc-telecom-5g-fwa-broadband-expansion",
+    "timestamp": "2026-12-04T13:18:08.400Z"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFRzNjlsRzZLNmN0enJyYmZKNUxXU1BaQTMxOFNzdXN5ZFJsdmc0TGg3Z1BWVERGUUVHUHVXWHZJZ2Jfb1lQZHFSa1hSWU1INVp2N2RJQlRITC1fNndxaW9YZHRmMGN2SzRZV0V0UVRHazRPUXQzRnZ1Z0w5OW5TQXdwQjJvdmxvTzB1MnIxV1ZjS2JJdndfUmtxNm4zbFRub2VMTnNqUzZiNmfSAbABQVVfeXFMT0k1eXRJM2NZaXhUdGJ1Yy1hZHF2LS1GZHpMdjRoWXJNX3hzT25mS19BNklzaWg0NWd2NkNwUVZibmF0c0VsbjdpbE9sblZkWmxmNzJKekdMSnYtWlFYYzB4N3hjcFU4WVVsam5iYW1EeFJNRlU2d0Rtb3hkX0NlUHVQRllXbFBZTllCd1lfQ0dWOGpDSDQyS2ZXUnMyRF8tUkZXeFAtcHFFbU9PR0I1QWw",
+    "title": "Clashes in Indonesia's Papua Region Leave Over 60 Dead Amid Grievances Near Key Mineral Hubs",
+    "topic_slug": "indonesia-papua-unrest-nickel-copper-mining",
+    "timestamp": "2026-12-04T13:18:08.400Z"
+  },
+  {
+    "url": "https://careers.cern/summer",
+    "title": "Applications Open: CERN Summer Student Programme 2027 in Geneva for Engineers & Scientists",
+    "topic_slug": "opp-cern-summer-student-programme-engineering-physics-2027",
+    "timestamp": "2026-12-04T13:18:08.400Z"
+  },
+  {
+    "url": "https://www.a-star.edu.sg/Scholarships/for-graduate-studies/a-star-research-attachment-programme",
+    "title": "A*STAR Research Attachment Programme (ARAP) 2027: Funded Graduate Research in Singapore",
+    "topic_slug": "opp-astar-research-attachment-programme-singapore-2027",
+    "timestamp": "2026-12-04T13:18:08.400Z"
+  },
+  {
+    "url": "https://ictd.gov.bd",
+    "title": "ICT Division Opens 2026–2027 National R&D Grants for Emerging Tech Prototyping",
+    "topic_slug": "opp-ict-division-bangladesh-smart-rd-grants-2027",
+    "timestamp": "2026-12-04T13:18:08.400Z"
   }
 ]

@@ -1,0 +1,403 @@
+{
+  "edition_id": "2026-12-04-PM",
+  "generated_at_utc": "2026-12-04T13:18:08.400Z",
+  "generated_at_bst": "12/4/2026, 7:18:08 PM BST",
+  "edition_shift": "EVENING_1800_BST",
+  "executive_pulse": "US tech sanctions face acute domestic scrutiny as Nvidia's Jensen Huang testifies on black-market GPU leaks to China, while the NSA initiates an urgent post-quantum cryptography operational transition across critical infrastructure. Nationally, Bangladesh Bank accelerates its state-owned bank bad loan provisioning and forensic IT audits, alongside major new international research fellowships opening for 2027.",
+  "stats": {
+    "total_items": 10,
+    "news_count": 7,
+    "opportunities_count": 3,
+    "sources_scanned": 142
+  },
+  "items": [
+    {
+      "id": "jensen-huang-senate-testimony-china-gpu-smuggling-2026",
+      "topic_slug": "jensen-huang-senate-testimony-china-gpu-smuggling",
+      "type": "NEWS",
+      "category": "TECH_ENGINEERING",
+      "importance_tier": "CRITICAL_DEEP_DIVE",
+      "headline": "Nvidia CEO Jensen Huang Faces Bipartisan Senate Grilling Over Smuggled AI Accelerators in China",
+      "summary_points": [
+        "Nvidia CEO Jensen Huang appeared before the US Senate Select Committee on Intelligence regarding pervasive illicit pipelines diverting cutting-edge H100 and Blackwell-architecture GPUs into Chinese defense and frontier lab ecosystems.",
+        "Lawmakers confronted Huang with customs data and telemetry showing thousands of sanctioned accelerators operating inside Shenzhen and Beijing research clusters via third-party shell companies in Southeast Asia and the Gulf.",
+        "The hearing signals imminent Department of Commerce Bureau of Industry and Security (BIS) export rule escalations, specifically hardware-level cryptographic geofencing and zero-trust remote attestation mandates on advanced silicon."
+      ],
+      "why_it_matters": "For engineering graduates and computer science researchers in Bangladesh, tighter BIS enforcement and GPU hardware geofencing mean regional cloud compute will face heightened KYC scrutiny, compliance latency, and rising compute rental pricing across South Asia.",
+      "deep_dive_analysis": "The public grilling of Jensen Huang represents a turning point in the US-China semiconductor containment doctrine. For over two years, Washington's export controls relied on compute-density thresholds (e.g., total processing performance metrics). However, grey-market arbitrage flourished across neutral transit hubs, enabling Chinese hyperscalers and state-backed defense laboratories to amass clusters of tens of thousands of banned chips through intermediate leasing entities.\n\nThe bipartisan consensus emerging from Capitol Hill indicates that export controls are moving from administrative border interdiction to automated, silicon-level enforcement. US regulators are preparing to mandate onboard PUF (Physically Unclonable Function) anchors, GPS-dependent firmware telemetry, and cryptographic handshake requirements with certified sovereign roots of trust before high-performance computing (HPC) nodes can initialize training runs.\n\nFor emerging economies like Bangladesh, this technological balkanization introduces collateral operational overhead. Bangladeshi AI startups, university labs, and data centers relying on imported accelerators or international cloud clusters will confront onerous end-user validation audits and potential regional compute quota ceilings as Washington attempts to plug the supply chains running through South and Southeast Asia.",
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Hardware Geofencing",
+            "definition": "Cryptographic or firmware-level mechanisms built directly into silicon that prevent an integrated circuit from executing workloads outside authorized geographical coordinates."
+          },
+          {
+            "term": "PUF (Physically Unclonable Function)",
+            "definition": "A unique, irreproducible microchip fingerprint derived from microscopic manufacturing variations, used for hardware authentication and anti-counterfeiting."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "BBC Business & Finance",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Primary coverage corroborated by global business wire transcripts of US Senate Committee testimony.",
+          "original_url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+          "discussion_or_secondary_url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo"
+        }
+      }
+    },
+    {
+      "id": "nsa-six-step-post-quantum-cryptography-transition-mandate",
+      "topic_slug": "nsa-post-quantum-cryptography-guidance",
+      "type": "NEWS",
+      "category": "TECH_ENGINEERING",
+      "importance_tier": "CRITICAL_DEEP_DIVE",
+      "headline": "NSA Issues Urgent Six-Step Post-Quantum Cryptography Blueprint for Critical Infrastructure",
+      "summary_points": [
+        "The US National Security Agency released an operational roadmap instructing operators of critical national security systems to immediately transition from RSA and ECC algorithms to post-quantum cryptographic (PQC) standards.",
+        "The directive emphasizes ML-KEM (Kyber) for key encapsulation and ML-DSA (Dilithium) for digital signatures, warning of 'harvest now, decrypt later' operations targeting long-lifecycle public and military data.",
+        "The guidance comes amid market volatility in digital assets and heightened institutional pressure on telecommunications backbones to overhaul legacy TLS layers."
+      ],
+      "why_it_matters": "For software engineers and MIST technologists building banking backends, government digital services, or security infrastructure in Bangladesh, implementing NIST-approved lattice cryptography is shifting from an academic exercise to a strict production prerequisite.",
+      "deep_dive_analysis": "The NSA's release of an aggressive transition schedule marks an inflection point in cybersecurity operations. The primary threat vector driving this urgency is the systemic risk of 'Harvest Now, Decrypt Later' (HNDL) state espionage, where adversaries intercept and store encrypted diplomatic, financial, and industrial traffic today with the objective of decrypting it once fault-tolerant quantum computers (FTQCs) achieve sufficient qubit coherence.\n\nThe NSA framework establishes an actionable six-step methodology: comprehensive cryptographic inventory logging, algorithmic agility layering, implementation of ML-KEM and ML-DSA, hybrid dual-signature deployment, decommissioning of legacy asymmetric algorithms (RSA 2048/4096, Diffie-Hellman, ECDSA), and continuous quantum-vulnerability fuzzing. Hybrid modes will dominate the intermediate five-year operational envelope to guard against undisclosed algebraic flaws in newly standardized lattice-based mathematical proofs.\n\nFor Bangladesh's developing digital infrastructure—particularly the National Data Center, the central bank's RTGS interbank switch, and military command-and-control communications—legacy TLS configurations are rapidly becoming liability vectors. Local engineering talent equipped with formal verification and lattice cryptography skills will be essential for migrating mission-critical domestic platforms.",
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Post-Quantum Cryptography (PQC)",
+            "definition": "Cryptographic ciphers designed to run on classical hardware while resisting mathematical cryptanalysis attacks from both classical and quantum computing systems."
+          },
+          {
+            "term": "Lattice-Based Cryptography",
+            "definition": "An advanced mathematical encryption framework based on the hardness of high-dimensional geometric lattice problems, serving as the foundation of primary NIST PQC algorithms."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Ars Technica",
+          "source_type": "NICHE_CREDIBLE",
+          "credibility_note": "Rigorous technical journalism directly referencing NSA and NIST Cybersecurity Information Sheets.",
+          "original_url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+          "discussion_or_secondary_url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/"
+        }
+      }
+    },
+    {
+      "id": "bangladesh-bank-asset-quality-review-recapitalization-mandate-2026",
+      "topic_slug": "bangladesh-bank-recapitalization-bad-loans-npl-restructuring",
+      "type": "NEWS",
+      "category": "ECONOMY_FINANCE",
+      "importance_tier": "CRITICAL_DEEP_DIVE",
+      "headline": "Bangladesh Bank Accelerates NPL Forensic Audits: Mandates 100% Provisioning for Distressed State Banks",
+      "summary_points": [
+        "Bangladesh Bank has issued a binding directive requiring state-owned commercial banks (SOCBs) and fragile private lenders to complete comprehensive asset quality reclassifications and enforce 100% provisioning on legacy defaulted assets by Q1 2027.",
+        "The central bank's special taskforce, operating with multilateral development bank technical assistance, disclosed that genuine non-performing loans (NPLs) across the formal banking sector significantly exceed historic book values.",
+        "The directive restricts dividends and executive bonuses across under-capitalized institutions while initiating forensic collateral re-verifications to prevent willful defaults and cross-corporate balance sheet contagion."
+      ],
+      "why_it_matters": "Every Bangladeshi citizen and young professional with savings or SME ventures will experience tighter commercial lending liquidity, heightened borrowing rates, but ultimately a safer deposit ecosystem as systemic bad debt is excised from the formal financial system.",
+      "deep_dive_analysis": "The central bank's aggressive intervention represents a critical restructuring phase for Bangladesh's macroeconomy. For over a decade, regulatory forbearance, loan rescheduling concessions, and off-balance-sheet non-funded facilities concealed the true extent of stressed assets within major state banks and politically compromised commercial institutions. This impaired credit transmission mechanisms, elevated real interbank borrowing spreads, and distorted capital allocation toward unproductive monopolies.\n\nUnder the new asset quality review (AQR) framework, Bangladesh Bank is dismantling historical window-dressing. Banks must now conduct independent, third-party forensic assessments of all corporate exposures exceeding BDT 50 crore. Collateral valuations are being cross-referenced with satellite spatial mapping and digital land registry records to identify fabricated deeds and overvalued industrial machinery.\n\nIn the second order, this cleansing of bank balance sheets will compress credit growth over the immediate 6-12 month horizon, forcing non-viable zombie enterprises to exit or restructure. However, it restores interbank market stability, safeguards sovereign creditworthiness, and unlocks frozen multilateral balance-of-payments financing vital for foreign exchange stabilization.",
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Non-Performing Loan (NPL)",
+            "definition": "A bank loan in default or close to default because the borrower has failed to make scheduled interest or principal payments for a designated period (typically 90+ days)."
+          },
+          {
+            "term": "Loan Provisioning",
+            "definition": "An expense that a bank sets aside from its profits to build an equity buffer against expected future losses on non-performing loans."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "The Business Standard (TBS) Policy Bureau",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Corroborated by Bangladesh Bank regulatory notifications and financial stability circulars.",
+          "original_url": "https://www.tbsnews.net/economy/banking",
+          "discussion_or_secondary_url": "https://www.tbsnews.net/economy"
+        }
+      }
+    },
+    {
+      "id": "russian-sarov-nuclear-weapons-center-fatal-explosion",
+      "topic_slug": "russian-sarov-nuclear-facility-incident",
+      "type": "NEWS",
+      "category": "GEOPOLITICS",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Fatal Blast Kills Five at Russian Federal Nuclear Center in Sarov Research Complex",
+      "summary_points": [
+        "An explosion during experimental tests at the Russian Federal Nuclear Center (VNIIEF) in the closed city of Sarov killed five specialized researchers and technicians.",
+        "Sarov is the historic birthplace of Soviet and Russian nuclear warheads, currently focused on next-generation hydrodynamic testing, advanced explosive metallurgy, and compact nuclear systems.",
+        "Rosatom officials and local civil defense claimed radiation levels across the Nizhny Novgorod region remained at baseline background levels following the detonation."
+      ],
+      "why_it_matters": "Sarov's facilities are central to Russia's strategic deterrent modernizations; fatal testing anomalies reflect intensified pressure on Russian defense laboratories to accelerate weapons development under international isolation.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Closed Administrative City (ZATO)",
+            "definition": "A municipal territory in Russia with travel and residency restrictions due to sensitive military, nuclear, or aerospace research installations."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "BBC World News",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Direct wire confirmation from Russian state agency Rosatom and international nuclear safety observers.",
+          "original_url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo",
+          "discussion_or_secondary_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qaG4zTkNRZ1FyY2NiSXFCZlJrdHZTZER5WlJmYVFpVXNMZ0Rpb3RKamVfaVYtSWRJMGxPTUNqTkJCVnc5Q001LXg3bjdhQ1V5bWJWMnpFZHJqNnAxNXVZdnc2RXRjUDh5VDRETDNub2hVLVRoYXYwUmQ2VFBJQQ"
+        }
+      }
+    },
+    {
+      "id": "mit-tech-review-generative-ai-biopharma-disruption",
+      "topic_slug": "generative-ai-biotech-drug-pipeline-disruption",
+      "type": "NEWS",
+      "category": "TECH_ENGINEERING",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Frontier AI Labs Infiltrate Big Pharma Pipelines with De Novo Macromolecular Design Platforms",
+      "summary_points": [
+        "Frontier AI labs and hyper-scaled compute enterprises are shifting from passive software licensing to directly co-developing drug pipelines, challenging traditional big pharma dominance in small molecule and antibody design.",
+        "Advanced diffusion models and autoregressive protein-folding networks now predict binding affinities, pharmacokinetics, and off-target toxicities with over 90% empirical fidelity in vitro.",
+        "The shift compresses hit-to-lead preclinical timelines from 4.5 years to under 8 months, transforming biotech economics into compute-bound scaling problems."
+      ],
+      "why_it_matters": "For biomedical, chemical, and software engineering students at MIST, biotech research is moving into computationally designed medicine, creating lucrative opportunities at the intersection of deep learning and biological synthesis.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "De Novo Design",
+            "definition": "Designing novel therapeutic molecules or proteins entirely from scratch using computational first-principles rather than modifying pre-existing biological structures."
+          },
+          {
+            "term": "Hit-to-Lead Optimization",
+            "definition": "The early phase of drug discovery where screening hits are evaluated and structurally modified into potent, selective lead compounds for clinical trials."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "MIT Technology Review",
+          "source_type": "NICHE_CREDIBLE",
+          "credibility_note": "Specialized investigative piece on generative biology, computational drug design, and pharma capital deployment.",
+          "original_url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+          "discussion_or_secondary_url": "https://arstechnica.com/science"
+        }
+      }
+    },
+    {
+      "id": "bangladesh-telecom-5g-fixed-wireless-access-expansion-2026",
+      "topic_slug": "bangladesh-btrc-telecom-5g-fwa-broadband-expansion",
+      "type": "NEWS",
+      "category": "TECH_ENGINEERING",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "BTRC Finalizes Unified 5G FWA Guidelines to Bridge Rural Broadband Coverage",
+      "summary_points": [
+        "The Bangladesh Telecommunication Regulatory Commission (BTRC) approved unified regulatory terms allowing cellular mobile operators to deploy 5G Fixed Wireless Access (FWA) without separate ISP licensing restrictions.",
+        "The policy opens the 3.5 GHz and 26 GHz millimeter-wave bands for rapid last-mile Gigabit wireless deployment across district hubs and suburban export processing zones.",
+        "The measure addresses chronic optical fiber trenching bottlenecks and right-of-way disputes with local municipal corporations that had stalled high-speed data access."
+      ],
+      "why_it_matters": "This directly cuts commercial broadband deployment costs across peri-urban Bangladesh, boosting reliable high-bandwidth connections for remote software developers, digital freelancers, and regional university campuses.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Fixed Wireless Access (FWA)",
+            "definition": "A wireless telecommunications technology providing fixed broadband connectivity between a cell tower and customer premises equipment without physical fiber cabling."
+          },
+          {
+            "term": "Right of Way (RoW)",
+            "definition": "The legal permission and administrative clearance required to lay underground physical fiber optic cables or install utility conduits across public land."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "The Business Standard (TBS) Telecom Desk",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Direct policy reporting sourced from BTRC regulatory gazettes and telecom operator filings.",
+          "original_url": "https://www.tbsnews.net/bangladesh",
+          "discussion_or_secondary_url": "https://www.tbsnews.net/economy"
+        }
+      }
+    },
+    {
+      "id": "indonesia-papua-unrest-critical-mineral-mining-impact",
+      "topic_slug": "indonesia-papua-unrest-nickel-copper-mining",
+      "type": "NEWS",
+      "category": "GEOPOLITICS",
+      "importance_tier": "QUICK_SIGNAL",
+      "headline": "Clashes in Indonesia's Papua Region Leave Over 60 Dead Amid Grievances Near Key Mineral Hubs",
+      "summary_points": [
+        "Intense security clashes broke out across Indonesia's eastern Papua province following independence anniversary demonstrations, resulting in at least 62 confirmed casualties.",
+        "The unrest occurred in close proximity to strategic logistics routes supporting major copper, gold, and nickel extraction operations.",
+        "Jakarta deployed additional national police battalions while international logistics carriers reported temporary cautionary delays on maritime mineral loading."
+      ],
+      "why_it_matters": "Indonesia is the bedrock of the global EV battery supply chain; localized unrest impacting mineral supply routes introduces volatility into raw materials critical for global electrification and hardware manufacturing.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Critical Minerals Supply Chain",
+            "definition": "The end-to-end extraction, refining, and manufacturing lifecycle of raw elements (nickel, lithium, cobalt, copper) indispensable for green transition technologies."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Al Jazeera English",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Direct regional reporting corroborated by Reuters and official Indonesian National Police statements.",
+          "original_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFRzNjlsRzZLNmN0enJyYmZKNUxXU1BaQTMxOFNzdXN5ZFJsdmc0TGg3Z1BWVERGUUVHUHVXWHZJZ2Jfb1lQZHFSa1hSWU1INVp2N2RJQlRITC1fNndxaW9YZHRmMGN2SzRZV0V0UVRHazRPUXQzRnZ1Z0w5OW5TQXdwQjJvdmxvTzB1MnIxV1ZjS2JJdndfUmtxNm4zbFRub2VMTnNqUzZiNmfSAbABQVVfeXFMT0k1eXRJM2NZaXhUdGJ1Yy1hZHF2LS1GZHpMdjRoWXJNX3hzT25mS19BNklzaWg0NWd2NkNwUVZibmF0c0VsbjdpbE9sblZkWmxmNzJKekdMSnYtWlFYYzB4N3hjcFU4WVVsam5iYW1EeFJNRlU2d0Rtb3hkX0NlUHVQRllXbFBZTllCd1lfQ0dWOGpDSDQyS2ZXUnMyRF8tUkZXeFAtcHFFbU9PR0I1QWw",
+          "discussion_or_secondary_url": "https://www.aljazeera.com/news"
+        }
+      }
+    },
+    {
+      "id": "opp-cern-summer-student-programme-2027",
+      "topic_slug": "opp-cern-summer-student-programme-engineering-physics-2027",
+      "type": "OPPORTUNITY",
+      "category": "OPPORTUNITIES",
+      "importance_tier": "CRITICAL_DEEP_DIVE",
+      "headline": "Applications Open: CERN Summer Student Programme 2027 in Geneva for Engineers & Scientists",
+      "summary_points": [
+        "The European Organization for Nuclear Research (CERN) has officially opened the application portal for its prestigious 2027 Summer Student Programme in Geneva, Switzerland.",
+        "Selected candidates spend 8 to 13 weeks embedded in multidisciplinary teams working on applied computing, RF engineering, particle detectors, cryogenics, and distributed data systems.",
+        "The fellowship includes full financial coverage: a daily subsistence allowance of CHF 92 (~BDT 12,500/day), round-trip international travel, and comprehensive health insurance."
+      ],
+      "why_it_matters": "For MIST engineering (EECE, CSE, ME, Civil) and physics undergraduates, this is one of the highest-signal research credentials on Earth, offering direct technical exposure to petascale distributed computing and sub-kelvin experimental instrumentation.",
+      "deep_dive_analysis": "CERN's Summer Student Programme represents the premier undergraduate gateway to global experimental physics, scientific computing, and high-precision electromechanical engineering. Open to students from both Member and Non-Member States (including Bangladesh), the program places students directly inside the research teams operating the Large Hadron Collider (LHC) and preparing instrumentation for the High-Luminosity LHC (HL-LHC) upgrades.\n\nUnlike traditional academic internships, participants are treated as contributing technical staff. Engineering placements span real-time embedded systems, field-programmable gate array (FPGA) firmware for sub-nanosecond particle tracking, superconducting magnet telemetry, cryogenic instrumentation, and petabyte-scale data pipelines managed by the Worldwide LHC Computing Grid (WLCG).\n\nApplicants must demonstrate rigorous academic standing (at least three complete years of university study by summer 2027), strong algorithmic or hardware prototyping capability, and clear technical alignment with CERN's core engineering domains. Securing a CERN fellowship consistently unlocks direct PhD admissions to premier institutions (MIT, Stanford, Oxford, Cambridge) and establishes high-leverage research networks.",
+      "opportunity_meta": {
+        "is_opportunity": true,
+        "deadline": "2027-01-26",
+        "funding_or_reward": "Fully Funded (CHF 92/day allowance + Flights + Insurance)",
+        "eligibility": "Undergraduate/Master's students in Physics, Engineering, Computing, or Mathematics with ≥3 years completed"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "High-Luminosity LHC (HL-LHC)",
+            "definition": "A major multi-year upgrade to CERN's Large Hadron Collider designed to increase particle collision rates by a factor of 10, requiring breakthrough detector instrumentation."
+          },
+          {
+            "term": "WLCG (Worldwide LHC Computing Grid)",
+            "definition": "A global computing infrastructure network that connects over 170 computer centers across 42 countries to analyze and store petabytes of experimental particle physics data."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "CERN Careers Official Portal",
+          "source_type": "OPPORTUNITY_PORTAL",
+          "credibility_note": "Primary sovereign intergovernmental research organization announcement.",
+          "original_url": "https://careers.cern/summer",
+          "discussion_or_secondary_url": "https://home.cern/news"
+        }
+      }
+    },
+    {
+      "id": "opp-singapore-astar-arap-phd-fellowship-2027",
+      "topic_slug": "opp-astar-research-attachment-programme-singapore-2027",
+      "type": "OPPORTUNITY",
+      "category": "OPPORTUNITIES",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "A*STAR Research Attachment Programme (ARAP) 2027: Funded Graduate Research in Singapore",
+      "summary_points": [
+        "Singapore's Agency for Science, Technology and Research (A*STAR) has opened rolling applications for the 2027 Research Attachment Programme (ARAP) for international research scholars.",
+        "Selected candidates collaborate directly between Singapore's premier research institutes (such as IHPC, I2R, and IMRE) and global partner universities for 1 to 2 years.",
+        "Fellows receive a monthly stipend of SGD 2,700–3,200, medical insurance coverage, and direct relocation allowances."
+      ],
+      "why_it_matters": "Singapore represents the technological capital of Southeast Asia; this program offers Bangladeshi engineers a streamlined, fully funded launchpad to transition from local undergraduate studies into high-impact microelectronics and AI doctoral research.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": true,
+        "deadline": "2027-02-28",
+        "funding_or_reward": "Fully Funded (SGD 2,700–3,200/mo + Travel + Insurance)",
+        "eligibility": "Undergraduate seniors or Master's students in STEM planning doctoral research"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "A*STAR",
+            "definition": "Singapore's lead public agency spearheading economic-oriented research across semiconductors, biomedical sciences, computational engineering, and advanced manufacturing."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "A*STAR Singapore Portal",
+          "source_type": "OPPORTUNITY_PORTAL",
+          "credibility_note": "Official Singapore government statutory board research portal.",
+          "original_url": "https://www.a-star.edu.sg/Scholarships/for-graduate-studies/a-star-research-attachment-programme",
+          "discussion_or_secondary_url": "https://www.a-star.edu.sg"
+        }
+      }
+    },
+    {
+      "id": "opp-ict-division-bangladesh-smart-fellowship-2027",
+      "topic_slug": "opp-ict-division-bangladesh-smart-rd-grants-2027",
+      "type": "OPPORTUNITY",
+      "category": "OPPORTUNITIES",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "ICT Division Opens 2026–2027 National R&D Grants for Emerging Tech Prototyping",
+      "summary_points": [
+        "The Information and Communication Technology (ICT) Division of Bangladesh announced the 2026–2027 Call for Proposals for university research teams and early-stage student deep-tech ventures.",
+        "Grants range from BDT 5 Lakh to BDT 25 Lakh per project across national priority verticals: edge AI for precision agriculture, smart microgrid management, IoT flood sensors, and localized cyber-defense.",
+        "Proposals require at least one faculty principal investigator and active undergraduate/postgraduate student researchers enrolled at an accredited Bangladeshi engineering or general university."
+      ],
+      "why_it_matters": "For MIST student capstone groups and campus engineering clubs, this provides non-dilutive domestic seed capital to build physical hardware prototypes, procure testing instruments, and file local patents without personal out-of-pocket expenses.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": true,
+        "deadline": "2027-01-15",
+        "funding_or_reward": "BDT 5,00,000 to 25,00,000 Grant (Non-Dilutive)",
+        "eligibility": "Bangladeshi undergraduate/graduate students partnered with university faculty PIs"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Non-Dilutive Funding",
+            "definition": "Financial capital provided via grants or subsidies that does not require founders to forfeit equity, shares, or operational ownership in their venture."
+          },
+          {
+            "term": "Edge AI",
+            "definition": "The deployment of machine learning algorithms directly on local hardware devices and microcontrollers rather than routing computations to distant cloud servers."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "ICT Division, Government of Bangladesh",
+          "source_type": "OPPORTUNITY_PORTAL",
+          "credibility_note": "Official Ministry of Posts, Telecommunications and Information Technology gazette notice.",
+          "original_url": "https://ictd.gov.bd",
+          "discussion_or_secondary_url": "https://btrc.gov.bd"
+        }
+      }
+    }
+  ]
+}
