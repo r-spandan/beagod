@@ -1,65 +1,5 @@
 [
   {
-    "url": "https://www.bbc.co.uk/news/articles/cmde1lw9y54ko",
-    "title": "US Threatens Export & Capital Ban on Tech Giants Building Hyperscale AI Data Centers Overseas",
-    "topic_slug": "white-house-proposed-ban-us-ai-data-centers-overseas",
-    "timestamp": "2026-11-21T18:57:50.033Z"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY3JlX1Q4VXpOM1lnZ2s3aUdnSmxhOExuMl9PUlVwSUpZclY1R3RSb04wdzljcmNaQzJoOENYYmxCQ2tLaXpma2RhQ3hHeWdwYURDN2ZBaGxYT0k5MkEyVDFubm5GX2FfYWVsd2Q0VkQwTWh6X2x0SF9qZS1kWW8za2Nod0I2QV9DQlVsSHpjRnhRN3ZaUWNjb1dpRHYzdw",
-    "title": "UN Geneva Talks on Regulating AI 'Killer Robots' Collapse into Four-Year Deferral to 2028",
-    "topic_slug": "un-autonomous-weapons-convention-gridlock-geneva",
-    "timestamp": "2026-11-21T18:57:50.033Z"
-  },
-  {
-    "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-    "title": "Cybersecurity Audit of 2M 'Canary Tokens' Exposes Widespread Enterprise Data Leaks Across AI Supply Chains",
-    "topic_slug": "ai-supply-chain-canary-token-data-leak-vulnerability",
-    "timestamp": "2026-11-21T18:57:50.033Z"
-  },
-  {
-    "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-    "title": "METR Benchmark Update Reveals Divergence: Exponential Gains in Code Synthesis, Plateau in Strategic Judgment",
-    "topic_slug": "metr-ai-evaluation-coding-exponential-vs-judgment-plateau",
-    "timestamp": "2026-11-21T18:57:50.033Z"
-  },
-  {
-    "url": "https://www.tbsnews.net",
-    "title": "Bangladesh Bank Tightens Offshore FX Verification, Mandating Real-Time Forensic Clearing for Import LCs Above $50k",
-    "topic_slug": "bangladesh-bank-mandatory-pre-import-lc-verification-forex",
-    "timestamp": "2026-11-21T18:57:50.033Z"
-  },
-  {
-    "url": "https://www.thedailystar.net/business",
-    "title": "NBR Gazette Mandates 100% Digital e-Return Filing for Salaried Citizens, Phasing Out Paper Tax Submissions",
-    "topic_slug": "nbr-bangladesh-mandatory-universal-ereturn-digital-tax-2026",
-    "timestamp": "2026-11-21T18:57:50.033Z"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaUFLdlZmeWprX3A2YllLMmlQSXZrYTRIazVMOEExREZuTXFCYThyVUlnR3U0TDg3dGpUeHE5SHJyanJWQUZTRHdwUG5YYTFxVXMtUU5rY1pOVzZkRUxhQ29oUEVUS0NJTWFxcUJmLW9lRE52cGs3N2FLbXZzNmVFNFpXTmZNZnI4S1pWNDB5RWV0UFhUUGlCTVUwNjlWZDMxcXhxS0FvZUdNNWN4UU9jMEw4bWVaOVB0TlE",
-    "title": "Maritime Drone Strike Hits Russia-Bound Bulk Cargo Vessel in Gulf of Finland, Escalating Baltic Flashpoint",
-    "topic_slug": "gulf-of-finland-drone-strike-russian-freighter-maritime-security",
-    "timestamp": "2026-11-21T18:57:50.033Z"
-  },
-  {
-    "url": "https://knight-hennessy.stanford.edu/admission",
-    "title": "Knight-Hennessy Scholars Program 2027 at Stanford University: Fully Funded Graduate Fellowship Across All Disciplines",
-    "topic_slug": "opp-knight-hennessy-scholars-stanford-university-2027",
-    "timestamp": "2026-11-21T18:57:50.033Z"
-  },
-  {
-    "url": "https://www.mitacs.ca/our-programs/globalink-research-internship-students/",
-    "title": "Mitacs Globalink Research Internship (GRI) 2027: Fully Funded 12-Week Undergrad Summer Research in Canada",
-    "topic_slug": "opp-mitacs-globalink-research-internship-canada-2027",
-    "timestamp": "2026-11-21T18:57:50.033Z"
-  },
-  {
-    "url": "http://www.sreda.gov.bd",
-    "title": "SREDA & Power Division Clean Grid Fellowship 2027: National Traineeship for Electrical & Systems Engineers",
-    "topic_slug": "opp-sreda-national-clean-energy-grid-engineering-fellowship-2027",
-    "timestamp": "2026-11-21T18:57:50.033Z"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOWM5Vm8yZ0dtNTRyRFIxYjc0R3ZZMEwxeGNsT0dUWXV6STNtU2VXN0tkY1ROZHdWVkpwWHF3NXpQMk16SS1TU2VwVUJSSUtpek9FcHVmNE80eTBjNzFqdHVIa2NHSUp1WHBXRWZDMEFKUHJfNVB5cHZGT0JCUng0cktmRXowWVd4T0JyZ1RzQW5ubTk0OUZHSE11aDE0SkJjZENuelpNOGExSXMyc2dDNDNB?oc=5",
     "title": "United States Imposes Sweeping New Tariffs on China and EU Citing Industrial Overcapacity",
     "topic_slug": "us-sweeping-tariffs-china-eu-overcapacity-trade-war",
@@ -418,5 +358,65 @@
     "title": "Applications Open: Jane Street Quantitative Trading & Research Fellowship 2027",
     "topic_slug": "opp-jane-street-graduate-quant-trading-fellowship-2027",
     "timestamp": "2026-12-05T07:05:33.883Z"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+    "title": "Very Low Earth Orbit Disruption: Air-Breathing Electric Propulsion Clears Ground-Atmosphere Ingestion Milestones",
+    "topic_slug": "vleo-abep-satellite-propulsion-breakthrough",
+    "timestamp": "2026-12-05T20:12:45.648Z"
+  },
+  {
+    "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
+    "title": "Beirut Crisis Escalates: Hezbollah Mounts Direct Political Campaign Against State Judicial Council Over Weapons Sovereignty",
+    "topic_slug": "lebanon-hezbollah-judicial-council-confrontation",
+    "timestamp": "2026-12-05T20:12:45.648Z"
+  },
+  {
+    "url": "https://www.tbsnews.net/bangladesh/energy",
+    "title": "Citizen Energy Policy: BERC Mandates Transparent Automated Pricing Formula for Domestic Fuel and Power",
+    "topic_slug": "berc-fuel-dynamic-pricing-formula-directive",
+    "timestamp": "2026-12-05T20:12:45.648Z"
+  },
+  {
+    "url": "https://mof.gov.bd/site/view/notices",
+    "title": "Governance Reform: Interim Administration Mandates Universal Digital Asset Disclosures for Megaproject Directors",
+    "topic_slug": "bangladesh-white-paper-mandatory-asset-disclosure",
+    "timestamp": "2026-12-05T20:12:45.648Z"
+  },
+  {
+    "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+    "title": "Autonomous Disaster Response: Heterogeneous Quadruped & Drone Swarms Win DARPA Triage Challenge",
+    "topic_slug": "darpa-autonomous-multi-agent-triage-robotics",
+    "timestamp": "2026-12-05T20:12:45.648Z"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkV2eGE0TnpHZWYyS0pZbzJUcWRWRlJuY3Y5eUwxSjFRemplekE0QWpwQmF4cFRGdDZaQk1KVDZPYVNnVU9rWDU5VkRGNDlrMGxSaHhOREJVeWRFOE9uX0hpbXRnLWVmbnV5Vm1MUXkxcEpGYVJYXzFzWjJiSG43X2k4a25WVkRRYW1wTTlKdEJCNFgyQlpGNw?oc=5",
+    "title": "Cyber Warfare Evolution: British Intelligence Declassifies Assessment on State-Sponsored Autonomous Cognitive Disruption",
+    "topic_slug": "mi6-warns-ai-cognitive-warfare-cyber-sabotage",
+    "timestamp": "2026-12-05T20:12:45.648Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+    "title": "Military Justice Milestone: US Armed Forces Carry Out First Firing Squad Execution Since 1945",
+    "topic_slug": "us-military-executes-hasan-firing-squad-precedent",
+    "timestamp": "2026-12-05T20:12:45.648Z"
+  },
+  {
+    "url": "https://robotics.ethz.ch/education/robotics-student-fellowship.html",
+    "title": "Flagship Global Fellowship: ETH Zurich Robotics Student Fellowship (RSF) 2027 Opens for Engineering Undergrads",
+    "topic_slug": "eth-zurich-robotics-student-fellowship-2027",
+    "timestamp": "2026-12-05T20:12:45.648Z"
+  },
+  {
+    "url": "https://www.daad.de/en/study-and-research-in-germany/scholarships/",
+    "title": "STEM Global Internship: DAAD WISE 2027 Fellowship Opens for South Asian Engineering Undergraduates",
+    "topic_slug": "daad-wise-germany-stem-internship-fellowship-2027",
+    "timestamp": "2026-12-05T20:12:45.648Z"
+  },
+  {
+    "url": "https://www.bloomberg.com/company/careers/technology/engineering/",
+    "title": "High-Leverage Tech Career: Bloomberg Global Software Engineering & Data Fast-Track Opens for 2027",
+    "topic_slug": "bloomberg-global-software-engineering-quant-internship-2027",
+    "timestamp": "2026-12-05T20:12:45.648Z"
   }
 ]
