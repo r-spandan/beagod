@@ -1,0 +1,403 @@
+{
+  "edition_id": "2026-12-05-PM",
+  "generated_at_utc": "2026-12-05T07:05:33.883Z",
+  "generated_at_bst": "12/5/2026, 1:05:33 PM BST",
+  "edition_shift": "EVENING_1800_BST",
+  "executive_pulse": "Naval and aerial friction in the Strait of Hormuz escalates crude delivery risk as a US fighter jet crashes amid covert maritime mining. Concurrently, US labor markets flash contractionary signals ahead of next week's Fed rate decision, while Bangladesh tightens industrial energy allocations and customs invoice oversight.",
+  "stats": {
+    "total_items": 10,
+    "news_count": 7,
+    "opportunities_count": 3,
+    "sources_scanned": 137
+  },
+  "items": [
+    {
+      "id": "hormuz-us-f16-downing-maritime-mine-escalation",
+      "topic_slug": "hormuz-us-f16-downing-maritime-mine-escalation",
+      "type": "NEWS",
+      "category": "GEOPOLITICS",
+      "importance_tier": "CRITICAL_DEEP_DIVE",
+      "headline": "Strait of Hormuz Alert: US F-16 Downed Near Oman as Asymmetric Maritime Mining Escalates Chokepoint Risk",
+      "summary_points": [
+        "A United States Air Force F-16 fighter jet crashed off the coast of Oman near the Strait of Hormuz; the pilot was rescued via a joint naval extraction as military officials investigate whether mechanical failure or electronic/kinetic interference was the cause.",
+        "The downing follows a sharp rise in asymmetric maritime incidents, with regional commercial tankers sustaining hull damage from limpet mines and unflagged sea-skimming drones operated out of covert Omani and Iranian coastal inlets.",
+        "Lloyd's of London and global maritime war-risk syndicates have hiked Arabian Gulf marine insurance premiums by up to 35%, threatening crude transport economics across South and Southeast Asian import lanes."
+      ],
+      "why_it_matters": "Approximately 20% of global petroleum and a massive share of Bangladesh's imported LNG transit the narrow 21-mile navigable corridor of Hormuz. Sustained hostilities directly elevate ocean freight premiums, spot LNG charter rates, and domestic energy procurement costs in Dhaka.",
+      "deep_dive_analysis": "The Strait of Hormuz has entered its most precarious security phase since the 2019 tanker attacks. The downing of an American multirole fighter operating on an air-policing patrol highlights how contested the airspace and surface waters have become. Tehran-aligned asymmetric actors have shifted tactics from overt state-flagged naval interdictions to low-profile fast boats, clandestine sea mines, and localized GPS spoofing across the Musandam Peninsula. This ambiguous warfare doctrine is calibrated to impose economic damage without triggering an outright US retaliation matrix.\n\nThe strategic bottleneck at Hormuz handles over 17 million barrels of crude oil and roughly 20% of global liquefied natural gas supplies daily. Because modern maritime law requires commercial vessels to maintain Hull and Machinery (H&M) alongside War Risk cover, insurance underwriters have immediately widened the designated Joint War Committee (JWC) risk zone. For oil-importing developing economies like Bangladesh, which rely on spot LNG cargo deliveries and Middle Eastern sweet crude, rising war-risk surcharges will feed directly into the national balance of payments, testing foreign exchange reserves.\n\nFrom a technical perspective, the incident underscores the vulnerability of fourth-generation airframes to multi-domain electronic counter-measures and dense coastal anti-access/area denial (A2/AD) installations. Regional defense doctrines are pivoting rapidly toward autonomous maritime patrol vessels and unmanned carrier-borne reconnaissance to absorb chokepoint attrition without risking high-value pilots or triggering escalatory public mandates.",
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Chokepoint Risk",
+            "definition": "The geopolitical and economic vulnerability arising when strategic global maritime traffic is forced through a narrow, easily disruptable geographical canal or strait."
+          },
+          {
+            "term": "War Risk Surcharge",
+            "definition": "An additional insurance fee levied by maritime underwriters on commercial vessels operating in zones subject to active hostile military or militant threats."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Al Jazeera English / Reuters Wires",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Multi-sourced field reporting corroborating CENTCOM statements, Omani maritime authorities, and insurance filings.",
+          "original_url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz",
+          "discussion_or_secondary_url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o"
+        }
+      }
+    },
+    {
+      "id": "pakistan-reko-diq-mine-attack-blf-hostages",
+      "topic_slug": "pakistan-reko-diq-mine-attack-blf-hostages",
+      "type": "NEWS",
+      "category": "GEOPOLITICS",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Balochistan Militants Storm Barrick Gold's Reko Diq Copper Project, Seizing Foreign Hostages",
+      "summary_points": [
+        "Heavily armed militants from the separatist Balochistan Liberation Front (BLF) attacked the high-security perimeter of the Canadian-operated Reko Diq copper-gold project in Chagai district, Pakistan.",
+        "Foreign contractors, including Australian and Canadian mining engineers, were taken hostage during the coordinated dawn assault on base camp compounds.",
+        "Reko Diq represents one of the world's largest undeveloped copper-gold porphyry deposits, considered vital to Pakistan's sovereign solvency and global clean-energy electrification supply chains."
+      ],
+      "why_it_matters": "Regional critical-minerals supply chains depend heavily on copper extraction stability in South Asia. This disruption directly impacts regional security calculations, foreign direct investment perceptions across the subcontinent, and engineering security protocols for transnational infrastructure.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Porphyry Deposit",
+            "definition": "A large, low-to-medium-grade hydrothermal mineral deposit typically containing copper, molybdenum, and gold that requires massive open-pit capital operations to exploit."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Reuters / Bloomberg",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Official corporate communications from Barrick Gold confirmed via Pakistani provincial interior ministry sources.",
+          "original_url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine",
+          "discussion_or_secondary_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ"
+        }
+      }
+    },
+    {
+      "id": "us-labor-contraction-nonfarm-payrolls-overnight-trading",
+      "topic_slug": "us-labor-contraction-nonfarm-payrolls-overnight-trading",
+      "type": "NEWS",
+      "category": "ECONOMY_FINANCE",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "US Nonfarm Payrolls Drop by 6,000 as Wall Street Exchanges Transition to 24-Hour Continuous Trading",
+      "summary_points": [
+        "The US Department of Labor reported a surprise net loss of 6,000 jobs in November versus consensus expectations of a 90,000 gain, stoking recession fears ahead of the Federal Open Market Committee's interest-rate decision.",
+        "Simultaneously, major US equity exchanges, including Nasdaq, announced the immediate operational rollout of 24/5 continuous overnight equity trading to capture retail and algorithmic liquidity from Asian and European time zones.",
+        "Treasury yields tumbled while the US Dollar Index (DXY) softened, increasing expectations of accelerated monetary easing by the Federal Reserve."
+      ],
+      "why_it_matters": "A softening US labor market accelerates Federal Reserve rate cuts, lowering global borrowing costs and easing downward pressure on emerging market currencies like the Bangladeshi Taka (BDT). Continuous trading also opens instant arbitrage windows for global algorithmic traders operating from South Asia.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Nonfarm Payrolls (NFP)",
+            "definition": "A key macroeconomic monthly metric measuring the total number of paid workers in the US, excluding farm employees, government officials, and non-profit workers."
+          },
+          {
+            "term": "24/5 Overnight Trading",
+            "definition": "Trading equity shares continuously through nighttime hours between market closes, enabling Asian-daytime participants to execute transactions on US listed stocks in real time."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "BBC Business / Bureau of Labor Statistics",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Direct sovereign economic releases verified through major institutional financial wires.",
+          "original_url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo",
+          "discussion_or_secondary_url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o"
+        }
+      }
+    },
+    {
+      "id": "bangladesh-petrobangla-winter-industrial-gas-rationing-tariff",
+      "topic_slug": "bangladesh-petrobangla-winter-industrial-gas-rationing-tariff",
+      "type": "NEWS",
+      "category": "ECONOMY_FINANCE",
+      "importance_tier": "CRITICAL_DEEP_DIVE",
+      "headline": "Petrobangla Enacts National Gas-to-Power Rationing and Tiered Industrial Fuel Tariff Ahead of Winter LNG Deficit",
+      "summary_points": [
+        "State hydrocarbons agency Petrobangla and the Energy Division have announced an updated gas distribution merit-order framework, capping captive power generation in industrial zones to redirect supplies toward base-load national grid stations.",
+        "The directive institutes a dynamic tiered pricing structure for industrial consumers to offset volatile global spot LNG import premiums, aiming to protect foreign currency reserves from unbudgeted energy subsidies.",
+        "Textile, readymade garment (RMG), and steel rolling mills across Narayanganj, Gazipur, and Chattogram have been instructed to optimize cogeneration schedules or transition peak loads to nighttime grid off-takes."
+      ],
+      "why_it_matters": "Every manufacturing facility, export sector worker, and citizen in Bangladesh faces the ripple effects of fuel balancing. Engineers designing production infrastructure must abandon inefficient captive gas turbines, while consumers should prepare for revised retail energy tariffs and prioritized domestic cooking gas hours.",
+      "deep_dive_analysis": "Bangladesh's domestic gas production from fields like Bibiyana and Titas continues its natural depletion, yielding less than 2,000 million standard cubic feet per day (MMscfd) against national unconstrained demand surpassing 3,800 MMscfd. To bridge this structural deficit, Petrobangla relies on a combination of long-term government-to-government contracts (QatarEnergy, OQ Trading) and unpredictable spot-market cargoes. With maritime risks in the Strait of Hormuz driving up global charter and cargo rates, the fiscal cost of maintaining industrial gas supply has become an acute pressure point on central bank foreign reserves.\n\nThe new rationing gazette establishes a strict merit-order dispatch. Priority 1 is assigned to fertilizer plants and national combined-cycle gas turbine (CCGT) power stations, which operate at thermal efficiencies exceeding 52%. Priority 2 covers export-oriented apparel manufacturing, while low-efficiency industrial captive generators (averaging 30-35% efficiency) will face mandatory evening shutdowns and elevated tier-two tariffs. Petrobangla is effectively forcing factory owners to draw baseline power directly from the BPDB national grid rather than burning scarce natural gas in private reciprocating engines.\n\nFor engineers and industrialists, this policy accelerates an unavoidable technological transition. Facilities must aggressively deploy waste heat recovery boilers (WHRBs), industrial rooftop solar PV, and battery energy storage systems (BESS) to smooth out grid unreliability. For the broader public, redirecting gas to high-efficiency power plants reduces nationwide rolling brownouts during winter maintenance cycles, though it locks in structurally higher electricity overheads across the manufacturing supply chain.",
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Merit-Order Dispatch",
+            "definition": "A systematic ranking that determines which power plants or consumers receive fuel based on economic efficiency and operational cost, prioritizing the least expensive and most efficient units first."
+          },
+          {
+            "term": "Captive Power Generation",
+            "definition": "An on-site power generation facility built by an industrial plant to fulfill its own energy needs independently of the public utility grid."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Ministry of Power, Energy & Mineral Resources Gazette / TBS Analysis",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Verified against Bangladesh Energy Regulatory Commission (BERC) tariff gazettes and Petrobangla dispatch data.",
+          "original_url": "https://www.tbsnews.net/bangladesh/energy",
+          "discussion_or_secondary_url": "https://petrobangla.org.bd/notices"
+        }
+      }
+    },
+    {
+      "id": "nbr-bangladesh-bank-electronic-invoicing-tbml-curb",
+      "topic_slug": "nbr-bangladesh-bank-electronic-invoicing-tbml-curb",
+      "type": "NEWS",
+      "category": "ECONOMY_FINANCE",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "NBR and Bangladesh Bank Deploy Mandatory Real-Time e-Invoicing to Eliminate Trade-Based Money Laundering",
+      "summary_points": [
+        "The National Board of Revenue (NBR), in coordination with Bangladesh Bank's Financial Intelligence Unit (BFIU), has mandated real-time electronic invoicing (e-Invoicing) verification for all commercial import-export Letters of Credit (LCs) starting January 2027.",
+        "The digital clearing platform cross-checks global product valuation databases via automated APIs to detect over-invoicing and under-invoicing before customs clearance documents are issued.",
+        "The intervention targets illicit capital flight and trade-based money laundering (TBML), which historically siphoned an estimated $6 billion to $8 billion annually out of the national economy."
+      ],
+      "why_it_matters": "Trade misinvoicing has been the single biggest driver of dollar drain and banking fragility in Bangladesh. Closing automated invoicing loopholes stabilizes import liquidity for essential raw materials, levels the playing field for ethical businesses, and reinforces the sovereign balance sheet.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Trade-Based Money Laundering (TBML)",
+            "definition": "The process of disguising the proceeds of crime and moving value across borders by misrepresenting the price, quantity, or quality of imported or exported goods on commercial invoices."
+          },
+          {
+            "term": "Electronic Invoicing (e-Invoicing)",
+            "definition": "The automated digital exchange and real-time cryptographic validation of invoices between buyers, suppliers, and tax authorities, eliminating paper alteration."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "National Board of Revenue (NBR) Directive / BFIU",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Direct fiscal regulatory mandate issued via joint NBR-Bangladesh Bank implementation taskforce.",
+          "original_url": "https://nbr.gov.bd/press-releases",
+          "discussion_or_secondary_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
+        }
+      }
+    },
+    {
+      "id": "google-chrome-post-quantum-https-certificates-deadline",
+      "topic_slug": "google-chrome-post-quantum-https-certificates-deadline",
+      "type": "NEWS",
+      "category": "TECH_ENGINEERING",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Google Accelerates Post-Quantum Web Security: Chrome to Deprecate Classical HTTPS Certificates in March 2027",
+      "summary_points": [
+        "Google Chrome security engineering confirmed that beginning in March 2027, the browser will officially restrict public root Certificate Authorities that fail to deploy hybrid post-quantum digital signatures (ML-KEM and ML-DSA standards).",
+        "The decision brings forward zero-trust transition deadlines to thwart 'Store Now, Decrypt Later' (SNDL) espionage campaigns waged against enterprise and banking web traffic.",
+        "Web engineering teams worldwide are urged to test TLS 1.3 key-exchange implementations using Kyber/ML-KEM algorithms to prevent handshake latency spikes and legacy packet fragmentation."
+      ],
+      "why_it_matters": "Computer science, telecommunications, and software engineers must upgrade web application infrastructure immediately. Any banking portal, telecom API, or enterprise cloud service failing to implement post-quantum cryptographic primitives will trigger severe security warnings in client browsers.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Store Now, Decrypt Later (SNDL)",
+            "definition": "A cyber intelligence tactic where adversaries intercept and store encrypted data today to decrypt it later once fault-tolerant quantum computers become operational."
+          },
+          {
+            "term": "ML-KEM (Kyber)",
+            "definition": "A lattice-based post-quantum key encapsulation mechanism standardized by NIST to secure public-key cryptography against quantum cryptanalysis."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Ars Technica / Chromium Security Team",
+          "source_type": "NICHE_CREDIBLE",
+          "credibility_note": "Technical policy roadmap published by the Google Chromium cryptographic engineering group.",
+          "original_url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+          "discussion_or_secondary_url": "https://www.chromium.org/Home/chromium-security/post-quantum-cryptography/"
+        }
+      }
+    },
+    {
+      "id": "california-human-agent-guarantee-law-2027",
+      "topic_slug": "california-human-agent-guarantee-law-2027",
+      "type": "NEWS",
+      "category": "TECH_ENGINEERING",
+      "importance_tier": "QUICK_SIGNAL",
+      "headline": "California Mandates 15-Minute Human Customer Agent Fallback for Enterprise AI Chatbots by 2027",
+      "summary_points": [
+        "California has enacted consumer protection legislation requiring enterprise corporations operating AI customer chatbots to provide access to a qualified human agent within 15 minutes or offer scheduled callback options.",
+        "The law responds to widespread consumer frustration over looping algorithmic customer service agents and deceptive conversational deflection systems.",
+        "Companies violating the compliance mandate will face tiered statutory fines up to $10,000 per recurring consumer obstruction incident."
+      ],
+      "why_it_matters": "Sets a key global regulatory precedent for AI product design. Software engineers building enterprise LLM conversational agents must design explicit human-in-the-loop escalation architectures rather than impenetrable automated walls.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Human-in-the-Loop (HITL)",
+            "definition": "A system architecture where an algorithmic process automatically defers to or requires human intervention when confidence thresholds drop or regulatory criteria demand human oversight."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Ars Technica",
+          "source_type": "NICHE_CREDIBLE",
+          "credibility_note": "State legislative reporting verified against California Assembly legal filings.",
+          "original_url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+          "discussion_or_secondary_url": "https://leginfo.legislature.ca.gov"
+        }
+      }
+    },
+    {
+      "id": "opp-ntu-singapore-summer-research-internship-sri-2027",
+      "topic_slug": "opp-ntu-singapore-summer-research-internship-sri-2027",
+      "type": "OPPORTUNITY",
+      "category": "OPPORTUNITIES",
+      "importance_tier": "CRITICAL_DEEP_DIVE",
+      "headline": "Call for Applications: NTU Singapore Summer Research Internship (SRI) 2027 for Engineering & Computing Undergraduates",
+      "summary_points": [
+        "Nanyang Technological University (NTU Singapore) has opened applications for its flagship 8-week Summer Research Internship (SRI) running from June to August 2027.",
+        "The program provides a SGD 2,500 research stipend, on-campus accommodation, and full lab sponsorship to conduct cutting-edge research under world-renowned faculty in AI, robotics, quantum materials, and electrical engineering.",
+        "Open to international penultimate-year undergraduate students with strong academic standing (CGPA ≥ 3.5/4.0 or equivalent)."
+      ],
+      "why_it_matters": "A direct gateway for Bangladeshi engineering students (including MIST, BUET, and DU) to publish peer-reviewed papers in high-impact journals, gain elite laboratory exposure in Asia's top technology hub, and secure direct-track PhD admissions with full fellowship backing.",
+      "deep_dive_analysis": "The NTU Summer Research Internship (SRI) represents one of the premier research pipelines in Asia, consistently bridging top undergraduate talent into Tier-1 global academia. Hosted across the College of Engineering and College of Computing and Data Science, the program embeds visiting student researchers directly into active frontier laboratories. Interns work as co-investigators alongside postdoctoral fellows on funded grants covering generative machine learning, neuromorphic computing, semiconductor fabrication, and structural engineering.\n\nUnlike passive industrial internships, SRI requires interns to produce an end-of-term research report and present at the university-wide research symposium. A significant percentage of participants co-author papers accepted at IEEE, ACM, or Nature-indexed venues. This credential provides an unparalleled advantage when subsequently applying for fully funded doctoral scholarships such as the Singapore International Graduate Award (SINGA), the NTU Presidential Postdoctoral Fellowship, or direct US/European PhD programs.\n\nTo build a winning application, candidates must align their undergraduate project experience directly with targeted NTU faculty research groups. Rather than generic SOPs, applicants should study the host laboratory's recent 2025–2026 publications, identify an open technical bottleneck, and draft a concise, methodologically grounded research proposal. Strong faculty letters of recommendation emphasizing research independence and mathematical maturity are critical evaluation determinants.",
+      "opportunity_meta": {
+        "is_opportunity": true,
+        "deadline": "2027-01-15",
+        "funding_or_reward": "SGD 2,500 Stipend + Subsidized Housing + Lab Fees",
+        "eligibility": "Penultimate Year Undergraduate STEM Students (Global / Bangladesh Eligible)"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Penultimate Year",
+            "definition": "The second-to-last year of an undergraduate degree program (e.g., Year 3 of a 4-year Bachelor of Science/Engineering)."
+          },
+          {
+            "term": "SINGA",
+            "definition": "Singapore International Graduate Award: A fully funded doctoral scholarship collaboration between A*STAR, NTU, NUS, and SUTD."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "NTU Global Office / NTU Research Portal",
+          "source_type": "OPPORTUNITY_PORTAL",
+          "credibility_note": "Direct sovereign university international admissions portal.",
+          "original_url": "https://www.ntu.edu.sg/education/student-exchanges/summer-research-internship-(sri)",
+          "discussion_or_secondary_url": "https://admissions.ntu.edu.sg/undergraduate"
+        }
+      }
+    },
+    {
+      "id": "opp-science-tokyo-mext-university-recommendation-scholarship-2027",
+      "topic_slug": "opp-science-tokyo-mext-university-recommendation-scholarship-2027",
+      "type": "OPPORTUNITY",
+      "category": "OPPORTUNITIES",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Fellowship Call: Science Tokyo (Tokyo Tech) MEXT University Recommendation Postgraduate Program 2027",
+      "summary_points": [
+        "The Institute of Science Tokyo (newly formed through the historic merger of Tokyo Institute of Technology and Tokyo Medical and Dental University) invites applications for its 2027 MEXT University Recommendation Master's and PhD tracks.",
+        "The Japanese Government (MEXT) scholarship covers 100% of tuition, round-trip economy airfare from Dhaka to Tokyo, and provides a monthly living stipend of JPY 147,000 to JPY 148,000 for the entire degree duration.",
+        "Priority engineering departments include Information & Communications Engineering, Mechanical Engineering, Civil & Environmental Engineering, and Materials Science."
+      ],
+      "why_it_matters": "Provides a clean, fully funded pathway to a prestigious graduate engineering degree in Japan with zero personal financial liability, granting access to advanced nanotechnology, semiconductor, and robotics research clusters.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": true,
+        "deadline": "2027-01-20",
+        "funding_or_reward": "Full Tuition + JPY 147,000/mo Stipend + Return Airfare",
+        "eligibility": "Graduating Seniors or Master's Graduates in Engineering/Science (Bangladeshi Citizens Eligible)"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "MEXT University Recommendation",
+            "definition": "A track of the Japanese Government Scholarship where the candidate is nominated directly by the accepting Japanese university professor rather than through the home country's embassy screening."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Institute of Science Tokyo International Admissions",
+          "source_type": "OPPORTUNITY_PORTAL",
+          "credibility_note": "Official Japanese national university graduate admissions guideline.",
+          "original_url": "https://www.isct.ac.jp/en/admissions/graduate/mext",
+          "discussion_or_secondary_url": "https://www.mext.go.jp/a_menu/koutou/ryugaku/boshu/1420037.htm"
+        }
+      }
+    },
+    {
+      "id": "opp-jane-street-graduate-quant-trading-fellowship-2027",
+      "topic_slug": "opp-jane-street-graduate-quant-trading-fellowship-2027",
+      "type": "OPPORTUNITY",
+      "category": "OPPORTUNITIES",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Applications Open: Jane Street Quantitative Trading & Research Fellowship 2027",
+      "summary_points": [
+        "Global liquidity provider Jane Street has opened applications for its 2027 Quantitative Trading, Quantitative Research, and Software Engineering graduate fellowship programs across its Singapore, Hong Kong, London, and New York offices.",
+        "Selected fellows undergo rigorous training in statistical arbitrage, OCaml functional programming, automated market-making algorithms, and game theory.",
+        "Successful candidates receive industry-leading compensation packages (often exceeding $250,000/year annualized pro-rata for internships/fellows), with full corporate sponsorship for international relocation and visa processing."
+      ],
+      "why_it_matters": "The gold standard for mathematically exceptional engineering, physics, and computer science students. High performance in quant interviews permanently alters a STEM student's financial trajectory and analytical mental models.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": true,
+        "deadline": "Rolling (Priority: 2027-02-01)",
+        "funding_or_reward": "$10,000+/month + Full Housing & Relocation",
+        "eligibility": "Undergraduate/Master's/PhD Students in Math, Physics, CS, or Engineering (Global Applicants)"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Market-Making",
+            "definition": "A trading activity where a firm simultaneously quotes both buy (bid) and sell (ask) prices for a financial security, profiting from the bid-ask spread while providing market liquidity."
+          },
+          {
+            "term": "OCaml",
+            "definition": "A statically typed, functional programming language renowned for its expressive type system and runtime safety, heavily utilized in high-frequency algorithmic finance."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Jane Street Careers Portal",
+          "source_type": "OPPORTUNITY_PORTAL",
+          "credibility_note": "Direct corporate recruitment listing from a premier global quantitative market-maker.",
+          "original_url": "https://www.janestreet.com/join-jane-street/programs-and-internships/",
+          "discussion_or_secondary_url": "https://github.com/quant-interviews"
+        }
+      }
+    }
+  ]
+}

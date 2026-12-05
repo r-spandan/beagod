@@ -1,6 +1,13 @@
 {
-  "latest_edition_id": "2026-12-04-PM",
+  "latest_edition_id": "2026-12-05-PM",
   "editions": [
+    {
+      "edition_id": "2026-12-05-PM",
+      "shift": "PM",
+      "date": "2026-12-05",
+      "label": "2026-12-05 [PM]",
+      "filename": "2026-12-05-PM.json"
+    },
     {
       "edition_id": "2026-12-04-PM",
       "shift": "PM",
