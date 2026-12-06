@@ -1,30 +1,30 @@
 {
-  "edition_id": "2026-12-06-PM",
-  "generated_at_utc": "2026-12-06T06:54:42.479Z",
-  "generated_at_bst": "12/6/2026, 12:54:42 PM BST",
-  "edition_shift": "EVENING_1800_BST",
-  "executive_pulse": "Strategic space deterrence enters uncharted territory as Washington confirms China tested an unprecedented orbital-strike system, while domestic regulatory engines in Dhaka roll out sweeping fiscal e-compliance and unified interbank forex protocols to stabilize national liquidity.",
+  "edition_id": "2026-12-06-AM",
+  "generated_at_utc": "2026-12-06T20:13:14.216Z",
+  "generated_at_bst": "12/7/2026, 2:13:14 AM BST",
+  "edition_shift": "MORNING_0600_BST",
+  "executive_pulse": "Global markets brace for 24/7 equity liquidity as Wall Street begins round-the-clock trading, while Israeli opposition leader Gadi Eisenkot seals a fragile coalition to unseat Benjamin Netanyahu. Domestically, Bangladesh Bank initiates mandatory distressed-asset restructuring frameworks alongside emergency Petrobangla industrial gas allocations ahead of peak winter demand.",
   "stats": {
     "total_items": 10,
     "news_count": 7,
     "opportunities_count": 3,
-    "sources_scanned": 132
+    "sources_scanned": 138
   },
   "items": [
     {
-      "id": "china-orbital-space-weapon-test-us-dod-2026",
-      "topic_slug": "china-orbital-space-weapon-test-dod-breakthrough",
+      "id": "israel-eisenkot-coalition-deal-2026",
+      "topic_slug": "israel-eisenkot-coalition-ousts-netanyahu-knesset-vote",
       "type": "NEWS",
-      "category": "TECH_ENGINEERING",
+      "category": "GEOPOLITICS",
       "importance_tier": "CRITICAL_DEEP_DIVE",
-      "headline": "Pentagon Confirms China Flight-Tested Unprecedented Class of Orbital Space Weapon",
+      "headline": "Eisenkot Secures Coalition Agreement to Unseat Netanyahu Ahead of Pivotal Knesset Confidence Vote",
       "summary_points": [
-        "United States defense officials confirmed that the Chinese People's Liberation Army (PLA) conducted an operational orbital test of an asymmetric space-strike weapon possessing capabilities previously unseen in any global arsenal.",
-        "The system combines long-duration low-Earth orbital maneuvering with an aerodynamic hypersonic glide re-entry phase, negating traditional polar early-warning radar tracking architectures.",
-        "Western aerospace defense analysts warn that the operationalization of orbital-release glide payloads renders ground-based missile intercept networks structurally obsolete."
+        "Gadi Eisenkot, leader of the centrist Yashar alliance and former IDF Chief of General Staff, formally notified President Isaac Herzog that he has assembled a 62-seat coalition majority in the 120-member Knesset.",
+        "The pact brings together centrist factions, secular right-wing defectors, and left-leaning parties under a joint platform centered on finalizing a comprehensive hostage-ceasefire treaty in Gaza and instituting universal military conscription.",
+        "Outgoing Prime Minister Benjamin Netanyahu has denounced the incoming coalition as an existential vulnerability, setting the stage for an intense parliamentary ratification debate scheduled for later this week."
       ],
-      "why_it_matters": "For aerospace and mechanical engineering students in Bangladesh, this shift signals the obsolescence of classic Ballistic Missile Early Warning Systems (BMEWS). Geopolitically, it accelerates the militarization of Low Earth Orbit (LEO) and will force sweeping export controls on advanced telemetry, carbon-carbon composite heat shielding, and guidance avionics across Asian supply chains.",
-      "deep_dive_analysis": "The newly disclosed test bridges the technical gap between Fractional Orbital Bombardment Systems (FOBS) and variable-trajectory hypersonic glide vehicles (HGVs). Unlike legacy intercontinental ballistic missiles (ICBMs) that follow deterministic Keplerian parabolas through apogees exceeding 1,000 kilometers, this weapon maintains a low-altitude orbital insertion trajectory before utilizing cold-gas RCS thrusters to decelerate and execute an unannounced atmospheric re-entry. By circumventing fixed early-warning radar arrays calibrated for polar trajectories, the vehicle can approach targets from indeterminate vectors, including over the South Pole.\n\nThe engineering breakthrough centers on thermal management and autonomous guidance during trans-atmospheric transition. Flying at Mach 15+ through dense upper atmospheric layers produces plasma sheaths that conventionally cause communications blackouts and extreme aerodynamic drag. China's demonstrated execution indicates mature closed-loop inertial navigation backed by onboard optical terrain correlation, operating independently of satellite GNSS constellations that would be jammed or destroyed in the early minutes of a peer conflict.\n\nThe second-order ramifications will alter international security posture. The United States and NATO allies are compelled to divert billions from conventional naval and missile defense programs into space-based sensor architectures, specifically dense proliferated Low Earth Orbit (pLEO) infrared tracking constellations such as the SDA Tranche tracking layer. For emerging global South engineers, this development elevates orbital mechanics, non-GPS guidance software, and refractory materials science into the most critical dual-use technical disciplines of the decade.",
+      "why_it_matters": "A political transition in Tel Aviv directly dictates Middle Eastern stability, global maritime risk insurance across the Red Sea, and oil price volatility—variables that heavily impact Bangladesh's imported fuel expenditure and retail inflation.",
+      "deep_dive_analysis": "The formation of the Eisenkot coalition marks the most consequential political realignment in Israel in over a decade. After months of deadlocked negotiations following the October snap elections, Eisenkot leveraged deep public fatigue over prolonged regional hostilities, military overstretch, and the polarizing domestic controversy surrounding ultra-Orthodox military exemptions. By bridging ideological divides between nationalist hardliners and liberal centrists, the agreement signals an urgent domestic imperative to shift defense doctrine from open-ended multi-front confrontation toward strategic consolidation.\n\nMechanistically, the transition faces steep immediate hurdles. With an ultra-slim 62-seat margin, any single member of Knesset possesses functional veto power over legislative packages. Benjamin Netanyahu's Likud party and far-right allies have already initiated a high-pressure campaign targeting vulnerable right-leaning coalition defectors prior to the formal swearing-in ceremony. However, if ratified, the new cabinet's first order of business will be unlocking the stalled diplomatic track for regional prisoner swaps, normalizing defense cooperation frameworks with Washington, and stabilizing northern border protocols.\n\nFor emerging economies like Bangladesh, the second-order effects are substantial. A stable diplomatic pivot away from active escalation lowers insurance underwriting surcharges for container traffic rounding the Arabian Peninsula, stabilizes Brent crude benchmarks within predictable trading bands, and defuses geopolitical risks that have constrained South Asian remittance corridors throughout the Gulf Cooperation Council.",
       "opportunity_meta": {
         "is_opportunity": false,
         "deadline": null,
@@ -34,37 +34,37 @@
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "FOBS (Fractional Orbital Bombardment System)",
-            "definition": "A weapon system that launches a warhead into low Earth orbit to bypass conventional radar systems before retro-firing out of orbit toward a target."
+            "term": "Knesset",
+            "definition": "The unicameral national legislature of Israel, consisting of 120 members elected by nationwide proportional representation."
           },
           {
-            "term": "Keplerian Parabola",
-            "definition": "A predictable orbital or suborbital flight path dictated solely by gravity and initial launch velocity, easily tracked by radar."
+            "term": "Confidence Vote",
+            "definition": "A formal parliamentary vote demonstrating that the majority of legislators support the proposed prime minister and cabinet, enabling them to govern."
           }
         ],
         "source_verification": {
-          "primary_source_name": "Ars Technica",
-          "source_type": "NICHE_CREDIBLE",
-          "credibility_note": "Specialized defense aerospace and technological journalism corroborating official Pentagon briefings.",
-          "original_url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
-          "discussion_or_secondary_url": "https://www.reuters.com"
+          "primary_source_name": "Al Jazeera English / Axios Wire",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Direct live coverage cross-verified with institutional confirmations from the Israeli President's office and Axios diplomatic reporting.",
+          "original_url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel",
+          "discussion_or_secondary_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JZklCUnFmSE5sTklCSTA0Vk1DQU9EMy0zZEZ0bWlySUxEc0F3djFSc2U3MjMweWVRdjlpenBzMEhSREFienRMZEVvZHNPaThJOGV0MzBDaDNETkRVdU9OV3VQdDJvdXBraWtKbERyZmFuRjFGM2V1ZGY0VWJOUQ"
         }
       }
     },
     {
-      "id": "jensen-huang-senate-scrutiny-ai-chip-crackdown",
-      "topic_slug": "nvidia-senate-hearing-dual-use-ai-hardware",
+      "id": "wall-street-nasdaq-24-7-trading-rollout",
+      "topic_slug": "wall-street-nasdaq-24-7-continuous-stock-trading-launch",
       "type": "NEWS",
       "category": "ECONOMY_FINANCE",
-      "importance_tier": "STANDARD_BRIEF",
-      "headline": "US Lawmakers Grill Nvidia CEO Over AI Semiconductor Smuggling Routes and Dual-Use Compute",
+      "importance_tier": "CRITICAL_DEEP_DIVE",
+      "headline": "Wall Street Launches 24/7 Continuous Equities Trading Across Five Major US Exchanges",
       "summary_points": [
-        "Nvidia Chief Executive Jensen Huang faced rigorous interrogation before a US Senate subcommittee regarding intermediary transshipments of Blackwell and Hopper architecture chips into restricted jurisdictions.",
-        "Shares of major semiconductor and AI infrastructure providers slipped between 3% and 6% following congressional threats of strict cryptographic serial verification on all export-grade datacenter GPUs.",
-        "Lawmakers signaled forthcoming legislation mandating firmware-level geofencing and zero-trust remote attestation for enterprise AI accelerators operating worldwide."
+        "Major US exchange operators, led by Nasdaq and alternative trading systems, have officially initiated around-the-clock stock trading starting Sunday evening.",
+        "The shift transitions capital markets from discrete trading sessions (pre-market, regular hours, after-hours) to continuous multi-day settlement with algorithmic automated clearing.",
+        "Institutional market makers cite surging demand from retail and sovereign investors across Asian and Middle Eastern time zones seeking real-time hedging against overnight macro events."
       ],
-      "why_it_matters": "If enterprise GPUs mandate mandatory cloud-tethered attestation and strict geofencing, cloud compute providers and research institutions in developing nations like Bangladesh will face harsher KYC compliance, inflating local compute rental costs for startups and student AI researchers.",
-      "deep_dive_analysis": null,
+      "why_it_matters": "For engineers and quantitative analysts, continuous equity markets eliminate the opening bell gap-risk, permanently altering algorithmic trading strategies, latency sensitivity, and global capital allocation across Asian time zones.",
+      "deep_dive_analysis": "The institutional rollout of 24/7 equity trading represents the most fundamental transformation in equity market architecture since the widespread adoption of electronic matching engines in the late 1990s. Traditionally, US equities were constrained by rigid operational windows—a 9:30 AM to 4:00 PM EST core session, buffered by illiquid extended hours. By expanding matching engines across a continuous 24-hour cycle five to seven days a week, exchanges are dismantling the temporal barriers separating American equity pricing from Asian and European trading desks.\n\nThe operational mechanics demand profound technological adaptations. Broker-dealers and clearinghouses must manage automated margin recalculations, real-time risk surveillance, and continuous order book routing without human intervention during overnight periods. While retail brokerage platforms tout democratized access, tier-one liquidity providers caution that off-hours liquidity may suffer from elevated bid-ask spreads and severe flash-crash vulnerabilities during sudden macroeconomic announcements or geopolitical surprises.\n\nFor technical professionals, fintech builders, and quantitative traders operating from Bangladesh, this paradigm shift collapses the traditional time zone disadvantage. Engineers building algorithmic trading software, API execution pipelines, and risk engines can now execute and backtest strategies in real-time during daylight hours in Dhaka (BST), leveling the structural playing field for non-US institutional participation and financial engineering talent.",
       "opportunity_meta": {
         "is_opportunity": false,
         "deadline": null,
@@ -74,36 +74,36 @@
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "Remote Hardware Attestation",
-            "definition": "A cryptographic mechanism where a hardware chip proves its true identity, physical location, and software state to a remote server before decrypting workloads."
+            "term": "Continuous Trading",
+            "definition": "A market mechanism where buy and sell orders are matched immediately as they arrive at the exchange, rather than pooled for batch auctions at specific opening hours."
           },
           {
-            "term": "Geofencing",
-            "definition": "Using software or telemetry to restrict the operational functionality of physical hardware outside authorized geographic boundaries."
+            "term": "Bid-Ask Spread",
+            "definition": "The difference between the highest price a buyer is willing to pay and the lowest price a seller is willing to accept; wider spreads reflect lower market liquidity."
           }
         ],
         "source_verification": {
           "primary_source_name": "BBC Business & Finance",
           "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Direct international business coverage of Washington legislative hearings.",
-          "original_url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
-          "discussion_or_secondary_url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/"
+          "credibility_note": "Verified regulatory and corporate exchange filings reported by global macroeconomic wire services.",
+          "original_url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o",
+          "discussion_or_secondary_url": "https://www.ft.com"
         }
       }
     },
     {
-      "id": "bangladesh-bank-interbank-forex-forensic-audit-2026",
-      "topic_slug": "bangladesh-bank-forex-clearing-bank-audits",
+      "id": "us-moscow-unannounced-flight-diplomacy",
+      "topic_slug": "us-moscow-backchannel-flight-cia-ukraine-spring-framework",
       "type": "NEWS",
-      "category": "ECONOMY_FINANCE",
+      "category": "GEOPOLITICS",
       "importance_tier": "STANDARD_BRIEF",
-      "headline": "Bangladesh Bank Activates Real-Time Interbank FX Clearing and Restructures Distressed Bank Boards",
+      "headline": "US Government Aircraft Touches Down in Moscow as CIA Signals Spring Window for Ukraine Peace Talks",
       "summary_points": [
-        "Bangladesh Bank has implemented an automated interbank foreign exchange clearing system, narrowing the informal Kerb market spread and stabilizing the US Dollar interbank rate near BDT 122.50.",
-        "Forensic audits across six undercapitalized private commercial banks uncovered over BDT 45,000 crore in illicit non-performing loans disguised under offshore shell companies.",
-        "The central bank announced liquidity backstops tied to mandatory board reconstitution and the immediate suspension of delinquent corporate credit lines."
+        "Flight tracking records confirmed an unannounced US-registered Boeing 757 government aircraft arrived in Moscow via Riga, sparking intense diplomatic scrutiny.",
+        "The movement coincides with public disclosures from CIA leadership indicating that while combat operations will persist through winter, structural attrition creates an opening for negotiations by spring 2027.",
+        "Backchannel negotiations appear targeted at establishing baseline security guarantees, perimeter demarcation, and critical asset protections before formal bilateral engagement."
       ],
-      "why_it_matters": "A stabilized interbank FX rate protects household purchasing power from currency devaluations and lowers inflation on imported daily goods, fuel, and tech hardware. For citizens and graduates, the audit cleanses bad balance sheets, making local banks safer for personal savings and small business credit.",
+      "why_it_matters": "Any formal de-escalation framework in Eastern Europe would ease fertilizer supply constraints, global grain logistics, and shipping sanctions that have driven up staple commodity prices across South Asia.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": false,
@@ -114,36 +114,72 @@
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "Kerb Market",
-            "definition": "The unofficial, open cash market for foreign currencies operating outside formal banking channels."
-          },
-          {
-            "term": "Non-Performing Loan (NPL)",
-            "definition": "A loan where the borrower has defaulted and has not made scheduled interest or principal payments for an extended period."
+            "term": "Backchannel Diplomacy",
+            "definition": "Secret, unofficial, or unannounced communications between hostile states designed to negotiate sensitive terms outside public scrutiny."
           }
         ],
         "source_verification": {
-          "primary_source_name": "Bangladesh Bank Official Circulars / Financial Wire",
+          "primary_source_name": "Reuters / The Kyiv Independent",
           "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Central bank regulatory directives and authoritative national banking reports.",
+          "credibility_note": "Aviation tracking telemetry corroborated by statements from the US intelligence community.",
+          "original_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOE1fdF84bDZXUXNwMnVTZURVaTl5Z3RXeVliN1JHbTBqSS1ocEFmNGxCUXBpdWhrbEdkb01GOWVHZDBCbnFsYkQwa2drSEp5UXpqRGtFal9Oai14azFWSzVIUkl0em12ekxHS0V0RFhMdTl0OGFoZ1hQOFVLLWNmX24yTXBGbWcxb0RKUXcxbElpZmNlMnNHaWJ4RVE5cVFIQTVSTS1feFY4Wi1fZVBZbUVpQl9HaGh3WlhlQm9OMlpkSjBULXN4U2lPSmoxdzVMT1dydlJSZ0tJZw",
+          "discussion_or_secondary_url": "https://www.reuters.com"
+        }
+      }
+    },
+    {
+      "id": "bangladesh-bank-distressed-asset-resolution",
+      "topic_slug": "bangladesh-bank-npl-restructuring-directive-imf-reforms",
+      "type": "NEWS",
+      "category": "ECONOMY_FINANCE",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Bangladesh Bank Issues Strict NPL Restructuring Guidelines and Forensic Loan Recovery Mandate",
+      "summary_points": [
+        "Bangladesh Bank has issued a binding directive requiring commercial banks to classify distressed credit facilities within 90 days and establish automated non-performing loan (NPL) resolution committees.",
+        "The central bank tightened the threshold for loan rescheduling, requiring an upfront down payment of 15% to 20% in cash and barring willful defaulters from accessing new import letters of credit (LCs).",
+        "The measure aligns with the IMF's Extended Credit Facility conditions to stabilize the sovereign banking system, improve capital adequacy ratios, and root out endemic balance sheet concealment."
+      ],
+      "why_it_matters": "Directly safeguards citizen bank deposits, enforces structural discipline on commercial interest spreads, and dictates the availability of trade financing and business loans for emerging enterprises in Bangladesh.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": null,
+        "eligibility": null
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Non-Performing Loan (NPL)",
+            "definition": "A loan in which the borrower is in default due to non-payment of scheduled interest or principal payments for a specified period (typically 90 days)."
+          },
+          {
+            "term": "Capital Adequacy Ratio (CAR)",
+            "definition": "The ratio of a bank's capital to its risk-weighted assets, used by regulators to ensure the institution can absorb a reasonable level of losses."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Bangladesh Bank Banking Regulation & Policy Department",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Official central bank prudential regulatory circular and IMF program compliance monitoring reports.",
           "original_url": "https://www.bb.org.bd",
           "discussion_or_secondary_url": "https://www.tbsnews.net"
         }
       }
     },
     {
-      "id": "nbr-mandatory-digital-ereturn-salaried-citizens",
-      "topic_slug": "bangladesh-nbr-mandatory-digital-ereturn-compliance",
+      "id": "petrobangla-winter-industrial-gas-rationing",
+      "topic_slug": "bangladesh-petrobangla-winter-lng-gas-rationing-directive",
       "type": "NEWS",
       "category": "ECONOMY_FINANCE",
       "importance_tier": "STANDARD_BRIEF",
-      "headline": "National Board of Revenue Enforces Mandatory e-Return Filing for Salaried Citizens and TIN Holders",
+      "headline": "Petrobangla Unveils Winter Industrial Gas Allocation Plan to Preserve Export Belts and Grid Stability",
       "summary_points": [
-        "The National Board of Revenue (NBR) has mandated that all salaried corporate employees, government servants, and registered TIN holders must submit annual income tax returns exclusively via the online portal.",
-        "Failure to submit proof of submission (PSR) by the revised cutoff will trigger automatic freezing of credit card renewals, commercial utility links, and motor vehicle registrations.",
-        "The automated portal eliminates intermediate tax-circle paperwork, calculating source taxes (AIT) automatically from linked national IDs and corporate payroll disbursements."
+        "Petrobangla and the Energy Division announced an emergency winter natural gas distribution roster, prioritizing captive power plants in export-oriented ready-made garment (RMG) zones.",
+        "CNG refilling stations will face adjusted daily closure hours from 5:00 PM to 10:00 PM, while spot market Liquefied Natural Gas (LNG) cargoes have been contracted to maintain baseline pressure across industrial hubs.",
+        "Authorities urged heavy manufacturing units and commercial consumers to adopt heat recovery steam generators and optimize boiler combustion efficiency to curb supply deficits."
       ],
-      "why_it_matters": "Every young professional, fresh graduate taking an entry-level engineering job, and working adult in Bangladesh must now master online tax filing. Non-compliance immediately halts basic adult financial activities like issuing passports, getting trade licenses, or opening bank accounts.",
+      "why_it_matters": "Affects daily power load-shedding schedules, urban domestic gas pressure for citizens, and factory production capacity in export manufacturing corridors across Gazipur, Narayanganj, and Chattogram.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": false,
@@ -154,36 +190,36 @@
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "PSR (Proof of Submission of Return)",
-            "definition": "The official acknowledgment receipt confirming a taxpayer has filed their annual return, mandatory in Bangladesh for 40+ civic services."
+            "term": "Captive Power Plant",
+            "definition": "An electricity generation facility operated by an industrial business solely for its own energy consumption to ensure uninterruptible power."
           },
           {
-            "term": "AIT (Advance Income Tax)",
-            "definition": "Tax deducted at source from salaries, bank interest, or transactions before income is paid out."
+            "term": "Spot Market LNG",
+            "definition": "Liquefied natural gas purchased for immediate, short-term delivery at prevailing market prices rather than under multi-year fixed contracts."
           }
         ],
         "source_verification": {
-          "primary_source_name": "National Board of Revenue Gazette",
+          "primary_source_name": "Ministry of Power, Energy & Mineral Resources",
           "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Official administrative gazette and regulatory enforcement mandate.",
-          "original_url": "https://etaxnbr.gov.bd",
-          "discussion_or_secondary_url": "https://www.tbsnews.net"
+          "credibility_note": "Official administrative gazette and industrial energy supply distribution briefings.",
+          "original_url": "https://mpemr.gov.bd",
+          "discussion_or_secondary_url": "https://www.thedailystar.net"
         }
       }
     },
     {
-      "id": "power-division-corporate-ppa-rooftop-solar-gazette",
-      "topic_slug": "bangladesh-power-division-corporate-ppa-solar-reform",
+      "id": "uk-business-secretary-ai-regulation-stance",
+      "topic_slug": "uk-rejects-ai-moratorium-divergence-with-eu-ai-act",
       "type": "NEWS",
       "category": "TECH_ENGINEERING",
       "importance_tier": "STANDARD_BRIEF",
-      "headline": "Ministry of Power Gazettes Liberalized Corporate Power Purchase Agreements for Commercial Solar",
+      "headline": "UK Business Secretary Explicitly Rejects Moratorium Laws on Frontier AI Development",
       "summary_points": [
-        "The Power Division officially published the Corporate Power Purchase Agreement (PPA) Guidelines 2026, permitting industrial facilities to contract renewable power directly from independent solar developers.",
-        "Under the new framework, developers can utilize the national grid (wheeling) at regulated transmission fees, bypassing the state-owned single-buyer monopoly (BPDB).",
-        "The policy aims to install 3,000 MW of industrial rooftop and utility solar within three years to safeguard garment export compliance under the EU Corporate Sustainability Due Diligence Directive."
+        "UK Business Secretary Jonathan Reynolds warned against passing stringent legislative bans or moratoriums on advanced artificial intelligence models, stating it would isolate the British tech economy.",
+        "The UK government’s pro-innovation posture deliberately diverges from the European Union's prescriptive AI Act, opting instead for adaptive sector-specific safety testing via the UK AI Safety Institute.",
+        "The announcement comes amid sharp pushback from prominent safety advocates and venture investors who caution that unconstrained model scaling without containment safeguards poses existential risks."
       ],
-      "why_it_matters": "This unlocks a multi-billion dollar private sector engineering boom in Bangladesh. Electrical, energy, and civil engineers will see rapid job creation in grid-scale solar EPC (engineering, procurement, construction) and high-voltage grid interconnection management.",
+      "why_it_matters": "Signals where global AI talent and venture funding will concentrate; software developers and researchers in Bangladesh targeting international remote roles or startups face a bifurcated global compliance regime between the UK/US and EU.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": false,
@@ -194,76 +230,36 @@
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "Wheeling Charge",
-            "definition": "A fee paid to a transmission grid operator for transporting electricity from an independent generator to a private buyer across public transmission lines."
+            "term": "EU AI Act",
+            "definition": "The European Union's comprehensive risk-based regulatory framework classifying AI systems by risk level and banning specific high-risk autonomous practices."
           },
           {
-            "term": "Corporate PPA",
-            "definition": "A long-term contract where a business purchases clean electricity directly from an energy project developer rather than the utility company."
+            "term": "Frontier AI",
+            "definition": "Highly capable foundation models that possess novel, general-purpose capabilities exceeding current state-of-the-art benchmarks."
           }
         ],
         "source_verification": {
-          "primary_source_name": "Power Division, Ministry of Power, Energy and Mineral Resources",
+          "primary_source_name": "BBC Business & Tech",
           "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Official national energy policy directive published via national gazette.",
-          "original_url": "https://powerdivision.gov.bd",
-          "discussion_or_secondary_url": "https://www.tbsnews.net"
+          "credibility_note": "Direct ministerial speech transcripts and policy statements on UK digital industrial strategy.",
+          "original_url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
+          "discussion_or_secondary_url": "https://www.gov.uk/government/organisations/department-for-business-and-trade"
         }
       }
     },
     {
-      "id": "esa-sovereign-human-spaceflight-program-charter",
-      "topic_slug": "esa-autonomous-human-spaceflight-charter-2026",
-      "type": "NEWS",
-      "category": "TECH_ENGINEERING",
-      "importance_tier": "STANDARD_BRIEF",
-      "headline": "European Space Agency Formally Mandates Sovereign Human Spaceflight Initiative",
-      "summary_points": [
-        "ESA member states convened to approve binding funding allocations for an independent European crewed capsule and cargo system, eliminating reliance on American and private launch operators.",
-        "The program accelerates development of reusable heavy-lift propulsion under the Ariane Next framework, targeting autonomous European orbital presence by 2032.",
-        "The move is driven by escalating geopolitical friction and concerns that shifting US aerospace policy could restrict European access to the International Space Station successor outposts."
-      ],
-      "why_it_matters": "The commercial and governmental space sector is decentralizing. With Europe building its own crew architecture and China expanding the Tiangong complex, international aerospace talent demand is diversifying away from purely US-centric ITAR restrictions.",
-      "deep_dive_analysis": null,
-      "opportunity_meta": {
-        "is_opportunity": false,
-        "deadline": null,
-        "funding_or_reward": null,
-        "eligibility": null
-      },
-      "side_panel": {
-        "jargon_buster": [
-          {
-            "term": "ITAR (International Traffic in Arms Regulations)",
-            "definition": "US regulatory regime restricting non-US citizens from accessing American aerospace and defense technologies."
-          },
-          {
-            "term": "Crewed Capsule",
-            "definition": "A pressurized spacecraft capable of sustaining human life during launch, orbital transit, and re-entry."
-          }
-        ],
-        "source_verification": {
-          "primary_source_name": "Ars Technica Space",
-          "source_type": "NICHE_CREDIBLE",
-          "credibility_note": "Specialized aerospace reporting on international launch systems and space agency policy.",
-          "original_url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
-          "discussion_or_secondary_url": "https://www.esa.int"
-        }
-      }
-    },
-    {
-      "id": "greece-critical-tax-systems-cyberattack-blackout",
-      "topic_slug": "greece-critical-infrastructure-cyber-attack-incident",
+      "id": "houthi-strike-riyadh-skyscraper",
+      "topic_slug": "houthi-riyadh-skyscraper-strike-saudi-air-defense-escalation",
       "type": "NEWS",
       "category": "GEOPOLITICS",
-      "importance_tier": "QUICK_SIGNAL",
-      "headline": "Coordinated Cyberattack Forces Greece Government Tax and Public Portals Offline",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Yemen's Houthis Claim Long-Range Drone Strike on Commercial Tower in Riyadh",
       "summary_points": [
-        "Greek state cybersecurity emergency teams disconnected the General Secretariat for Information Systems (GSIS) following sophisticated multi-vector intrusion attempts.",
-        "The disruption froze online public transactions, electronic invoicing, and import-export customs processing for millions of citizens across the Mediterranean nation.",
-        "European cyber defense agencies deployed incident response units to determine if credential stuffing or zero-day vulnerabilities in third-party API gateways compromised sovereign databases."
+        "Yemen's Houthi movement claimed responsibility for launching an advanced long-range ballistic drone that struck the facade of a commercial skyscraper in the Saudi capital of Riyadh.",
+        "Saudi defense forces intercepted multiple secondary incoming projectiles, but fragments caused structural damage without reported mass casualties.",
+        "The attack marks a sharp breach in the tacit detente between Riyadh and Sanaa, raising concerns over retaliatory strikes and disruptions to the broader Gulf aviation corridors."
       ],
-      "why_it_matters": "A clear operational warning for Bangladesh as government portals (NBR, Smart NID, land records) digitize rapidly: single-point failure in national database backends can paralyze all commerce overnight without redundant air-gapped recovery systems.",
+      "why_it_matters": "Over 2.5 million Bangladeshi expatriates live and work in Saudi Arabia; escalating security threats across central Saudi urban centers threaten expatriate safety and vital remittance flows back to Bangladesh.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": false,
@@ -274,128 +270,128 @@
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "Zero-Day Vulnerability",
-            "definition": "A software security flaw unknown to the developer that has zero days of protection, leaving it vulnerable to exploitation."
-          },
-          {
-            "term": "Air-Gapped System",
-            "definition": "A secure computing system physically isolated from any unsecured networks and the public internet."
+            "term": "Tacit Detente",
+            "definition": "An unspoken, informal easing of hostility or strained relations between competing states without a formalized written treaty."
           }
         ],
         "source_verification": {
-          "primary_source_name": "BBC World News Wire",
+          "primary_source_name": "NPR / Google News World Wire",
           "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Direct international reporting on European national infrastructure security breaches.",
-          "original_url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko",
+          "credibility_note": "Multi-agency wire coverage including official regional security statements and civil defense dispatches.",
+          "original_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaTdhcmdiMEg5YktBYmhrcWY2cC05dUtzTWRxYnZnZHBjSFRwNjF6TzVnb3dZQU5naTlwd1hkMkdDVFdwV2p2Z3ptVF9jMGYwS3RRQUo0QzN6Mkw5TDhoeWxqV0pGTWZYejluU0VLUmhxQXNQeURDdDRxdFJzUW8tc0hUWElYZ0ZFbU5SOWFXWklkU2NzMnVTTGp3",
           "discussion_or_secondary_url": "https://www.reuters.com"
         }
       }
     },
     {
-      "id": "opp-mpi-sws-internship-germany-2027",
-      "topic_slug": "opp-mpi-sws-computer-systems-internship-germany-2027",
+      "id": "opp-epfl-sri-fellowship-2027",
+      "topic_slug": "opp-epfl-summer-research-fellowship-switzerland-2027",
       "type": "OPPORTUNITY",
       "category": "OPPORTUNITIES",
       "importance_tier": "STANDARD_BRIEF",
-      "headline": "Max Planck Institute for Software Systems (MPI-SWS) Summer Research Fellowship 2027",
+      "headline": "Call for Applications: EPFL Summer Research Fellowship 2027 in Computer Science & Engineering (Switzerland)",
       "summary_points": [
-        "MPI-SWS opens global applications for its prestigious 10-to-12-week summer research internships in Saarbrücken and Kaiserslautern, Germany.",
-        "Selected undergraduate and early-master's fellows collaborate directly with world-class faculty on distributed systems, AI/ML theory, formal verification, security, and programming languages.",
-        "The fellowship includes full financial sponsorship covering return airfare, institutional housing, visa costs, and a comprehensive monthly living stipend."
+        "École Polytechnique Fédérale de Lausanne (EPFL) has opened calls for its premier international Summer Research Internship (SRI) for undergraduate and master's students.",
+        "Selected fellows join EPFL research laboratories for 8 to 12 weeks during summer 2027, conducting cutting-edge research in computer systems, machine learning, cybersecurity, and hardware architecture.",
+        "The fellowship covers round-trip international airfare, private Swiss housing accommodations, and a monthly living stipend of CHF 1,800 to cover all living expenses."
       ],
-      "why_it_matters": "For MIST CSE, EECE, and software engineering undergraduates, this is one of the premier European stepping stones to fully funded PhD programs and elite industrial R&D positions globally.",
+      "why_it_matters": "A transformative opportunity for MIST and Bangladeshi engineering undergraduates to gain top-tier European research credentials, publish high-impact conference papers, and unlock direct PhD pipelines.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": true,
+        "deadline": "2027-01-31",
+        "funding_or_reward": "Fully Funded (CHF 1,800/month stipend + travel + accommodation)",
+        "eligibility": "Enrolled BSc/MSc students in CS, EE, or related STEM fields who have completed at least 2 years of undergraduate study"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Research Fellowship",
+            "definition": "A competitive, sponsored academic appointment granting students the funding and laboratory resources to pursue an independent scientific project under senior faculty mentorship."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "EPFL School of Computer and Communication Sciences",
+          "source_type": "OPPORTUNITY_PORTAL",
+          "credibility_note": "Official institutional portal of École Polytechnique Fédérale de Lausanne, Switzerland.",
+          "original_url": "https://www.epfl.ch/schools/ic/research/summer-internships/",
+          "discussion_or_secondary_url": "https://www.epfl.ch"
+        }
+      }
+    },
+    {
+      "id": "opp-cern-summer-student-programme-2027",
+      "topic_slug": "opp-cern-summer-student-programme-geneva-2027",
+      "type": "OPPORTUNITY",
+      "category": "OPPORTUNITIES",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Open Applications: CERN Summer Student Programme 2027 (Geneva, Switzerland)",
+      "summary_points": [
+        "The European Organization for Nuclear Research (CERN) is accepting applications from students of Non-Member States (including Bangladesh) for its 2027 Summer Student Programme.",
+        "Fellows spend 8 to 13 weeks in Geneva working on multidisciplinary engineering, advanced data computing, distributed systems, robotics, and particle detector hardware.",
+        "The award provides a comprehensive tax-free daily allowance of 93 CHF/day, full travel assistance, health insurance coverage, and participation in CERN's flagship lecture series."
+      ],
+      "why_it_matters": "Provides Bangladeshi mechanical, electrical, and computer engineering students with hands-on technical exposure to the world’s most sophisticated particle accelerators and extreme-scale computing infrastructure.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": true,
+        "deadline": "2027-01-26",
+        "funding_or_reward": "Fully Funded (~93 CHF/day + international travel + health insurance)",
+        "eligibility": "Undergraduate STEM students (Physics, Computing, Electrical, Mechanical) with at least 3 years of full-time university studies completed"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Distributed Computing",
+            "definition": "A model in which components of a software system are shared among multiple computers to run high-volume calculations collaboratively, such as the Worldwide LHC Computing Grid."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "CERN Careers & Human Resources",
+          "source_type": "OPPORTUNITY_PORTAL",
+          "credibility_note": "Official CERN recruitment portal for international Non-Member State student researchers.",
+          "original_url": "https://careers.cern/summer-student-programme",
+          "discussion_or_secondary_url": "https://home.cern"
+        }
+      }
+    },
+    {
+      "id": "opp-bangladesh-edge-vlsi-fellowship-2027",
+      "topic_slug": "opp-bangladesh-edge-vlsi-embedded-systems-fellowship-2027",
+      "type": "OPPORTUNITY",
+      "category": "OPPORTUNITIES",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Applications Open: EDGE Project Advanced VLSI & Embedded Systems Fellowship 2027",
+      "summary_points": [
+        "The World Bank-backed Enhancing Digital Government and Economy (EDGE) Project under the ICT Division of Bangladesh has opened registrations for its Advanced VLSI & Semiconductor Design Fellowship.",
+        "The intensive 6-month specialized program offers deep practical training in ASIC physical design, FPGA synthesis, RTL verification, and embedded firmware architecture under industry veterans.",
+        "Top-performing fellows receive full tuition sponsorship, hands-on access to licensed electronic design automation (EDA) tools, and direct placement pipelines with domestic and international semiconductor design houses."
+      ],
+      "why_it_matters": "Directly empowers Bangladeshi electrical and computer engineering graduates to transition into the high-margin semiconductor design industry without having to self-fund expensive EDA licensing.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": true,
         "deadline": "2027-01-15",
-        "funding_or_reward": "Fully Funded (Travel, Housing, Stipend Provided)",
-        "eligibility": "Undergraduate and Master's students in CS, EEE, Mathematics, or related fields worldwide."
+        "funding_or_reward": "100% Funded Training + BDT 15,000 Monthly Attendance Honorarium",
+        "eligibility": "Final-year undergraduate or recent graduates in EEE, CSE, or Applied Physics from any recognized university in Bangladesh"
       },
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "Formal Verification",
-            "definition": "The act of mathematically proving that software algorithms and hardware designs strictly satisfy precise safety and correctness specifications."
-          }
-        ],
-        "source_verification": {
-          "primary_source_name": "Max Planck Institute for Software Systems Portal",
-          "source_type": "OPPORTUNITY_PORTAL",
-          "credibility_note": "Official institutional portal of Germany's premier fundamental software research institute.",
-          "original_url": "https://www.mpi-sws.org/internships/",
-          "discussion_or_secondary_url": "https://www.mpg.de"
-        }
-      }
-    },
-    {
-      "id": "opp-kaust-vsrp-internship-saudi-arabia-2027",
-      "topic_slug": "opp-kaust-vsrp-visiting-student-research-internship-2027",
-      "type": "OPPORTUNITY",
-      "category": "OPPORTUNITIES",
-      "importance_tier": "STANDARD_BRIEF",
-      "headline": "KAUST Visiting Student Research Program (VSRP) 2027: $1,000/Month Fully Funded Engineering Lab Placement",
-      "summary_points": [
-        "King Abdullah University of Science and Technology (KAUST) invites applications for its 3-to-6-month Visiting Student Research Program (VSRP).",
-        "Open to undergraduate and master's students pursuing breakthrough laboratory research across robotics, mechanical engineering, materials science, photonics, and chemical sciences.",
-        "Successful applicants receive full visa support, private campus housing, round-trip airfare, comprehensive health insurance, and a $1,000 USD monthly living allowance."
-      ],
-      "why_it_matters": "KAUST boasts some of the most advanced nanofabrication and supercomputing cleanrooms in the world. An accepted term gives Bangladeshi engineering undergraduates direct access to cutting-edge fabrication equipment rarely available domestically.",
-      "deep_dive_analysis": null,
-      "opportunity_meta": {
-        "is_opportunity": true,
-        "deadline": "Rolling (Year-Round Application)",
-        "funding_or_reward": "Fully Funded ($1,000/mo Stipend + Free Private Housing + Flights)",
-        "eligibility": "Undergraduates (3rd year+) and Master's students with GPA >= 3.5/4.0 in STEM disciplines."
-      },
-      "side_panel": {
-        "jargon_buster": [
+            "term": "VLSI (Very Large Scale Integration)",
+            "definition": "The process of creating an integrated circuit (IC) by combining millions or billions of MOS transistors onto a single silicon semiconductor microchip."
+          },
           {
-            "term": "Nanofabrication Cleanroom",
-            "definition": "An ultra-clean, dust-free laboratory facility designed for engineering microchips, microelectromechanical systems (MEMS), and nanoscale materials."
+            "term": "EDA Tools",
+            "definition": "Electronic Design Automation software used by semiconductor engineers to design, simulate, verify, and route microchip architectures prior to fabrication."
           }
         ],
         "source_verification": {
-          "primary_source_name": "KAUST VSRP Admissions Portal",
+          "primary_source_name": "EDGE Project / Bangladesh Computer Council (BCC)",
           "source_type": "OPPORTUNITY_PORTAL",
-          "credibility_note": "Official academic portal of King Abdullah University of Science and Technology.",
-          "original_url": "https://vsrp.kaust.edu.sa",
-          "discussion_or_secondary_url": "https://www.kaust.edu.sa"
-        }
-      }
-    },
-    {
-      "id": "opp-gsoc-2027-open-source-contributor-roadmap",
-      "topic_slug": "opp-google-summer-of-code-gsoc-2027-contributor-call",
-      "type": "OPPORTUNITY",
-      "category": "OPPORTUNITIES",
-      "importance_tier": "STANDARD_BRIEF",
-      "headline": "Google Summer of Code (GSoC) 2027: Contributor Timeline and Mentorship Stipend Framework",
-      "summary_points": [
-        "Google officially announced the calendar and organization registration period for Google Summer of Code 2027, connecting software contributors with global open-source foundations.",
-        "Contributors complete 175-hour or 350-hour programming projects under veteran maintainers from Linux Foundation, Apache, Blender, TensorFlow, and CNCF.",
-        "Selected participants receive a globally benchmarked, purchasing-power-adjusted stipend upon passing technical midterm and final evaluations."
-      ],
-      "why_it_matters": "GSoC remains one of the highest-leverage, remote-friendly credentials for Bangladeshi CS and engineering undergraduates to prove production-grade code contributions and bypass standard recruitment filters for international remote tech roles.",
-      "deep_dive_analysis": null,
-      "opportunity_meta": {
-        "is_opportunity": true,
-        "deadline": "2027-02-05 (Org Selection) / 2027-03-24 (Contributor Proposals)",
-        "funding_or_reward": "$1,500 to $3,000 USD Stipend (Location-Adjusted)",
-        "eligibility": "Open to all developers aged 18+ worldwide who are new or intermediate contributors to open-source software."
-      },
-      "side_panel": {
-        "jargon_buster": [
-          {
-            "term": "CNCF (Cloud Native Computing Foundation)",
-            "definition": "The industry consortium that hosts critical open-source cloud infrastructure projects like Kubernetes, Prometheus, and Envoy."
-          }
-        ],
-        "source_verification": {
-          "primary_source_name": "Google Open Source Blog",
-          "source_type": "OPPORTUNITY_PORTAL",
-          "credibility_note": "Official Google Open Source Programs Office program launch portal.",
-          "original_url": "https://summerofcode.withgoogle.com",
-          "discussion_or_secondary_url": "https://opensource.googleblog.com"
+          "credibility_note": "Official portal of the ICT Division and Bangladesh Computer Council under the Ministry of Posts, Telecommunications and Information Technology.",
+          "original_url": "https://edge.gov.bd",
+          "discussion_or_secondary_url": "https://bcc.gov.bd"
         }
       }
     }
