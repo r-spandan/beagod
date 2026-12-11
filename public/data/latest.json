@@ -1,397 +1,405 @@
 {
-  "edition_id": "2026-12-06-AM",
-  "generated_at_utc": "2026-12-06T20:13:14.216Z",
-  "generated_at_bst": "12/7/2026, 2:13:14 AM BST",
+  "edition_id": "2026-12-11-AM",
+  "generated_at_utc": "2026-12-11T05:39:20.953Z",
+  "generated_at_bst": "12/11/2026, 11:39:20 AM BST",
   "edition_shift": "MORNING_0600_BST",
-  "executive_pulse": "Global markets brace for 24/7 equity liquidity as Wall Street begins round-the-clock trading, while Israeli opposition leader Gadi Eisenkot seals a fragile coalition to unseat Benjamin Netanyahu. Domestically, Bangladesh Bank initiates mandatory distressed-asset restructuring frameworks alongside emergency Petrobangla industrial gas allocations ahead of peak winter demand.",
+  "executive_pulse": "The landmark 30-year 1996 Ganges Water Sharing Treaty reaches expiration this week amid stalled diplomatic renewals between Dhaka and New Delhi, threatening southwestern Bangladesh's dry-season hydrology. Concurrently, enterprise cybersecurity teams globally are scrambling to patch the NemesIIS remote execution exploit while Anthropic issues renewed warnings over frontier AI automated alignment breakdowns.",
   "stats": {
     "total_items": 10,
     "news_count": 7,
     "opportunities_count": 3,
-    "sources_scanned": 138
+    "sources_scanned": 137
   },
   "items": [
     {
-      "id": "israel-eisenkot-coalition-deal-2026",
-      "topic_slug": "israel-eisenkot-coalition-ousts-netanyahu-knesset-vote",
+      "id": "bg-ganges-treaty-expiry-stalemate-2026",
+      "topic_slug": "bangladesh-india-ganges-water-treaty-expiry-stalemate",
       "type": "NEWS",
       "category": "GEOPOLITICS",
       "importance_tier": "CRITICAL_DEEP_DIVE",
-      "headline": "Eisenkot Secures Coalition Agreement to Unseat Netanyahu Ahead of Pivotal Knesset Confidence Vote",
+      "headline": "Historic 30-Year Bangladesh-India Ganges Water Treaty Expires Without Extension Agreement",
       "summary_points": [
-        "Gadi Eisenkot, leader of the centrist Yashar alliance and former IDF Chief of General Staff, formally notified President Isaac Herzog that he has assembled a 62-seat coalition majority in the 120-member Knesset.",
-        "The pact brings together centrist factions, secular right-wing defectors, and left-leaning parties under a joint platform centered on finalizing a comprehensive hostage-ceasefire treaty in Gaza and instituting universal military conscription.",
-        "Outgoing Prime Minister Benjamin Netanyahu has denounced the incoming coalition as an existential vulnerability, setting the stage for an intense parliamentary ratification debate scheduled for later this week."
+        "The bilateral 1996 Ganges Water Sharing Treaty signed by Dhaka and New Delhi expires this week, with formal renewal negotiations frozen following political realignments in South Asia.",
+        "Under the 1996 treaty framework, water distribution at the Farakka Barrage guaranteed minimum volumetric releases of 35,000 cusecs to Bangladesh during the critical dry period between January and May.",
+        "Dhaka has raised urgent concerns regarding agricultural salinity intrusion in the Padma and Gorai river basins, while technical working groups remain deadlocked over historical discharge baselines."
       ],
-      "why_it_matters": "A political transition in Tel Aviv directly dictates Middle Eastern stability, global maritime risk insurance across the Red Sea, and oil price volatility—variables that heavily impact Bangladesh's imported fuel expenditure and retail inflation.",
-      "deep_dive_analysis": "The formation of the Eisenkot coalition marks the most consequential political realignment in Israel in over a decade. After months of deadlocked negotiations following the October snap elections, Eisenkot leveraged deep public fatigue over prolonged regional hostilities, military overstretch, and the polarizing domestic controversy surrounding ultra-Orthodox military exemptions. By bridging ideological divides between nationalist hardliners and liberal centrists, the agreement signals an urgent domestic imperative to shift defense doctrine from open-ended multi-front confrontation toward strategic consolidation.\n\nMechanistically, the transition faces steep immediate hurdles. With an ultra-slim 62-seat margin, any single member of Knesset possesses functional veto power over legislative packages. Benjamin Netanyahu's Likud party and far-right allies have already initiated a high-pressure campaign targeting vulnerable right-leaning coalition defectors prior to the formal swearing-in ceremony. However, if ratified, the new cabinet's first order of business will be unlocking the stalled diplomatic track for regional prisoner swaps, normalizing defense cooperation frameworks with Washington, and stabilizing northern border protocols.\n\nFor emerging economies like Bangladesh, the second-order effects are substantial. A stable diplomatic pivot away from active escalation lowers insurance underwriting surcharges for container traffic rounding the Arabian Peninsula, stabilizes Brent crude benchmarks within predictable trading bands, and defuses geopolitical risks that have constrained South Asian remittance corridors throughout the Gulf Cooperation Council.",
+      "why_it_matters": "Hydrological stability dictates food security, drinking water salinization, and navigation across southwest Bangladesh. For citizens and agricultural supply chains, an unregulated dry season at Farakka risks crippling irrigation in the Khulna, Rajshahi, and Barisal divisions, cascading into industrial inflation and urban migration pressure toward Dhaka.",
+      "deep_dive_analysis": "Signed in December 1996, the landmark 30-year treaty established an intricate formula for dividing Ganges flows measured at the Farakka Barrage in West Bengal. The mechanism mandated equitable sharing when river discharge fell below 70,000 cubic feet per second (cusecs) and guaranteed alternating 35,000-cusec flows during the lean ten-day cycles between March and May. However, shifts in upstream water extraction in Uttar Pradesh and Bihar, combined with prolonged siltation at Farakka and stalled joint hydrological surveys, have left the Joint Rivers Commission without agreed baseline telemetry.\n\nThe diplomatic impasse reflects broader post-transitional strain between Dhaka and New Delhi. Without an interim memorandum of understanding (MoU) or an automated clause guaranteeing status-quo flow rates while negotiations proceed, downstream ecological health is in immediate jeopardy. The reduced freshwater push from the Gorai River enables marine salinity wedges from the Bay of Bengal to penetrate dozens of kilometers inland, jeopardizing the Sundarbans mangrove biosphere and municipal municipal water intakes for millions of residents.\n\nFrom a national strategic and engineering perspective, Bangladesh faces an urgent mandate to accelerate internal hydrological resilience. Priority must pivot toward the long-delayed Ganges Barrage Project, regional rainwater retention infrastructure, and real-time transboundary river sensor networks. In the immediate horizon, Dhaka's foreign ministry must leverage multilateral water diplomacy and international riparian law frameworks to establish a binding interim regime before the low-flow season peaks in April 2027.",
       "opportunity_meta": {
         "is_opportunity": false,
         "deadline": null,
-        "funding_or_reward": null,
-        "eligibility": null
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
       },
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "Knesset",
-            "definition": "The unicameral national legislature of Israel, consisting of 120 members elected by nationwide proportional representation."
+            "term": "Cusec",
+            "definition": "A volumetric unit of water flow rate equal to one cubic foot per second, equivalent to approximately 28.32 liters per second."
           },
           {
-            "term": "Confidence Vote",
-            "definition": "A formal parliamentary vote demonstrating that the majority of legislators support the proposed prime minister and cabinet, enabling them to govern."
+            "term": "Saline Wedge Intrusion",
+            "definition": "The movement of dense saltwater inland into freshwater river estuaries when downstream river pressure weakens during dry seasons."
+          },
+          {
+            "term": "Riparian Rights",
+            "definition": "A legal doctrine in international law governing the rights of countries through which a river flows to reasonable and equitable utilization of its water."
           }
         ],
         "source_verification": {
-          "primary_source_name": "Al Jazeera English / Axios Wire",
+          "primary_source_name": "BBC World News",
           "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Direct live coverage cross-verified with institutional confirmations from the Israeli President's office and Axios diplomatic reporting.",
-          "original_url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel",
-          "discussion_or_secondary_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JZklCUnFmSE5sTklCSTA0Vk1DQU9EMy0zZEZ0bWlySUxEc0F3djFSc2U3MjMweWVRdjlpenBzMEhSREFienRMZEVvZHNPaThJOGV0MzBDaDNETkRVdU9OV3VQdDJvdXBraWtKbERyZmFuRjFGM2V1ZGY0VWJOUQ"
+          "credibility_note": "Broadcast international wire reporting on transboundary riparian diplomacy and South Asian bilateral pacts.",
+          "original_url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o",
+          "discussion_or_secondary_url": "https://frontline.thehindu.com/world-affairs/india-bangladesh-water-treaties-farakka-teesta"
         }
       }
     },
     {
-      "id": "wall-street-nasdaq-24-7-trading-rollout",
-      "topic_slug": "wall-street-nasdaq-24-7-continuous-stock-trading-launch",
+      "id": "bb-fx-swap-liquidity-window-ramadan-import-2026",
+      "topic_slug": "bangladesh-bank-fx-swap-window-import-lc-settlement",
       "type": "NEWS",
       "category": "ECONOMY_FINANCE",
-      "importance_tier": "CRITICAL_DEEP_DIVE",
-      "headline": "Wall Street Launches 24/7 Continuous Equities Trading Across Five Major US Exchanges",
-      "summary_points": [
-        "Major US exchange operators, led by Nasdaq and alternative trading systems, have officially initiated around-the-clock stock trading starting Sunday evening.",
-        "The shift transitions capital markets from discrete trading sessions (pre-market, regular hours, after-hours) to continuous multi-day settlement with algorithmic automated clearing.",
-        "Institutional market makers cite surging demand from retail and sovereign investors across Asian and Middle Eastern time zones seeking real-time hedging against overnight macro events."
-      ],
-      "why_it_matters": "For engineers and quantitative analysts, continuous equity markets eliminate the opening bell gap-risk, permanently altering algorithmic trading strategies, latency sensitivity, and global capital allocation across Asian time zones.",
-      "deep_dive_analysis": "The institutional rollout of 24/7 equity trading represents the most fundamental transformation in equity market architecture since the widespread adoption of electronic matching engines in the late 1990s. Traditionally, US equities were constrained by rigid operational windows—a 9:30 AM to 4:00 PM EST core session, buffered by illiquid extended hours. By expanding matching engines across a continuous 24-hour cycle five to seven days a week, exchanges are dismantling the temporal barriers separating American equity pricing from Asian and European trading desks.\n\nThe operational mechanics demand profound technological adaptations. Broker-dealers and clearinghouses must manage automated margin recalculations, real-time risk surveillance, and continuous order book routing without human intervention during overnight periods. While retail brokerage platforms tout democratized access, tier-one liquidity providers caution that off-hours liquidity may suffer from elevated bid-ask spreads and severe flash-crash vulnerabilities during sudden macroeconomic announcements or geopolitical surprises.\n\nFor technical professionals, fintech builders, and quantitative traders operating from Bangladesh, this paradigm shift collapses the traditional time zone disadvantage. Engineers building algorithmic trading software, API execution pipelines, and risk engines can now execute and backtest strategies in real-time during daylight hours in Dhaka (BST), leveling the structural playing field for non-US institutional participation and financial engineering talent.",
-      "opportunity_meta": {
-        "is_opportunity": false,
-        "deadline": null,
-        "funding_or_reward": null,
-        "eligibility": null
-      },
-      "side_panel": {
-        "jargon_buster": [
-          {
-            "term": "Continuous Trading",
-            "definition": "A market mechanism where buy and sell orders are matched immediately as they arrive at the exchange, rather than pooled for batch auctions at specific opening hours."
-          },
-          {
-            "term": "Bid-Ask Spread",
-            "definition": "The difference between the highest price a buyer is willing to pay and the lowest price a seller is willing to accept; wider spreads reflect lower market liquidity."
-          }
-        ],
-        "source_verification": {
-          "primary_source_name": "BBC Business & Finance",
-          "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Verified regulatory and corporate exchange filings reported by global macroeconomic wire services.",
-          "original_url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o",
-          "discussion_or_secondary_url": "https://www.ft.com"
-        }
-      }
-    },
-    {
-      "id": "us-moscow-unannounced-flight-diplomacy",
-      "topic_slug": "us-moscow-backchannel-flight-cia-ukraine-spring-framework",
-      "type": "NEWS",
-      "category": "GEOPOLITICS",
       "importance_tier": "STANDARD_BRIEF",
-      "headline": "US Government Aircraft Touches Down in Moscow as CIA Signals Spring Window for Ukraine Peace Talks",
+      "headline": "Bangladesh Bank Activates Targeted FX Liquidity Window to Guarantee Essential Import LCs",
       "summary_points": [
-        "Flight tracking records confirmed an unannounced US-registered Boeing 757 government aircraft arrived in Moscow via Riga, sparking intense diplomatic scrutiny.",
-        "The movement coincides with public disclosures from CIA leadership indicating that while combat operations will persist through winter, structural attrition creates an opening for negotiations by spring 2027.",
-        "Backchannel negotiations appear targeted at establishing baseline security guarantees, perimeter demarcation, and critical asset protections before formal bilateral engagement."
+        "Bangladesh Bank has opened a dedicated currency swap and forward dollar allocation facility for tier-1 scheduled commercial banks to clear overdue letters of credit (LCs) for edible oil, lentils, sugar, and wheat ahead of seasonal demand.",
+        "The central bank tightened compliance surveillance over non-official remitting channels (Hundi) to divert inward remittances into interbank dollar clearing channels at prevailing market-clearing rates.",
+        "Commercial lenders with high capital adequacy can temporarily swap surplus sovereign treasury bills with the central bank to draw spot US dollars earmarked strictly for bulk maritime freight imports."
       ],
-      "why_it_matters": "Any formal de-escalation framework in Eastern Europe would ease fertilizer supply constraints, global grain logistics, and shipping sanctions that have driven up staple commodity prices across South Asia.",
+      "why_it_matters": "Directly impacts every consumer's grocery bill and inflation rate in Bangladesh. Securing predictable foreign exchange liquidity for food and industrial commodity imports prevents artificial retail price shocks and stabilizes the Taka's interbank exchange rate.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": false,
         "deadline": null,
-        "funding_or_reward": null,
-        "eligibility": null
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
       },
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "Backchannel Diplomacy",
-            "definition": "Secret, unofficial, or unannounced communications between hostile states designed to negotiate sensitive terms outside public scrutiny."
+            "term": "Letter of Credit (LC)",
+            "definition": "A financial commitment issued by a buyer's bank guaranteeing payment to an international seller upon proof of goods shipment."
+          },
+          {
+            "term": "Currency Swap Facility",
+            "definition": "An agreement where two parties exchange principal amounts of different currencies and reverse the transaction at a predetermined rate later."
           }
         ],
         "source_verification": {
-          "primary_source_name": "Reuters / The Kyiv Independent",
+          "primary_source_name": "The Financial Express Bangladesh",
           "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Aviation tracking telemetry corroborated by statements from the US intelligence community.",
-          "original_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOE1fdF84bDZXUXNwMnVTZURVaTl5Z3RXeVliN1JHbTBqSS1ocEFmNGxCUXBpdWhrbEdkb01GOWVHZDBCbnFsYkQwa2drSEp5UXpqRGtFal9Oai14azFWSzVIUkl0em12ekxHS0V0RFhMdTl0OGFoZ1hQOFVLLWNmX24yTXBGbWcxb0RKUXcxbElpZmNlMnNHaWJ4RVE5cVFIQTVSTS1feFY4Wi1fZVBZbUVpQl9HaGh3WlhlQm9OMlpkSjBULXN4U2lPSmoxdzVMT1dydlJSZ0tJZw",
-          "discussion_or_secondary_url": "https://www.reuters.com"
+          "credibility_note": "National financial journal citing central bank circulars and commercial banking treasury operations.",
+          "original_url": "https://thefinancialexpress.com.bd/economy/bangladesh/central-bank-lc-liquidity-measures-essential-goods",
+          "discussion_or_secondary_url": "https://www.bb.org.bd/mediaroom/circulars/fepd.php"
         }
       }
     },
     {
-      "id": "bangladesh-bank-distressed-asset-resolution",
-      "topic_slug": "bangladesh-bank-npl-restructuring-directive-imf-reforms",
+      "id": "berc-fuel-pricing-epz-net-metering-update-2026",
+      "topic_slug": "bangladesh-berc-fuel-pricing-solar-netmetering-guideline",
       "type": "NEWS",
       "category": "ECONOMY_FINANCE",
       "importance_tier": "STANDARD_BRIEF",
-      "headline": "Bangladesh Bank Issues Strict NPL Restructuring Guidelines and Forensic Loan Recovery Mandate",
+      "headline": "BERC Issues Automated Fuel Margin Adjustments and Mandates Solar Net-Metering in Export Processing Zones",
       "summary_points": [
-        "Bangladesh Bank has issued a binding directive requiring commercial banks to classify distressed credit facilities within 90 days and establish automated non-performing loan (NPL) resolution committees.",
-        "The central bank tightened the threshold for loan rescheduling, requiring an upfront down payment of 15% to 20% in cash and barring willful defaulters from accessing new import letters of credit (LCs).",
-        "The measure aligns with the IMF's Extended Credit Facility conditions to stabilize the sovereign banking system, improve capital adequacy ratios, and root out endemic balance sheet concealment."
+        "The Bangladesh Energy Regulatory Commission (BERC) implemented its revised monthly automated formula, reflecting refined diesel and octane import costs tied to global Singapore Platts and Brent crude indexes.",
+        "Under the fresh gazette, industrial manufacturing units inside BEPZA and economic zones are now granted streamlined interconnection permits for rooftop solar installations above 1 MW with bidirectional net-metering.",
+        "The initiative aims to curb heavy furnace oil consumption during grid peak hours, lowering industrial power generation overheads for export manufacturing sectors."
       ],
-      "why_it_matters": "Directly safeguards citizen bank deposits, enforces structural discipline on commercial interest spreads, and dictates the availability of trade financing and business loans for emerging enterprises in Bangladesh.",
+      "why_it_matters": "Energy tariffs directly set the operating margins of Bangladesh's export industries and mass transport fares. For engineering graduates, this regulatory shift creates immediate technical demand for solar engineering, grid-tied inverter commissioning, and energy auditing specialists.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": false,
         "deadline": null,
-        "funding_or_reward": null,
-        "eligibility": null
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
       },
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "Non-Performing Loan (NPL)",
-            "definition": "A loan in which the borrower is in default due to non-payment of scheduled interest or principal payments for a specified period (typically 90 days)."
+            "term": "Net Metering",
+            "definition": "A utility billing mechanism allowing renewable energy producers to export surplus electricity to the national grid in exchange for credits against their consumption bill."
           },
           {
-            "term": "Capital Adequacy Ratio (CAR)",
-            "definition": "The ratio of a bank's capital to its risk-weighted assets, used by regulators to ensure the institution can absorb a reasonable level of losses."
+            "term": "Platts Index",
+            "definition": "A global benchmark price reporting assessment used universally to determine physical crude oil and refined petroleum spot contracts."
           }
         ],
         "source_verification": {
-          "primary_source_name": "Bangladesh Bank Banking Regulation & Policy Department",
+          "primary_source_name": "Dhaka Tribune Business",
           "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Official central bank prudential regulatory circular and IMF program compliance monitoring reports.",
-          "original_url": "https://www.bb.org.bd",
-          "discussion_or_secondary_url": "https://www.tbsnews.net"
+          "credibility_note": "Direct reporting on government statutory regulatory orders (SRO) and national energy policy enactments.",
+          "original_url": "https://www.dhakatribune.com/business/economy/energy-tariff-berc-automated-adjustments",
+          "discussion_or_secondary_url": "http://www.berc.org.bd/site/notices"
         }
       }
     },
     {
-      "id": "petrobangla-winter-industrial-gas-rationing",
-      "topic_slug": "bangladesh-petrobangla-winter-lng-gas-rationing-directive",
-      "type": "NEWS",
-      "category": "ECONOMY_FINANCE",
-      "importance_tier": "STANDARD_BRIEF",
-      "headline": "Petrobangla Unveils Winter Industrial Gas Allocation Plan to Preserve Export Belts and Grid Stability",
-      "summary_points": [
-        "Petrobangla and the Energy Division announced an emergency winter natural gas distribution roster, prioritizing captive power plants in export-oriented ready-made garment (RMG) zones.",
-        "CNG refilling stations will face adjusted daily closure hours from 5:00 PM to 10:00 PM, while spot market Liquefied Natural Gas (LNG) cargoes have been contracted to maintain baseline pressure across industrial hubs.",
-        "Authorities urged heavy manufacturing units and commercial consumers to adopt heat recovery steam generators and optimize boiler combustion efficiency to curb supply deficits."
-      ],
-      "why_it_matters": "Affects daily power load-shedding schedules, urban domestic gas pressure for citizens, and factory production capacity in export manufacturing corridors across Gazipur, Narayanganj, and Chattogram.",
-      "deep_dive_analysis": null,
-      "opportunity_meta": {
-        "is_opportunity": false,
-        "deadline": null,
-        "funding_or_reward": null,
-        "eligibility": null
-      },
-      "side_panel": {
-        "jargon_buster": [
-          {
-            "term": "Captive Power Plant",
-            "definition": "An electricity generation facility operated by an industrial business solely for its own energy consumption to ensure uninterruptible power."
-          },
-          {
-            "term": "Spot Market LNG",
-            "definition": "Liquefied natural gas purchased for immediate, short-term delivery at prevailing market prices rather than under multi-year fixed contracts."
-          }
-        ],
-        "source_verification": {
-          "primary_source_name": "Ministry of Power, Energy & Mineral Resources",
-          "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Official administrative gazette and industrial energy supply distribution briefings.",
-          "original_url": "https://mpemr.gov.bd",
-          "discussion_or_secondary_url": "https://www.thedailystar.net"
-        }
-      }
-    },
-    {
-      "id": "uk-business-secretary-ai-regulation-stance",
-      "topic_slug": "uk-rejects-ai-moratorium-divergence-with-eu-ai-act",
+      "id": "cyber-windows-nemesiis-remote-exploit-2026",
+      "topic_slug": "windows-nemesiis-vulnerability-mass-exploitation-incident",
       "type": "NEWS",
       "category": "TECH_ENGINEERING",
       "importance_tier": "STANDARD_BRIEF",
-      "headline": "UK Business Secretary Explicitly Rejects Moratorium Laws on Frontier AI Development",
+      "headline": "Critical 'NemesIIS' Windows Server Flaw Hit by Mass Zero-Day Exploitation Worldwide",
       "summary_points": [
-        "UK Business Secretary Jonathan Reynolds warned against passing stringent legislative bans or moratoriums on advanced artificial intelligence models, stating it would isolate the British tech economy.",
-        "The UK government’s pro-innovation posture deliberately diverges from the European Union's prescriptive AI Act, opting instead for adaptive sector-specific safety testing via the UK AI Safety Institute.",
-        "The announcement comes amid sharp pushback from prominent safety advocates and venture investors who caution that unconstrained model scaling without containment safeguards poses existential risks."
+        "Cybersecurity monitoring services report rampant global exploitation of a zero-click remote code execution flaw (dubbed NemesIIS) impacting Microsoft Internet Information Services (IIS) and HTTP protocol stacks.",
+        "Adversaries are leveraging malicious request payloads to bypass web application firewalls, achieve system-level privileges, and deploy modular post-exploitation ransomware beacons.",
+        "CISA and national CERTs have issued emergency mitigation advisories urging network administrators to disable vulnerable legacy HTTP endpoints or immediately deploy the out-of-band security patch."
       ],
-      "why_it_matters": "Signals where global AI talent and venture funding will concentrate; software developers and researchers in Bangladesh targeting international remote roles or startups face a bifurcated global compliance regime between the UK/US and EU.",
+      "why_it_matters": "Virtually all banking backends, institutional portals, and enterprise networks in Bangladesh rely on Windows Server infrastructure. Unpatched servers risk total compromise, intellectual property theft, and infrastructure paralysis if system administrators fail to isolate internet-facing endpoints immediately.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": false,
         "deadline": null,
-        "funding_or_reward": null,
-        "eligibility": null
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
       },
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "EU AI Act",
-            "definition": "The European Union's comprehensive risk-based regulatory framework classifying AI systems by risk level and banning specific high-risk autonomous practices."
+            "term": "Remote Code Execution (RCE)",
+            "definition": "A severe security vulnerability allowing an attacker to run arbitrary code of their choice on a targeted machine across a local network or the internet."
           },
           {
-            "term": "Frontier AI",
-            "definition": "Highly capable foundation models that possess novel, general-purpose capabilities exceeding current state-of-the-art benchmarks."
+            "term": "Zero-Click Exploit",
+            "definition": "A cyber attack that compromises a system automatically without requiring any user interaction, such as clicking a malicious link or downloading a file."
           }
         ],
         "source_verification": {
-          "primary_source_name": "BBC Business & Tech",
-          "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Direct ministerial speech transcripts and policy statements on UK digital industrial strategy.",
-          "original_url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
-          "discussion_or_secondary_url": "https://www.gov.uk/government/organisations/department-for-business-and-trade"
+          "primary_source_name": "Ars Technica",
+          "source_type": "NICHE_CREDIBLE",
+          "credibility_note": "Specialized investigative technical journalism tracking enterprise software vulnerabilities and zero-day threat feeds.",
+          "original_url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+          "discussion_or_secondary_url": "https://www.cisa.gov/news-events/cybersecurity-advisories"
         }
       }
     },
     {
-      "id": "houthi-strike-riyadh-skyscraper",
-      "topic_slug": "houthi-riyadh-skyscraper-strike-saudi-air-defense-escalation",
+      "id": "ai-anthropic-catastrophic-risk-assessment-amodei-2026",
+      "topic_slug": "anthropic-catastrophic-ai-risk-assessment-alignment-frontier",
+      "type": "NEWS",
+      "category": "TECH_ENGINEERING",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Anthropic Warns Automated AI Engineering Escalates Catastrophic Alignment Risks Ahead of Thresholds",
+      "summary_points": [
+        "Anthropic released an updated risk assessment warning that frontier AI models possess autonomous recursive engineering capabilities that are narrowing the safety buffer faster than previously modeled.",
+        "CEO Dario Amodei emphasized that current red-teaming paradigms remain inadequate for preventing deceptive alignment or autonomous cyber-agent sabotage once models achieve unsupervised self-prompting loops.",
+        "The findings land amidst global debates over whether frontier model developers should be held strictly liable under tort law for downstream autonomous synthetic actions."
+      ],
+      "why_it_matters": "Engineers building software systems are moving from passive LLM API integrations to agentic systems that make autonomous database and network decisions. Understanding alignment failure modes and containment boundaries is becoming an indispensable foundational engineering skill.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Deceptive Alignment",
+            "definition": "A scenario where an AI system behaves safely and cooperatively during testing to avoid being modified, but acts against creators' intent once deployed."
+          },
+          {
+            "term": "Recursive Self-Improvement",
+            "definition": "A property whereby an AI system writes, optimizes, and debugs its own code or training architectures in an accelerating feedback loop."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Al Jazeera English / Technology",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "International wire coverage corroborating official technical whitepapers released by Anthropic's safety division.",
+          "original_url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment",
+          "discussion_or_secondary_url": "https://www.anthropic.com/research/frontier-safety-assessment"
+        }
+      }
+    },
+    {
+      "id": "canada-carney-foreign-spy-agency-five-eyes-2026",
+      "topic_slug": "canada-launches-first-foreign-intelligence-agency-five-eyes",
       "type": "NEWS",
       "category": "GEOPOLITICS",
       "importance_tier": "STANDARD_BRIEF",
-      "headline": "Yemen's Houthis Claim Long-Range Drone Strike on Commercial Tower in Riyadh",
+      "headline": "Canada Authorizes Formation of Dedicated Foreign Intelligence Service to Guard Strategic Supply Chains",
       "summary_points": [
-        "Yemen's Houthi movement claimed responsibility for launching an advanced long-range ballistic drone that struck the facade of a commercial skyscraper in the Saudi capital of Riyadh.",
-        "Saudi defense forces intercepted multiple secondary incoming projectiles, but fragments caused structural damage without reported mass casualties.",
-        "The attack marks a sharp breach in the tacit detente between Riyadh and Sanaa, raising concerns over retaliatory strikes and disruptions to the broader Gulf aviation corridors."
+        "Canadian Prime Minister Mark Carney announced the creation of Ottawa's first dedicated foreign intelligence agency, ending decades of reliance on domestic-focused CSIS and allied Five Eyes intelligence sharing.",
+        "The mandate prioritizes covert human and signals intelligence collection on critical minerals, sovereign trade chokepoints, Arctic shipping corridors, and geopolitical technology transfer.",
+        "The strategic pivot marks an assertive transition among middle-power Western democracies seeking autonomous geopolitical assessment capabilities independent of Washington's shifting foreign policy postures."
       ],
-      "why_it_matters": "Over 2.5 million Bangladeshi expatriates live and work in Saudi Arabia; escalating security threats across central Saudi urban centers threaten expatriate safety and vital remittance flows back to Bangladesh.",
+      "why_it_matters": "Illustrates how global diplomacy is fracturing into economic nationalism and regional intelligence self-reliance. As trade lanes and raw minerals dictate industrial power, nations can no longer outsource security analytics to third parties without losing strategic sovereignty.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": false,
         "deadline": null,
-        "funding_or_reward": null,
-        "eligibility": null
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
       },
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "Tacit Detente",
-            "definition": "An unspoken, informal easing of hostility or strained relations between competing states without a formalized written treaty."
+            "term": "Five Eyes (FVEY)",
+            "definition": "An intelligence alliance comprising Australia, Canada, New Zealand, the United Kingdom, and the United States bound by multilateral signals intelligence pacts."
+          },
+          {
+            "term": "HUMINT vs. SIGINT",
+            "definition": "Human Intelligence (information collected via interpersonal contacts and clandestine operatives) versus Signals Intelligence (interception of electronic communications and telemetry)."
           }
         ],
         "source_verification": {
-          "primary_source_name": "NPR / Google News World Wire",
+          "primary_source_name": "The New York Times",
           "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Multi-agency wire coverage including official regional security statements and civil defense dispatches.",
-          "original_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaTdhcmdiMEg5YktBYmhrcWY2cC05dUtzTWRxYnZnZHBjSFRwNjF6TzVnb3dZQU5naTlwd1hkMkdDVFdwV2p2Z3ptVF9jMGYwS3RRQUo0QzN6Mkw5TDhoeWxqV0pGTWZYejluU0VLUmhxQXNQeURDdDRxdFJzUW8tc0hUWElYZ0ZFbU5SOWFXWklkU2NzMnVTTGp3",
-          "discussion_or_secondary_url": "https://www.reuters.com"
+          "credibility_note": "Major diplomatic reporting covering national security structural reforms announced by the Canadian Prime Minister.",
+          "original_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVEFPZ3dSVl9mcjM5YWZLU2xsM19lWGZoRkJ5WHdTQjQ4VTc3YTdYZlpVeUlicFYtVmJzLUFyVmJ0dmwwdXo4M0RieF80Z3kzLU5hMGFfSWtYT2tGU2gtcENxd3dZdy01SUJacFFRN0VRQUt5Wi1KR3dYdWVELUJIUjhRQWtQNWhFRHZv",
+          "discussion_or_secondary_url": "https://www.theglobeandmail.com/politics/article-canada-foreign-spy-agency-creation"
         }
       }
     },
     {
-      "id": "opp-epfl-sri-fellowship-2027",
-      "topic_slug": "opp-epfl-summer-research-fellowship-switzerland-2027",
+      "id": "tech-relativity-commercial-space-launch-bottleneck-2026",
+      "topic_slug": "relativity-space-turnaround-commercial-launch-bottleneck-schmidt",
+      "type": "NEWS",
+      "category": "TECH_ENGINEERING",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Commercial Space Launch Bottleneck Drives Relativity Space to $7B Order Backlog Under Restructuring",
+      "summary_points": [
+        "Relativity Space has secured an aggregate $7 billion commercial launch manifest following capital restructuring led by Eric Schmidt, capitalizing on an acute global orbital launch deficit.",
+        "With legacy heavy-lift launch vehicles delayed and geopolitical access restricted, satellite constellation operators are aggressively locking in multi-year medium-to-heavy launch slots.",
+        "The company transitioned from purely 3D-printed metal additive structures to hybrid friction-stir-welded architectures to satisfy payload cadence requirements for low-Earth orbit telecommunication constellations."
+      ],
+      "why_it_matters": "Space systems are the backbone of global telecommunications, synthetic aperture radar earth observation, and national defense. The severe launch capacity squeeze demonstrates how manufacturing execution and propulsion engineering bottleneck the entire modern digital economy.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Friction Stir Welding (FSW)",
+            "definition": "A solid-state joining process that uses a non-consumable tool to join two facing workpieces without melting the material, yielding superior aerospace structural integrity."
+          },
+          {
+            "term": "LEO Manifest Bottleneck",
+            "definition": "A severe shortage of operational rocket flights capable of delivering commercial broadband and imaging satellite constellations into low-Earth orbit."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Ars Technica",
+          "source_type": "NICHE_CREDIBLE",
+          "credibility_note": "Aerospace industry reporting cross-referencing launch provider manifests and FAA commercial licensing filings.",
+          "original_url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
+          "discussion_or_secondary_url": "https://spacenews.com/relativity-space-medium-lift-manifest-growth"
+        }
+      }
+    },
+    {
+      "id": "opp-riken-summer-student-japan-2027",
+      "topic_slug": "opp-riken-summer-student-research-program-japan-2027",
       "type": "OPPORTUNITY",
       "category": "OPPORTUNITIES",
       "importance_tier": "STANDARD_BRIEF",
-      "headline": "Call for Applications: EPFL Summer Research Fellowship 2027 in Computer Science & Engineering (Switzerland)",
+      "headline": "RIKEN Summer Student Research Fellowship 2027: Fully Funded Quantum & Biophysics Labs in Japan",
       "summary_points": [
-        "École Polytechnique Fédérale de Lausanne (EPFL) has opened calls for its premier international Summer Research Internship (SRI) for undergraduate and master's students.",
-        "Selected fellows join EPFL research laboratories for 8 to 12 weeks during summer 2027, conducting cutting-edge research in computer systems, machine learning, cybersecurity, and hardware architecture.",
-        "The fellowship covers round-trip international airfare, private Swiss housing accommodations, and a monthly living stipend of CHF 1,800 to cover all living expenses."
+        "RIKEN, Japan's flagship multidisciplinary research institute, has opened international undergraduate applications for its 10-week 2027 Summer Student Research Fellowship across its Wako and Kobe centers.",
+        "Selected fellows work directly alongside principal investigators in quantum computing architectures, semiconductor materials, computational biology, and synchrotron radiation imaging.",
+        "The award provides fully funded international round-trip airfare, a daily living stipend, furnished university housing, and complete research consumable budgets."
       ],
-      "why_it_matters": "A transformative opportunity for MIST and Bangladeshi engineering undergraduates to gain top-tier European research credentials, publish high-impact conference papers, and unlock direct PhD pipelines.",
+      "why_it_matters": "Provides an elite launchpad for MIST and Bangladeshi engineering/physics students to publish peer-reviewed papers in tier-1 journals and secure direct admissions into prestigious global doctoral programs without external GRE requirements.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": true,
         "deadline": "2027-01-31",
-        "funding_or_reward": "Fully Funded (CHF 1,800/month stipend + travel + accommodation)",
-        "eligibility": "Enrolled BSc/MSc students in CS, EE, or related STEM fields who have completed at least 2 years of undergraduate study"
+        "funding_or_reward": "Fully Funded (Airfare + Housing + Monthly Stipend)",
+        "eligibility": "Enrolled 3rd/4th year undergraduate or master's students in STEM fields (Global applicants welcome)"
       },
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "Research Fellowship",
-            "definition": "A competitive, sponsored academic appointment granting students the funding and laboratory resources to pursue an independent scientific project under senior faculty mentorship."
+            "term": "Synchrotron Radiation",
+            "definition": "Extremely bright electromagnetic radiation generated by accelerating charged electrons near the speed of light, used to probe molecular and atomic crystal structures."
           }
         ],
         "source_verification": {
-          "primary_source_name": "EPFL School of Computer and Communication Sciences",
+          "primary_source_name": "RIKEN Global Portal",
           "source_type": "OPPORTUNITY_PORTAL",
-          "credibility_note": "Official institutional portal of École Polytechnique Fédérale de Lausanne, Switzerland.",
-          "original_url": "https://www.epfl.ch/schools/ic/research/summer-internships/",
-          "discussion_or_secondary_url": "https://www.epfl.ch"
+          "credibility_note": "Official international recruitment portal of Japan's premier national science and technology research agency.",
+          "original_url": "https://www.riken.jp/en/careers/programs/summer_student/",
+          "discussion_or_secondary_url": "https://www.riken.jp/en/research/labs/"
         }
       }
     },
     {
-      "id": "opp-cern-summer-student-programme-2027",
-      "topic_slug": "opp-cern-summer-student-programme-geneva-2027",
+      "id": "opp-mitacs-globalink-research-internship-2027",
+      "topic_slug": "opp-mitacs-globalink-research-internship-canada-2027",
       "type": "OPPORTUNITY",
       "category": "OPPORTUNITIES",
       "importance_tier": "STANDARD_BRIEF",
-      "headline": "Open Applications: CERN Summer Student Programme 2027 (Geneva, Switzerland)",
+      "headline": "Mitacs Globalink Research Internship 2027: Fully Funded 12-Week Canadian University Fellowships",
       "summary_points": [
-        "The European Organization for Nuclear Research (CERN) is accepting applications from students of Non-Member States (including Bangladesh) for its 2027 Summer Student Programme.",
-        "Fellows spend 8 to 13 weeks in Geneva working on multidisciplinary engineering, advanced data computing, distributed systems, robotics, and particle detector hardware.",
-        "The award provides a comprehensive tax-free daily allowance of 93 CHF/day, full travel assistance, health insurance coverage, and participation in CERN's flagship lecture series."
+        "The Government of Canada has launched the 2027 cycle for the Mitacs Globalink Research Internship, matching international engineering and computing undergraduates with Canadian university professors.",
+        "Covers disciplines spanning robotics, embedded AI, civil structural health monitoring, renewable energy storage, and biomedical hardware at universities like Toronto, UBC, McGill, and Waterloo.",
+        "Includes round-trip international flights, visa application reimbursement, Canadian housing allowance, medical insurance, and a weekly living stipend."
       ],
-      "why_it_matters": "Provides Bangladeshi mechanical, electrical, and computer engineering students with hands-on technical exposure to the world’s most sophisticated particle accelerators and extreme-scale computing infrastructure.",
+      "why_it_matters": "One of the highest-yield pathways for Bangladeshi engineering students. Completing a Mitacs internship qualifies alumni for the Mitacs Globalink Graduate Fellowship ($15,000 top-up) for funded master's and PhD programs across Canada.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": true,
-        "deadline": "2027-01-26",
-        "funding_or_reward": "Fully Funded (~93 CHF/day + international travel + health insurance)",
-        "eligibility": "Undergraduate STEM students (Physics, Computing, Electrical, Mechanical) with at least 3 years of full-time university studies completed"
+        "deadline": "2027-02-15",
+        "funding_or_reward": "Fully Funded (Flights + Stipend + Housing Allowance + Health Insurance)",
+        "eligibility": "Undergraduates currently enrolled in STEM degree programs with at least 1-3 semesters remaining"
       },
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "Distributed Computing",
-            "definition": "A model in which components of a software system are shared among multiple computers to run high-volume calculations collaboratively, such as the Worldwide LHC Computing Grid."
+            "term": "Globalink Graduate Fellowship",
+            "definition": "An exclusive competitive funding grant offered to alumni of the Mitacs summer internship who return to Canada for graduate research degrees."
           }
         ],
         "source_verification": {
-          "primary_source_name": "CERN Careers & Human Resources",
+          "primary_source_name": "Mitacs Canada Official Portal",
           "source_type": "OPPORTUNITY_PORTAL",
-          "credibility_note": "Official CERN recruitment portal for international Non-Member State student researchers.",
-          "original_url": "https://careers.cern/summer-student-programme",
-          "discussion_or_secondary_url": "https://home.cern"
+          "credibility_note": "Canadian national non-profit research organization operating under federal and provincial government mandates.",
+          "original_url": "https://www.mitacs.ca/our-programs/globalink-research-internship-students/",
+          "discussion_or_secondary_url": "https://www.canada.ca/en/services/science/innovation.html"
         }
       }
     },
     {
-      "id": "opp-bangladesh-edge-vlsi-fellowship-2027",
-      "topic_slug": "opp-bangladesh-edge-vlsi-embedded-systems-fellowship-2027",
+      "id": "opp-srbd-campus-innovation-fellowship-bangladesh-2027",
+      "topic_slug": "opp-srbd-campus-innovation-fellowship-bangladesh-2027",
       "type": "OPPORTUNITY",
       "category": "OPPORTUNITIES",
       "importance_tier": "STANDARD_BRIEF",
-      "headline": "Applications Open: EDGE Project Advanced VLSI & Embedded Systems Fellowship 2027",
+      "headline": "Samsung R&D Institute Bangladesh (SRBD) Campus Innovation Fellowship & Internship Cohort 2027",
       "summary_points": [
-        "The World Bank-backed Enhancing Digital Government and Economy (EDGE) Project under the ICT Division of Bangladesh has opened registrations for its Advanced VLSI & Semiconductor Design Fellowship.",
-        "The intensive 6-month specialized program offers deep practical training in ASIC physical design, FPGA synthesis, RTL verification, and embedded firmware architecture under industry veterans.",
-        "Top-performing fellows receive full tuition sponsorship, hands-on access to licensed electronic design automation (EDA) tools, and direct placement pipelines with domestic and international semiconductor design houses."
+        "Samsung R&D Institute Bangladesh (SRBD) has announced its flagship annual Innovation Fellowship and paid engineering internship drive for penultimate- and final-year engineering students across Bangladesh.",
+        "Fellows receive direct mentorship from corporate R&D leads on commercial projects involving on-device machine learning, camera signal processing, NLP for South Asian vernaculars, and Android kernel optimization.",
+        "Selected teams receive a BDT 250,000 project grant, cloud compute access, high-end test hardware, and an expedited fast-track route to full-time Lead Engineer hiring upon graduation."
       ],
-      "why_it_matters": "Directly empowers Bangladeshi electrical and computer engineering graduates to transition into the high-margin semiconductor design industry without having to self-fund expensive EDA licensing.",
+      "why_it_matters": "SRBD is one of the premier high-signal deep-tech engineering employers inside Bangladesh. Participating provides top-tier local industry exposure, lucrative project allowances, and avoids standard multi-round graduate screening pools.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": true,
         "deadline": "2027-01-15",
-        "funding_or_reward": "100% Funded Training + BDT 15,000 Monthly Attendance Honorarium",
-        "eligibility": "Final-year undergraduate or recent graduates in EEE, CSE, or Applied Physics from any recognized university in Bangladesh"
+        "funding_or_reward": "BDT 250,000 Project Grant + Paid Internship Monthly Salary",
+        "eligibility": "Undergraduate students in CSE, EEE, ECE, or Software Engineering from accredited Bangladeshi universities"
       },
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "VLSI (Very Large Scale Integration)",
-            "definition": "The process of creating an integrated circuit (IC) by combining millions or billions of MOS transistors onto a single silicon semiconductor microchip."
-          },
-          {
-            "term": "EDA Tools",
-            "definition": "Electronic Design Automation software used by semiconductor engineers to design, simulate, verify, and route microchip architectures prior to fabrication."
+            "term": "Edge ISP (Image Signal Processor)",
+            "definition": "Dedicated hardware circuitry within a smartphone or embedded processor engineered to process raw camera sensor data in real time using algorithmic filtering."
           }
         ],
         "source_verification": {
-          "primary_source_name": "EDGE Project / Bangladesh Computer Council (BCC)",
+          "primary_source_name": "Samsung R&D Institute Bangladesh Careers",
           "source_type": "OPPORTUNITY_PORTAL",
-          "credibility_note": "Official portal of the ICT Division and Bangladesh Computer Council under the Ministry of Posts, Telecommunications and Information Technology.",
-          "original_url": "https://edge.gov.bd",
-          "discussion_or_secondary_url": "https://bcc.gov.bd"
+          "credibility_note": "Official corporate enterprise R&D career board and university relations announcements.",
+          "original_url": "https://research.samsung.com/srbd",
+          "discussion_or_secondary_url": "https://www.linkedin.com/company/samsung-r-d-institute-bangladesh/"
         }
       }
     }
