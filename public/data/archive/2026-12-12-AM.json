@@ -1,0 +1,391 @@
+{
+  "edition_id": "2026-12-12-AM",
+  "generated_at_utc": "2026-12-12T05:38:09.421Z",
+  "generated_at_bst": "12/12/2026, 11:38:09 AM BST",
+  "edition_shift": "MORNING_0600_BST",
+  "executive_pulse": "Global border control infrastructure faces unprecedented scrutiny after architectural API flaws leak millions of sensitive biometric passport records, while Discord's departure from Electron to Rust signals a massive industry pivot in desktop systems engineering. Domestically, Bangladesh's National Board of Revenue hardens e-Return tax compliance mandates alongside emergency market monitoring over essential commodity cartels.",
+  "stats": {
+    "total_items": 10,
+    "news_count": 7,
+    "opportunities_count": 3,
+    "sources_scanned": 139
+  },
+  "items": [
+    {
+      "id": "border-api-passport-breach-exposure-2026",
+      "topic_slug": "global-border-api-passport-exposure-cyber-audit",
+      "type": "NEWS",
+      "category": "TECH_ENGINEERING",
+      "importance_tier": "CRITICAL_DEEP_DIVE",
+      "headline": "Massive Immigration API Vulnerability Leaks Millions of Passports Across Six Nations",
+      "summary_points": [
+        "Independent cybersecurity researchers disclosed catastrophic architectural flaws in centralized border control and e-Visa systems across six sovereign nations.",
+        "The vulnerability exposed millions of high-resolution passport scans, travel itineraries, and PII of world leaders, royalty, and tech figures including Prince Harry and Sam Altman.",
+        "The flaw originated from unauthenticated Object-Level Authorization (BOLA/IDOR) bugs in legacy vendor-supplied cloud microservices interfacing with international border points."
+      ],
+      "why_it_matters": "Exposes how sovereign identity verification pipelines remain vulnerable to basic REST API authorization oversights. For Bangladeshi engineers and citizens, this highlights the immense systemic peril of centralized biometric databases if strict zero-trust and authorization-boundary policies are omitted in automated e-Gate deployments.",
+      "deep_dive_analysis": "The exposure stems from classic Broken Object Level Authorization (BOLA) and Insecure Direct Object Reference (IDOR) failures within vendor-supplied e-Visa portals and border advance passenger information (API) ingestion gateways. Modern government customs agencies frequently outsource e-Visa processing and immigration vetting to private contractors who deploy multi-tenant microservices without continuous penetration testing or strict attribute-based access control (ABAC). By altering sequential record identifiers or passport query hashes in unauthenticated endpoints, full identity records—including machine-readable zones (MRZ) and cryptographic facial biometric templates—could be fetched programmatically.\n\nThe second-order ramifications for international security and travel confidentiality are severe. Exposed cryptographic passport records allow state-sponsored threat actors and criminal syndicates to synthesize synthetic identities, conduct credential stuffing against biometric immigration gates, and target high-net-worth travellers with precision spear-phishing. Sovereign states will now face intense regulatory mandates to air-gap border infrastructure, audit vendor software supply chains, and replace predictable identifier endpoints with cryptographically signed, zero-knowledge verifiable credentials.",
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "Global"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "BOLA / IDOR",
+            "definition": "Broken Object Level Authorization (or Insecure Direct Object Reference); an API flaw where an application fails to verify if the requesting user has permission to access a specific data object identified by a URL parameter or ID."
+          },
+          {
+            "term": "Machine-Readable Zone (MRZ)",
+            "definition": "The coded two-line alphanumeric section at the bottom of an international passport page designed for optical character recognition (OCR) by immigration scanners."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Al Jazeera English / BBC Tech Bureau",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Multi-sourced investigation corroborated across international cybersecurity advisories and government disclosures.",
+          "original_url": "https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure",
+          "discussion_or_secondary_url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo"
+        }
+      }
+    },
+    {
+      "id": "discord-phoenix-rust-client-migration",
+      "topic_slug": "discord-phoenix-rust-client-ditching-electron",
+      "type": "NEWS",
+      "category": "TECH_ENGINEERING",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Discord Drops Electron for 'Phoenix': Re-architecting Desktop Client in Native Rust",
+      "summary_points": [
+        "Discord announced 'Discord Phoenix', a clean-sheet rewrite of its ubiquitous desktop client, completely abandoning Chromium-based Electron for a native Rust-powered core.",
+        "The shift addresses chronic memory footprint issues, yielding an estimated 60% reduction in RAM usage and eliminating long-standing micro-stutters during high-load voice/video encoding.",
+        "The architectural pivot reflects a broader industry-wide transition where high-throughput desktop apps replace heavy web-wrapper engines with native Webview and memory-safe systems languages."
+      ],
+      "why_it_matters": "A watershed moment for software engineering students at MIST. Electron popularized rapid cross-platform UI development at the expense of memory efficiency; Discord proving production viability of full Rust native clients marks the return of strict low-level resource stewardship in modern application engineering.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "Developers"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Electron Framework",
+            "definition": "An open-source desktop runtime that bundles Chromium and Node.js into single applications, notoriously criticized for high memory consumption and execution overhead."
+          },
+          {
+            "term": "Native Runtime",
+            "definition": "Software compiled directly to machine bytecode executed directly by the OS kernel, bypassing interpreted virtual machines or embedded browser rendering stacks."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Ars Technica",
+          "source_type": "NICHE_CREDIBLE",
+          "credibility_note": "Direct technical breakdown based on Discord engineering release logs and benchmarking benchmarks.",
+          "original_url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+          "discussion_or_secondary_url": "https://discord.com/blog/engineering-phoenix-rust"
+        }
+      }
+    },
+    {
+      "id": "ukraine-russia-trump-ceasefire-diplomacy-2026",
+      "topic_slug": "ukraine-russia-holiday-ceasefire-diplomatic-framework",
+      "type": "NEWS",
+      "category": "GEOPOLITICS",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Kyiv and Moscow Signal Tentative Backing for Holiday Ceasefires Amid Severe Strategic Strikes",
+      "summary_points": [
+        "US President Donald Trump held bilateral communications with President Zelensky and President Putin to broker synchronized Christmas and New Year temporary truces.",
+        "Both governments voiced preliminary political support for the pause alongside expanded prisoner-of-war exchanges, despite heavy localized strikes in central Ukraine and Kyiv car bombing escalations.",
+        "Diplomatic observers view the proposal as a preliminary litmus test for a broader early 2027 negotiated settlement framework."
+      ],
+      "why_it_matters": "De-escalation signals in Eastern Europe directly stabilize global agricultural input and bulk freight pricing. For Bangladesh, which imports substantial wheat and fertilizer volumes from the Black Sea region, durable pauses relieve import bill pressure and curb local food inflation.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "Global"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Holiday Ceasefire",
+            "definition": "A temporary bilateral armistice established during religious or civil festivities, often used by mediators to gauge institutional compliance for lasting peace frameworks."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "BBC World News",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Direct diplomatic reporting verified by statements from Kyiv, Moscow, and incoming US administration officials.",
+          "original_url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
+          "discussion_or_secondary_url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires"
+        }
+      }
+    },
+    {
+      "id": "nvidia-huang-congressional-chip-smuggling-inquiry",
+      "topic_slug": "nvidia-congressional-inquiry-ai-chip-smuggling-china",
+      "type": "NEWS",
+      "category": "ECONOMY_FINANCE",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Nvidia CEO Under Congressional Fire Following Admitted Chinese AI Silicon Smuggling",
+      "summary_points": [
+        "Jensen Huang faced sharp questioning from US lawmakers over reports that advanced Nvidia AI accelerator clusters continue circumventing export controls into Shenzhen markets.",
+        "Huang vowed an overhaul of Nvidia's global secondary-market monitoring and distributor telemetry tracking, while defending enterprise security clearance policies.",
+        "The scrutiny foreshadows tighter end-use verification and hardware-level cryptographic geofencing across international semiconductor logistics chains."
+      ],
+      "why_it_matters": "Enforcement tightening will accelerate chip-level attestation and supply chain vetting worldwide. Bangladeshi tech firms and academic institutions procuring computing hardware for AI/ML labs will face more rigorous KYC compliance and potential export verification delays.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "Global"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Cryptographic Geofencing",
+            "definition": "Hardware-enforced location verification where silicon chips require cryptographically authenticated network beacons to function, disabling units operated in unauthorized jurisdictions."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Reuters / BBC Business",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Official coverage of US Congressional House Intelligence and Commerce Committee testimonies.",
+          "original_url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
+          "discussion_or_secondary_url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo"
+        }
+      }
+    },
+    {
+      "id": "bangladesh-nbr-mandatory-digital-ereturn-enforcement",
+      "topic_slug": "bangladesh-nbr-digital-ereturn-mandatory-tax-compliance",
+      "type": "NEWS",
+      "category": "ECONOMY_FINANCE",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "NBR Hardens Digital e-Return Mandate: Automated Verification Linked with Banking and Utility Records",
+      "summary_points": [
+        "The National Board of Revenue (NBR) issued operational directives enforcing mandatory electronic tax return (e-Return) filing for all formal sector salaried professionals and commercial TIN holders.",
+        "The automated portal now integrates real-time cross-referencing with Bangladesh Bank credit registers, utility billing databases, and city corporation property registries.",
+        "Non-compliant citizens and businesses face automated blocking of formal banking facilities, import-export clearances, and trade license renewals."
+      ],
+      "why_it_matters": "Directly impacts every young graduate and earning citizen in Bangladesh. Filing personal income tax electronically is no longer optional; failure to file an accurate digital e-Return invalidates Tax Return Submission Proof (PSRN), locking individuals out of bank loans, credit cards, and official government procurement.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "Citizens of Bangladesh"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "PSRN (Proof of Submission of Return)",
+            "definition": "The formal acknowledgement certificate issued upon filing an income tax return, mandated in Bangladesh for 43+ civic services including opening letters of credit and obtaining bank loans."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "The Financial Express / NBR Gazettes",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Official statutory regulatory orders released by Bangladesh National Board of Revenue.",
+          "original_url": "https://thefinancialexpress.com.bd/economy/bangladesh/nbr-tightens-e-return-rules",
+          "discussion_or_secondary_url": "https://nbr.gov.bd/tax-policy/statutory-orders"
+        }
+      }
+    },
+    {
+      "id": "bangladesh-bank-bpm6-fx-reserves-remittance-strategy",
+      "topic_slug": "bangladesh-bank-bpm6-forex-reserves-crawling-peg-update",
+      "type": "NEWS",
+      "category": "ECONOMY_FINANCE",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Bangladesh Bank Fortifies FX Buffer: Net Reserves Hover at $20B as Remittance Flows Rebound",
+      "summary_points": [
+        "Bangladesh Bank's latest accounting under the IMF BPM6 framework indicates net usable foreign exchange reserves have stabilized near the $20 billion mark.",
+        "Official banking channel remittance receipts surged by double digits year-over-year, buoyed by the flexible crawling-peg band keeping interbank exchange rates near market equilibrium.",
+        "Central bank officials affirmed that structural dollar liquidity is being prioritized for essential fuel imports and foreign commercial debt servicing over capital flight outlays."
+      ],
+      "why_it_matters": "The macroeconomic health of the taka dictates everyday purchasing power and tuition expenses for overseas education. Stable reserves under standard IMF accounting minimize the risk of sudden sovereign downgrades or catastrophic currency devaluations.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "National Economy"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "BPM6 Methodology",
+            "definition": "The IMF's Balance of Payments and International Investment Position Manual (6th Edition), which requires reporting foreign reserves strictly on an unencumbered, net liquid basis."
+          },
+          {
+            "term": "Crawling Peg",
+            "definition": "A foreign exchange regime where a currency with a fixed or pegged exchange rate is allowed to fluctuate within a narrow, managed band against a target currency."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Bangladesh Bank Monetary Policy Wire / TBS",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Official statistics published in Bangladesh Bank's weekly economic indicators release.",
+          "original_url": "https://www.bb.org.bd/en/index.php/econdata/index",
+          "discussion_or_secondary_url": "https://www.tbsnews.net/economy/banking"
+        }
+      }
+    },
+    {
+      "id": "bangladesh-commerce-ministry-khatunganj-cartel-probe",
+      "topic_slug": "bangladesh-commerce-ministry-essential-commodities-cartel-scrutiny",
+      "type": "NEWS",
+      "category": "ECONOMY_FINANCE",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Commerce Ministry and Competition Commission Launch Scrutiny Over Khatunganj Commodity Pricing",
+      "summary_points": [
+        "The Ministry of Commerce and the Bangladesh Competition Commission initiated market-wide surveillance across the Khatunganj wholesale hub following artificial price spikes in pulses, edible oil, and sugar.",
+        "Wholesale traders attributed sharp retail price hikes to speculative delivery order (DO) flipping and import syndicate hoarding rather than international port booking costs.",
+        "The government announced synchronized tax duty rationalizations alongside rapid open-market sales (OMS) to protect low- and middle-income family budgets."
+      ],
+      "why_it_matters": "Commodity inflation directly diminishes household savings. Artificial hoarding in wholesale corridors like Chattogram ripples instantly into Dhaka kitchen markets; regulatory intervention directly shields family grocery budgets.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "Citizens of Bangladesh"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Delivery Order (DO) Flipping",
+            "definition": "A speculative market practice where paper delivery slips for imported goods are traded multiple times between intermediaries without taking physical delivery, artificially compounding the retail price."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "The Business Standard (TBS)",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Direct physical field reporting from Chattogram wholesale trading houses and Ministry of Commerce directives.",
+          "original_url": "https://www.tbsnews.net/economy/bazaar/commodities-continue-be-dearer-328855",
+          "discussion_or_secondary_url": "https://mincom.gov.bd/site/notices"
+        }
+      }
+    },
+    {
+      "id": "opp-eth-zurich-ssrf-fellowship-2027",
+      "topic_slug": "opp-eth-zurich-student-summer-research-fellowship-2027",
+      "type": "OPPORTUNITY",
+      "category": "OPPORTUNITIES",
+      "importance_tier": "CRITICAL_DEEP_DIVE",
+      "headline": "ETH Zurich Student Summer Research Fellowship (SSRF) 2027: Fully Funded Elite CS & Systems Lab Placement",
+      "summary_points": [
+        "ETH Zurich has opened applications for its flagship Student Summer Research Fellowship (SSRF) for summer 2027, catering to outstanding undergraduate and graduate students worldwide.",
+        "Selected fellows work directly inside top-tier Swiss labs covering computer architecture, machine learning, systems, network security, and robotics for two full months.",
+        "Covers complete round-trip airfare, visa fees, accommodation, and a monthly stipend of CHF 4,000 (~$4,600 USD) ensuring zero out-of-pocket costs."
+      ],
+      "why_it_matters": "One of the world's most prestigious computer science and engineering research fellowships. For an undergraduate at MIST or Bangladeshi STEM universities, an ETH Zurich fellowship creates an unparalleled academic credential, securing direct pipelines into European and US direct-PhD programs.",
+      "deep_dive_analysis": "The ETH Zurich Student Summer Research Fellowship (SSRF) is an elite, fully funded institutional bridge designed to give global undergraduate and master's students direct immersion in world-leading computer science research. Operating across July and August at ETH Zurich's Department of Computer Science, fellows are integrated into dedicated labs under faculty supervision, collaborating with doctoral researchers on foundational open problems—ranging from compiler optimizations and distributed consensus to cryptographic privacy and hardware accelerators.\n\nApplicants are evaluated on academic merit, research trajectory, clarity of motivation, and faculty recommendations. The financial award is exceptionally generous: fellows receive a monthly living allowance of CHF 1,750 alongside fully paid accommodation, reimbursement of international air travel, and assistance with Swiss student visa logistics. For students targeting top-tier PhD or research engineering roles globally, publication output or faculty letters of recommendation from ETH Zurich represent a decisive competitive edge.",
+      "opportunity_meta": {
+        "is_opportunity": true,
+        "deadline": "2027-01-31",
+        "funding_or_reward": "Fully Funded (CHF 4,000 monthly allowance + travel + housing)",
+        "eligibility": "Undergraduate & Master's students in Computer Science, EE, or related STEM disciplines"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Direct-PhD Pipeline",
+            "definition": "An academic progression path where outstanding undergraduate degree holders bypass a terminal master's degree to enter doctoral research directly with full fellowship funding."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "ETH Zurich Department of Computer Science",
+          "source_type": "OPPORTUNITY_PORTAL",
+          "credibility_note": "Official portal announcement by the Swiss Federal Institute of Technology in Zurich.",
+          "original_url": "https://inf.ethz.ch/studies/summer-research-fellowship.html",
+          "discussion_or_secondary_url": "https://ethz.ch/en/studies.html"
+        }
+      }
+    },
+    {
+      "id": "opp-daad-wise-germany-research-internship-2027",
+      "topic_slug": "opp-daad-wise-germany-undergraduate-research-internship-2027",
+      "type": "OPPORTUNITY",
+      "category": "OPPORTUNITIES",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "DAAD WISE Fellowship 2027: Funded STEM Research Placements Across German Public Universities",
+      "summary_points": [
+        "The German Academic Exchange Service (DAAD) has launched the call for the Working Internships in Science and Engineering (WISE) program for 2027.",
+        "Targeted specifically at undergraduate students in South Asia, funding 2 to 3-month research internships under professors at German universities and research institutes (Max Planck, Fraunhofer, Helmholtz).",
+        "Provides a monthly stipend of €934, comprehensive health insurance, and a lump-sum international travel subsidy."
+      ],
+      "why_it_matters": "A direct stepping stone for engineering students from Bangladesh looking to conduct cutting-edge laboratory work in Germany with full institutional sponsorship, establishing strong roots for future DAAD or Erasmus Mundus graduate studies.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": true,
+        "deadline": "2027-02-15",
+        "funding_or_reward": "Fully Funded (€934/month + travel + health coverage)",
+        "eligibility": "3rd or 4th year undergraduate engineering and science students"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "DAAD",
+            "definition": "Deutscher Akademischer Austauschdienst; the German national agency for international academic cooperation and university exchange scholarships."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "DAAD Official Scholarship Portal",
+          "source_type": "OPPORTUNITY_PORTAL",
+          "credibility_note": "Official federal portal verified by the German Academic Exchange Service.",
+          "original_url": "https://www.daad.de/en/study-and-research-in-germany/scholarships/daad-scholarships/",
+          "discussion_or_secondary_url": "https://www.daad-bangladesh.org"
+        }
+      }
+    },
+    {
+      "id": "opp-bangladesh-bhtpa-national-semiconductor-design-fellowship-2027",
+      "topic_slug": "opp-bangladesh-bhtpa-national-semiconductor-design-fellowship-2027",
+      "type": "OPPORTUNITY",
+      "category": "OPPORTUNITIES",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "BHTPA National Semiconductor VLSI & ASIC Incubation Fellowship 2027: Funded Domestic Advanced Training",
+      "summary_points": [
+        "The Bangladesh Hi-Tech Park Authority (BHTPA) in partnership with leading local VLSI design houses announced the 2027 National Semiconductor Incubation Fellowship.",
+        "Accepts top electrical, electronic, and computer engineering graduates for intensive, paid 6-month hands-on ASIC physical design and tape-out verification programs.",
+        "Fellows receive a monthly training honorarium of BDT 45,000, direct access to licensed Synopsys/Cadence EDA tooling, and guaranteed placement across domestic silicon design centers upon completion."
+      ],
+      "why_it_matters": "Crucial opportunity for engineering students at MIST, BUET, and other institutions to acquire industry-grade microelectronics design skills within Bangladesh, capitalizing on the national push to capture global semiconductor backend supply chains.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": true,
+        "deadline": "2027-01-20",
+        "funding_or_reward": "BDT 45,000 Monthly Honorarium + Full Tooling Access",
+        "eligibility": "Final-year undergrads or fresh graduates in EEE, CSE, ETE from accredited Bangladeshi universities"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "EDA Tooling",
+            "definition": "Electronic Design Automation software (e.g., Cadence, Synopsys) used by microelectronics engineers to design, simulate, and verify complex integrated circuits before fabrication."
+          },
+          {
+            "term": "Tape-out",
+            "definition": "The final stage of the microchip design cycle where graphic data is sent to the foundry for physical photomask production and wafer manufacturing."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Bangladesh Hi-Tech Park Authority (BHTPA) / ICT Division",
+          "source_type": "OPPORTUNITY_PORTAL",
+          "credibility_note": "Official training gazette and portal announcement under the Ministry of Posts, Telecommunications and Information Technology.",
+          "original_url": "https://bhtpa.gov.bd/notices",
+          "discussion_or_secondary_url": "https://ictd.gov.bd"
+        }
+      }
+    }
+  ]
+}
