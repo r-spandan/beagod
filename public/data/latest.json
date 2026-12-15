@@ -1,389 +1,414 @@
 {
-  "edition_id": "2026-12-12-AM",
-  "generated_at_utc": "2026-12-12T05:38:09.421Z",
-  "generated_at_bst": "12/12/2026, 11:38:09 AM BST",
-  "edition_shift": "MORNING_0600_BST",
-  "executive_pulse": "Global border control infrastructure faces unprecedented scrutiny after architectural API flaws leak millions of sensitive biometric passport records, while Discord's departure from Electron to Rust signals a massive industry pivot in desktop systems engineering. Domestically, Bangladesh's National Board of Revenue hardens e-Return tax compliance mandates alongside emergency market monitoring over essential commodity cartels.",
+  "edition_id": "2026-12-15-PM",
+  "generated_at_utc": "2026-12-15T09:54:42.161Z",
+  "generated_at_bst": "12/15/2026, 3:54:42 PM BST",
+  "edition_shift": "EVENING_1800_BST",
+  "executive_pulse": "Tensions in energy chokepoints spike as a Qatari LNG carrier is struck in the Strait of Hormuz amid broader trade realignments signed at the G20 Miami summit. Domestically, Bangladesh accelerates state enterprise treasury audits and tax modernization while tech sectors navigate post-semantic robotics and space launch logistics.",
   "stats": {
     "total_items": 10,
     "news_count": 7,
     "opportunities_count": 3,
-    "sources_scanned": 139
+    "sources_scanned": 138
   },
   "items": [
     {
-      "id": "border-api-passport-breach-exposure-2026",
-      "topic_slug": "global-border-api-passport-exposure-cyber-audit",
+      "id": "qatar-lng-carrier-strait-of-hormuz-strike",
+      "topic_slug": "qatar-lng-carrier-strait-of-hormuz-strike",
+      "type": "NEWS",
+      "category": "GEOPOLITICS",
+      "importance_tier": "CRITICAL_DEEP_DIVE",
+      "headline": "Qatari LNG Vessel Struck in Strait of Hormuz, Triggering Maritime Freight Spikes",
+      "summary_points": [
+        "A liquefied natural gas carrier operated by Qatar Gas Transport Company (Nakilat) was struck by an unidentified airborne or floating projectile near the Strait of Hormuz, causing hull damage without crew casualties.",
+        "Lloyd’s Joint War Committee has expanded high-risk underwriting zones, sharply driving up war risk insurance premiums for Persian Gulf maritime transit.",
+        "The incident compounds existing naval mine risks in the region, rattling spot market LNG benchmark rates in Asian and European trading desks."
+      ],
+      "why_it_matters": "Bangladesh relies overwhelmingly on long-term and spot LNG cargoes from Ras Laffan (Qatar) via the Strait of Hormuz to supply the national grid through Moheshkhali FSRUs. Any prolonged disruption or freight surge immediately inflates the national import bill, exacerbates power load-shedding, and depletes Bangladesh Bank foreign currency reserves.",
+      "deep_dive_analysis": "The Strait of Hormuz remains the single most critical global energy transit choke point, handling roughly one-fifth of the world's petroleum and a massive fraction of global liquefied natural gas (LNG). The physical hit on a Nakilat-operated LNG carrier marks a dangerous escalation from asymmetric harassment to direct kinematic contact with commercial cryogenic gas vessels. Unlike crude oil tankers, LNG carriers operate under pressurized cryogenic conditions where catastrophic containment breaches represent existential hazards, leading maritime insurers to immediately reprice war-risk premiums by double-digit percentages.\n\nFor import-dependent Asian economies—particularly South Asian nations operating with tight foreign exchange cushions—the vulnerability of the Persian Gulf corridor creates immediate balance-of-payments volatility. Bangladesh’s Petrobangla relies on continuous shuttle runs from Qatar to sustain baseline industrial output and baseload thermal power generation. When shipping lines and LNG syndicates price in high-risk transit surcharges, sovereign buyers without deep sovereign wealth funds face immediate fiscal trade-offs between widening utility subsidies or rationing gas across textile manufacturing hubs.\n\nSecond-order consequences will rapidly manifest in global commodity arbitrage. European buyers, already navigating post-Russian pipeline shortages, will compete directly against Asian utilities for uncommitted Atlantic basin cargoes, driving European Title Transfer Facility (TTF) and Japan Korea Marker (JKM) spot spreads higher. Dhaka's policy framework must now prepare for a tighter winter energy import window and reinforce strategic fuel buffer mechanisms.",
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "FSRU (Floating Storage Regasification Unit)",
+            "definition": "A specialized offshore vessel that receives liquefied natural gas, warms it back into a gaseous state, and pumps it directly into high-pressure national onshore pipelines."
+          },
+          {
+            "term": "War Risk Premium",
+            "definition": "An additional surcharge levied by maritime insurers on vessels operating in waterways recognized as active combat or high-threat hostile zones."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Al Jazeera English",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "In-depth international affairs reporting corroborated by regional maritime safety alerts",
+          "original_url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz",
+          "discussion_or_secondary_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9DM2hhZFJTUkozN2ROMk5BYjJ3dEdic1ZneDlqdXRZVWhVb2ZXNzdFdWJaYzRRa0RJRUJDNUVnMzJMNjVQNDUyX2dIZDlBMC1WTmt2LTlULW82SHV4c3lzX1dJYWEtRFlXanczVWJicUZTNHdmcGU00gF8QVVfeXFMTnd4NVhZbmY2N00xOXdvdFotbG9nVTZVbjdKWktfRlJfcWwtU09NaFhsY2RBNTBLdy1jRWE0bkFleUxPV1dQSmZmdWtiOW40NXFLQU1JdG1qaVl0OUpVQWtyREs5MEpVMDNCUzJkWC0tUnJ1Z3lBcnBlSVpBNA"
+        }
+      }
+    },
+    {
+      "id": "g20-bilateral-trade-pacts-us-vietnam-india",
+      "topic_slug": "g20-bilateral-trade-pacts-us-vietnam-india",
+      "type": "NEWS",
+      "category": "ECONOMY_FINANCE",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "United States Inks Bilateral Trade Accords with Vietnam and India at G20 Summit",
+      "summary_points": [
+        "On the sidelines of the G20 leaders summit in Miami, the US administration completed targeted bilateral trade agreements with Vietnam and India aimed at lowering export tariffs on US industrial, agricultural, and aerospace goods.",
+        "In exchange, Vietnam and India secured reduced friction on high-tech supply chain integration and specific electronics manufacturing carve-outs.",
+        "The bilateral approach underscores Washington’s pivot away from multilateral WTO frameworks toward reciprocal, targeted tariff diplomacy."
+      ],
+      "why_it_matters": "Vietnam and India are Bangladesh’s direct competitors in export manufacturing (RMG, textiles, and light electronics assembly). Preferential US market access or tariff concessions for these competing hubs threatens Bangladesh's post-LDC export competitiveness unless Dhaka accelerates its own bilateral trade negotiations and port efficiency reforms.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Bilateral Trade Accord",
+            "definition": "A formal, legally binding economic agreement negotiated strictly between two sovereign nations rather than through a broad multi-nation forum."
+          },
+          {
+            "term": "Carve-out",
+            "definition": "A specific legal exemption written into a trade pact allowing selected goods or sectors to bypass standard restrictions or tariffs."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "BBC Business & Finance",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Direct transcript and official bilateral summit press releases",
+          "original_url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o",
+          "discussion_or_secondary_url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko"
+        }
+      }
+    },
+    {
+      "id": "bangladesh-cag-state-enterprises-liquidity-audit",
+      "topic_slug": "bangladesh-cag-state-enterprises-liquidity-audit",
+      "type": "NEWS",
+      "category": "ECONOMY_FINANCE",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Comptroller & Auditor General Mandates Forensic Liquidity Review Across Bangladesh SOEs",
+      "summary_points": [
+        "The Office of the Comptroller and Auditor General (CAG) alongside the Ministry of Finance has instituted a nationwide forensic audit into cash balances and idle deposits held by State-Owned Enterprises (SOEs).",
+        "The directive targets autonomous corporations that parked surplus public funds in distressed private and Islamic commercial banks rather than sweeping them into the national treasury single account.",
+        "The move is intended to unlock domestic non-tax fiscal revenue, curb hidden sovereign debt contingent liabilities, and shore up the FY27 revenue deficit."
+      ],
+      "why_it_matters": "For every taxpayer and citizen in Bangladesh, unmonitored SOE deposits enable banking-sector moral hazard and strain public balance sheets. Centralizing these idle public funds curbs arbitrary liquidity bailouts to mismanaged banks and directly preserves the state's budget for public infrastructure and education.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Treasury Single Account (TSA)",
+            "definition": "A unified structure of government bank accounts through which the treasury transacts all cash inflows and outflows to optimize cash management."
+          },
+          {
+            "term": "Contingent Liability",
+            "definition": "A potential fiscal obligation that the state must cover if a state-backed entity defaults or collapses financially."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Ministry of Finance & National Financial Intelligence Bulletins",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Official Bangladesh civil gazette disclosures and finance ministry circulars",
+          "original_url": "https://mof.gov.bd",
+          "discussion_or_secondary_url": "https://cag.org.bd"
+        }
+      }
+    },
+    {
+      "id": "mit-tech-review-robotics-physical-learning-pivot",
+      "topic_slug": "mit-tech-review-robotics-physical-learning-pivot",
       "type": "NEWS",
       "category": "TECH_ENGINEERING",
       "importance_tier": "CRITICAL_DEEP_DIVE",
-      "headline": "Massive Immigration API Vulnerability Leaks Millions of Passports Across Six Nations",
+      "headline": "The 'Semantic Wall' in Robotics: Physical Adaptation Outweighs Foundation LLM Planning",
       "summary_points": [
-        "Independent cybersecurity researchers disclosed catastrophic architectural flaws in centralized border control and e-Visa systems across six sovereign nations.",
-        "The vulnerability exposed millions of high-resolution passport scans, travel itineraries, and PII of world leaders, royalty, and tech figures including Prince Harry and Sam Altman.",
-        "The flaw originated from unauthenticated Object-Level Authorization (BOLA/IDOR) bugs in legacy vendor-supplied cloud microservices interfacing with international border points."
+        "New research synthesized by MIT Technology Review indicates robotics has hit a structural boundary: while foundation vision-language models excel at task decomposition, they fail in kinematic execution without embodied reinforcement learning.",
+        "Internet-scale video pretraining and text reasoning do not impart tactile feedback, force impedance, or real-time friction dynamics to actuators.",
+        "Robotics laboratories are shifting capital toward hardware-in-the-loop self-play and high-frequency tactile sensor integration rather than merely bolting larger transformer models onto robot arms."
       ],
-      "why_it_matters": "Exposes how sovereign identity verification pipelines remain vulnerable to basic REST API authorization oversights. For Bangladeshi engineers and citizens, this highlights the immense systemic peril of centralized biometric databases if strict zero-trust and authorization-boundary policies are omitted in automated e-Gate deployments.",
-      "deep_dive_analysis": "The exposure stems from classic Broken Object Level Authorization (BOLA) and Insecure Direct Object Reference (IDOR) failures within vendor-supplied e-Visa portals and border advance passenger information (API) ingestion gateways. Modern government customs agencies frequently outsource e-Visa processing and immigration vetting to private contractors who deploy multi-tenant microservices without continuous penetration testing or strict attribute-based access control (ABAC). By altering sequential record identifiers or passport query hashes in unauthenticated endpoints, full identity records—including machine-readable zones (MRZ) and cryptographic facial biometric templates—could be fetched programmatically.\n\nThe second-order ramifications for international security and travel confidentiality are severe. Exposed cryptographic passport records allow state-sponsored threat actors and criminal syndicates to synthesize synthetic identities, conduct credential stuffing against biometric immigration gates, and target high-net-worth travellers with precision spear-phishing. Sovereign states will now face intense regulatory mandates to air-gap border infrastructure, audit vendor software supply chains, and replace predictable identifier endpoints with cryptographically signed, zero-knowledge verifiable credentials.",
+      "why_it_matters": "For engineering graduates at MIST and tech developers, this demystifies the AI hype curve. Real-world robotics breakthroughs in manufacturing, logistics, and industrial automation will not come from passive prompt engineering, but from low-level control systems, embedded firmware, impedance control, and physical simulation.",
+      "deep_dive_analysis": "The robotics sector is undergoing a profound paradigm correction. Over the past three years, the dominant trend sought to replicate large language model scaling laws across embodied agents: feeding multimodal models thousands of hours of teleoperated human video and expect generalized physical competence to magically emerge. However, real-world deployment across production floors and sorting centers has exposed the severe limit of purely 'semantic' reasoning. A model can easily narrate and sequence the task of turning a threaded screw or manipulating an unevenly weighted object, but it lacks the millisecond proprioceptive control loops required to prevent actuator stall or slip.\n\nRobotic manipulation fundamentally requires physical feedback loops operating between 500 Hz to 1 kHz, whereas high-level multimodal transformer planners operate at 5 to 20 Hz. This frequency mismatch means that when contact dynamics change abruptly—such as varying friction coefficients on an industrial conveyor or deformable material compliance—the planner suffers catastrophic motor errors. Consequently, the leading edge of robotic engineering has pivoted toward hybrid architectures: decoupling high-level semantic reasoning from low-level, high-bandwidth reinforcement learning (RL) policies trained across physics engines (e.g., Isaac Sim, MuJoCo) before transferring zero-shot to physical hardware.\n\nFor engineering students and roboticists, this shifts the strategic value back to foundational mechanical and embedded domains. The competitive moat in industrial automation is no longer accessing an LLM API, but designing high-bandwidth tactile sensors, low-latency bus protocols (EtherCAT, CAN FD), and mastering sim-to-real domain randomization. Countries modernizing light industrial manufacturing, like Bangladesh, will derive value not from theoretical cognitive agents, but from hardened, physically groundable automation cells.",
       "opportunity_meta": {
         "is_opportunity": false,
         "deadline": null,
         "funding_or_reward": "N/A",
-        "eligibility": "Global"
+        "eligibility": "N/A"
       },
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "BOLA / IDOR",
-            "definition": "Broken Object Level Authorization (or Insecure Direct Object Reference); an API flaw where an application fails to verify if the requesting user has permission to access a specific data object identified by a URL parameter or ID."
+            "term": "Impedance Control",
+            "definition": "An approach in robotic manipulation that regulates the relationship between contact forces and robotic motion/displacement, vital for interacting safely with rigid or fragile environments."
           },
           {
-            "term": "Machine-Readable Zone (MRZ)",
-            "definition": "The coded two-line alphanumeric section at the bottom of an international passport page designed for optical character recognition (OCR) by immigration scanners."
+            "term": "Sim-to-Real Transfer",
+            "definition": "The technique of training an AI control policy entirely within a high-speed computer simulation and deploying it directly onto physical robotic hardware."
           }
         ],
         "source_verification": {
-          "primary_source_name": "Al Jazeera English / BBC Tech Bureau",
-          "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Multi-sourced investigation corroborated across international cybersecurity advisories and government disclosures.",
-          "original_url": "https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure",
-          "discussion_or_secondary_url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo"
+          "primary_source_name": "MIT Technology Review",
+          "source_type": "NICHE_CREDIBLE",
+          "credibility_note": "Rigorous peer-reviewed analytical journalism on frontier engineering and AI bottlenecks",
+          "original_url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+          "discussion_or_secondary_url": "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/"
         }
       }
     },
     {
-      "id": "discord-phoenix-rust-client-migration",
-      "topic_slug": "discord-phoenix-rust-client-ditching-electron",
+      "id": "spacex-starship-flight-re-entry-engine-cutoff-tweak",
+      "topic_slug": "spacex-starship-flight-re-entry-engine-cutoff-tweak",
       "type": "NEWS",
       "category": "TECH_ENGINEERING",
       "importance_tier": "STANDARD_BRIEF",
-      "headline": "Discord Drops Electron for 'Phoenix': Re-architecting Desktop Client in Native Rust",
+      "headline": "SpaceX Re-engineers Starship Boostback Profile: 1-Second Early MECO to Minimize Residual Propellant",
       "summary_points": [
-        "Discord announced 'Discord Phoenix', a clean-sheet rewrite of its ubiquitous desktop client, completely abandoning Chromium-based Electron for a native Rust-powered core.",
-        "The shift addresses chronic memory footprint issues, yielding an estimated 60% reduction in RAM usage and eliminating long-standing micro-stutters during high-load voice/video encoding.",
-        "The architectural pivot reflects a broader industry-wide transition where high-throughput desktop apps replace heavy web-wrapper engines with native Webview and memory-safe systems languages."
+        "SpaceX has altered the ascent profile for its upcoming Starship integrated flight test, commanding Main Engine Cutoff (MECO) exactly one second earlier than previous profiles.",
+        "The telemetry adjustment is engineered to minimize unburnt propellant mass upon Super Heavy booster recovery, tightening the mass margin required for mechanical tower catch operations.",
+        "Concurrently, commercial space access faces wider astronaut capsule bottlenecks across NASA’s ISS commercial transport manifests, leaving orbital launch cadences constrained by human-rated capsule availability."
       ],
-      "why_it_matters": "A watershed moment for software engineering students at MIST. Electron popularized rapid cross-platform UI development at the expense of memory efficiency; Discord proving production viability of full Rust native clients marks the return of strict low-level resource stewardship in modern application engineering.",
+      "why_it_matters": "Every kilogram of residual propellant in reusable rocketry directly degrades payload capacity and vehicle structural limits during atmospheric deceleration. Tracking real-time aerospace trajectory optimization illustrates the uncompromising mathematical margins underpinning global space logistics.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": false,
         "deadline": null,
         "funding_or_reward": "N/A",
-        "eligibility": "Developers"
+        "eligibility": "N/A"
       },
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "Electron Framework",
-            "definition": "An open-source desktop runtime that bundles Chromium and Node.js into single applications, notoriously criticized for high memory consumption and execution overhead."
+            "term": "MECO (Main Engine Cutoff)",
+            "definition": "The programmed operational shutdown of a rocket booster's primary propulsion engines once the vehicle reaches its target sub-orbital trajectory."
           },
           {
-            "term": "Native Runtime",
-            "definition": "Software compiled directly to machine bytecode executed directly by the OS kernel, bypassing interpreted virtual machines or embedded browser rendering stacks."
+            "term": "Residual Propellant",
+            "definition": "The unused fuel and oxidizer left inside tanks post-burn, which adds deadweight and complicates landing balance during re-entry."
           }
         ],
         "source_verification": {
-          "primary_source_name": "Ars Technica",
+          "primary_source_name": "Ars Technica Space",
           "source_type": "NICHE_CREDIBLE",
-          "credibility_note": "Direct technical breakdown based on Discord engineering release logs and benchmarking benchmarks.",
-          "original_url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
-          "discussion_or_secondary_url": "https://discord.com/blog/engineering-phoenix-rust"
+          "credibility_note": "Detailed aerospace technical coverage verified with launch manifest disclosures",
+          "original_url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+          "discussion_or_secondary_url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/"
         }
       }
     },
     {
-      "id": "ukraine-russia-trump-ceasefire-diplomacy-2026",
-      "topic_slug": "ukraine-russia-holiday-ceasefire-diplomatic-framework",
+      "id": "microsoft-azure-infrastructure-outage-permission-cascades",
+      "topic_slug": "microsoft-azure-infrastructure-outage-permission-cascades",
       "type": "NEWS",
-      "category": "GEOPOLITICS",
+      "category": "TECH_ENGINEERING",
       "importance_tier": "STANDARD_BRIEF",
-      "headline": "Kyiv and Moscow Signal Tentative Backing for Holiday Ceasefires Amid Severe Strategic Strikes",
+      "headline": "Azure Suffers 11-Hour Regional Degradation Over Tooling and RBAC Recovery Lockouts",
       "summary_points": [
-        "US President Donald Trump held bilateral communications with President Zelensky and President Putin to broker synchronized Christmas and New Year temporary truces.",
-        "Both governments voiced preliminary political support for the pause alongside expanded prisoner-of-war exchanges, despite heavy localized strikes in central Ukraine and Kyiv car bombing escalations.",
-        "Diplomatic observers view the proposal as a preliminary litmus test for a broader early 2027 negotiated settlement framework."
+        "Microsoft Azure experienced an 11-hour infrastructure outage affecting central control-plane operations, triggered by automated permission misconfigurations during routine backend tool updates.",
+        "The failure disabled automated failover scripts because the recovery agents lacked Role-Based Access Control (RBAC) permissions to manipulate corrupted cluster routing tables.",
+        "The incident highlights ongoing multi-cloud reliability risks, following closely on the heels of Microsoft’s internal 'Code Red' reliability initiative."
       ],
-      "why_it_matters": "De-escalation signals in Eastern Europe directly stabilize global agricultural input and bulk freight pricing. For Bangladesh, which imports substantial wheat and fertilizer volumes from the Black Sea region, durable pauses relieve import bill pressure and curb local food inflation.",
+      "why_it_matters": "Enterprises, financial fintechs, and government portals running single-cloud Azure architectures in developing economies face instant downtime when cloud control planes freeze. Understanding cascading access control failures is critical for systems architects designing resilient hybrid or multi-region systems.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": false,
         "deadline": null,
         "funding_or_reward": "N/A",
-        "eligibility": "Global"
+        "eligibility": "N/A"
       },
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "Holiday Ceasefire",
-            "definition": "A temporary bilateral armistice established during religious or civil festivities, often used by mediators to gauge institutional compliance for lasting peace frameworks."
-          }
-        ],
-        "source_verification": {
-          "primary_source_name": "BBC World News",
-          "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Direct diplomatic reporting verified by statements from Kyiv, Moscow, and incoming US administration officials.",
-          "original_url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
-          "discussion_or_secondary_url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires"
-        }
-      }
-    },
-    {
-      "id": "nvidia-huang-congressional-chip-smuggling-inquiry",
-      "topic_slug": "nvidia-congressional-inquiry-ai-chip-smuggling-china",
-      "type": "NEWS",
-      "category": "ECONOMY_FINANCE",
-      "importance_tier": "STANDARD_BRIEF",
-      "headline": "Nvidia CEO Under Congressional Fire Following Admitted Chinese AI Silicon Smuggling",
-      "summary_points": [
-        "Jensen Huang faced sharp questioning from US lawmakers over reports that advanced Nvidia AI accelerator clusters continue circumventing export controls into Shenzhen markets.",
-        "Huang vowed an overhaul of Nvidia's global secondary-market monitoring and distributor telemetry tracking, while defending enterprise security clearance policies.",
-        "The scrutiny foreshadows tighter end-use verification and hardware-level cryptographic geofencing across international semiconductor logistics chains."
-      ],
-      "why_it_matters": "Enforcement tightening will accelerate chip-level attestation and supply chain vetting worldwide. Bangladeshi tech firms and academic institutions procuring computing hardware for AI/ML labs will face more rigorous KYC compliance and potential export verification delays.",
-      "deep_dive_analysis": null,
-      "opportunity_meta": {
-        "is_opportunity": false,
-        "deadline": null,
-        "funding_or_reward": "N/A",
-        "eligibility": "Global"
-      },
-      "side_panel": {
-        "jargon_buster": [
-          {
-            "term": "Cryptographic Geofencing",
-            "definition": "Hardware-enforced location verification where silicon chips require cryptographically authenticated network beacons to function, disabling units operated in unauthorized jurisdictions."
-          }
-        ],
-        "source_verification": {
-          "primary_source_name": "Reuters / BBC Business",
-          "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Official coverage of US Congressional House Intelligence and Commerce Committee testimonies.",
-          "original_url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
-          "discussion_or_secondary_url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo"
-        }
-      }
-    },
-    {
-      "id": "bangladesh-nbr-mandatory-digital-ereturn-enforcement",
-      "topic_slug": "bangladesh-nbr-digital-ereturn-mandatory-tax-compliance",
-      "type": "NEWS",
-      "category": "ECONOMY_FINANCE",
-      "importance_tier": "STANDARD_BRIEF",
-      "headline": "NBR Hardens Digital e-Return Mandate: Automated Verification Linked with Banking and Utility Records",
-      "summary_points": [
-        "The National Board of Revenue (NBR) issued operational directives enforcing mandatory electronic tax return (e-Return) filing for all formal sector salaried professionals and commercial TIN holders.",
-        "The automated portal now integrates real-time cross-referencing with Bangladesh Bank credit registers, utility billing databases, and city corporation property registries.",
-        "Non-compliant citizens and businesses face automated blocking of formal banking facilities, import-export clearances, and trade license renewals."
-      ],
-      "why_it_matters": "Directly impacts every young graduate and earning citizen in Bangladesh. Filing personal income tax electronically is no longer optional; failure to file an accurate digital e-Return invalidates Tax Return Submission Proof (PSRN), locking individuals out of bank loans, credit cards, and official government procurement.",
-      "deep_dive_analysis": null,
-      "opportunity_meta": {
-        "is_opportunity": false,
-        "deadline": null,
-        "funding_or_reward": "N/A",
-        "eligibility": "Citizens of Bangladesh"
-      },
-      "side_panel": {
-        "jargon_buster": [
-          {
-            "term": "PSRN (Proof of Submission of Return)",
-            "definition": "The formal acknowledgement certificate issued upon filing an income tax return, mandated in Bangladesh for 43+ civic services including opening letters of credit and obtaining bank loans."
-          }
-        ],
-        "source_verification": {
-          "primary_source_name": "The Financial Express / NBR Gazettes",
-          "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Official statutory regulatory orders released by Bangladesh National Board of Revenue.",
-          "original_url": "https://thefinancialexpress.com.bd/economy/bangladesh/nbr-tightens-e-return-rules",
-          "discussion_or_secondary_url": "https://nbr.gov.bd/tax-policy/statutory-orders"
-        }
-      }
-    },
-    {
-      "id": "bangladesh-bank-bpm6-fx-reserves-remittance-strategy",
-      "topic_slug": "bangladesh-bank-bpm6-forex-reserves-crawling-peg-update",
-      "type": "NEWS",
-      "category": "ECONOMY_FINANCE",
-      "importance_tier": "STANDARD_BRIEF",
-      "headline": "Bangladesh Bank Fortifies FX Buffer: Net Reserves Hover at $20B as Remittance Flows Rebound",
-      "summary_points": [
-        "Bangladesh Bank's latest accounting under the IMF BPM6 framework indicates net usable foreign exchange reserves have stabilized near the $20 billion mark.",
-        "Official banking channel remittance receipts surged by double digits year-over-year, buoyed by the flexible crawling-peg band keeping interbank exchange rates near market equilibrium.",
-        "Central bank officials affirmed that structural dollar liquidity is being prioritized for essential fuel imports and foreign commercial debt servicing over capital flight outlays."
-      ],
-      "why_it_matters": "The macroeconomic health of the taka dictates everyday purchasing power and tuition expenses for overseas education. Stable reserves under standard IMF accounting minimize the risk of sudden sovereign downgrades or catastrophic currency devaluations.",
-      "deep_dive_analysis": null,
-      "opportunity_meta": {
-        "is_opportunity": false,
-        "deadline": null,
-        "funding_or_reward": "N/A",
-        "eligibility": "National Economy"
-      },
-      "side_panel": {
-        "jargon_buster": [
-          {
-            "term": "BPM6 Methodology",
-            "definition": "The IMF's Balance of Payments and International Investment Position Manual (6th Edition), which requires reporting foreign reserves strictly on an unencumbered, net liquid basis."
+            "term": "Control Plane",
+            "definition": "The administrative framework of a cloud provider responsible for routing traffic, provisioning resources, and managing permissions, separate from where user workloads actually execute."
           },
           {
-            "term": "Crawling Peg",
-            "definition": "A foreign exchange regime where a currency with a fixed or pegged exchange rate is allowed to fluctuate within a narrow, managed band against a target currency."
+            "term": "RBAC (Role-Based Access Control)",
+            "definition": "A security policy mechanism that restricts system access and operational execution rights based strictly on assigned organizational roles."
           }
         ],
         "source_verification": {
-          "primary_source_name": "Bangladesh Bank Monetary Policy Wire / TBS",
-          "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Official statistics published in Bangladesh Bank's weekly economic indicators release.",
-          "original_url": "https://www.bb.org.bd/en/index.php/econdata/index",
-          "discussion_or_secondary_url": "https://www.tbsnews.net/economy/banking"
+          "primary_source_name": "Ars Technica Infrastructure",
+          "source_type": "NICHE_CREDIBLE",
+          "credibility_note": "Post-mortem technical analysis of enterprise cloud infrastructure failures",
+          "original_url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
+          "discussion_or_secondary_url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
         }
       }
     },
     {
-      "id": "bangladesh-commerce-ministry-khatunganj-cartel-probe",
-      "topic_slug": "bangladesh-commerce-ministry-essential-commodities-cartel-scrutiny",
+      "id": "bangladesh-national-land-zoning-digitization-gazette",
+      "topic_slug": "bangladesh-national-land-zoning-digitization-gazette",
       "type": "NEWS",
       "category": "ECONOMY_FINANCE",
       "importance_tier": "STANDARD_BRIEF",
-      "headline": "Commerce Ministry and Competition Commission Launch Scrutiny Over Khatunganj Commodity Pricing",
+      "headline": "Ministry of Land Gazettes Enforced Digital Mutation and GIS-Linked Land Record Rules",
       "summary_points": [
-        "The Ministry of Commerce and the Bangladesh Competition Commission initiated market-wide surveillance across the Khatunganj wholesale hub following artificial price spikes in pulses, edible oil, and sugar.",
-        "Wholesale traders attributed sharp retail price hikes to speculative delivery order (DO) flipping and import syndicate hoarding rather than international port booking costs.",
-        "The government announced synchronized tax duty rationalizations alongside rapid open-market sales (OMS) to protect low- and middle-income family budgets."
+        "The Ministry of Land has officially gazetted mandatory GIS-based spatial validation for all rural and municipal land mutation (Namzari) filings across Bangladesh.",
+        "Manual record adjustments and legacy paper Khatiyan corrections are formally stripped of legal validity in civil litigation without corresponding digital mutation ledger entries.",
+        "The initiative aims to curb systemic land boundary disputes, streamline real-estate property collateralization for commercial bank loans, and cut off intermediary extortion.",
+        "Upazila land offices are now bound to automated SLA timelines with penalties for unverified delays."
       ],
-      "why_it_matters": "Commodity inflation directly diminishes household savings. Artificial hoarding in wholesale corridors like Chattogram ripples instantly into Dhaka kitchen markets; regulatory intervention directly shields family grocery budgets.",
+      "why_it_matters": "Every adult citizen in Bangladesh deals with the friction, fraud risk, and inheritance hurdles of property registration. Digital GIS-linked titling radically de-risks real estate assets, protects ancestral family wealth, and allows young founders and investors to verify property rights without bribing local middlemen.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": false,
         "deadline": null,
         "funding_or_reward": "N/A",
-        "eligibility": "Citizens of Bangladesh"
+        "eligibility": "N/A"
       },
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "Delivery Order (DO) Flipping",
-            "definition": "A speculative market practice where paper delivery slips for imported goods are traded multiple times between intermediaries without taking physical delivery, artificially compounding the retail price."
+            "term": "Mutation (Namzari)",
+            "definition": "The formal legal process through which the title or ownership of property is transferred and recorded under a new owner's name in official land revenue registers."
+          },
+          {
+            "term": "GIS-Linked Ledger",
+            "definition": "A digital property record tied directly to satellite-mapped geographic coordinate boundaries, preventing overlapping or fraudulent boundary claims."
           }
         ],
         "source_verification": {
-          "primary_source_name": "The Business Standard (TBS)",
+          "primary_source_name": "Bangladesh Government Gazette & Ministry of Land",
           "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Direct physical field reporting from Chattogram wholesale trading houses and Ministry of Commerce directives.",
-          "original_url": "https://www.tbsnews.net/economy/bazaar/commodities-continue-be-dearer-328855",
-          "discussion_or_secondary_url": "https://mincom.gov.bd/site/notices"
+          "credibility_note": "Official administrative gazette published by the Bangladesh Government Press",
+          "original_url": "https://minland.gov.bd",
+          "discussion_or_secondary_url": "https://mutation.land.gov.bd"
         }
       }
     },
     {
-      "id": "opp-eth-zurich-ssrf-fellowship-2027",
-      "topic_slug": "opp-eth-zurich-student-summer-research-fellowship-2027",
+      "id": "opp-schwarzman-scholars-tsinghua-leadership-fellowship-2027",
+      "topic_slug": "opp-schwarzman-scholars-tsinghua-leadership-fellowship-2027",
       "type": "OPPORTUNITY",
       "category": "OPPORTUNITIES",
       "importance_tier": "CRITICAL_DEEP_DIVE",
-      "headline": "ETH Zurich Student Summer Research Fellowship (SSRF) 2027: Fully Funded Elite CS & Systems Lab Placement",
+      "headline": "Schwarzman Scholars 2027–2028: Fully Funded Master's in Global Affairs at Tsinghua University",
       "summary_points": [
-        "ETH Zurich has opened applications for its flagship Student Summer Research Fellowship (SSRF) for summer 2027, catering to outstanding undergraduate and graduate students worldwide.",
-        "Selected fellows work directly inside top-tier Swiss labs covering computer architecture, machine learning, systems, network security, and robotics for two full months.",
-        "Covers complete round-trip airfare, visa fees, accommodation, and a monthly stipend of CHF 4,000 (~$4,600 USD) ensuring zero out-of-pocket costs."
+        "The Schwarzman Scholars program opens preliminary admissions cycles for its 2027–2028 cohort at Tsinghua University in Beijing, catering to high-caliber global leaders and technical innovators.",
+        "Provides 100% full funding: tuition, room and board, travel allowance, high-end medical insurance, laptop stipend, and personal living allowance.",
+        "The curriculum bridges technology policy, geopolitical statecraft, and Chinese political economy, offering direct exposure to top global executives and diplomatic networks."
       ],
-      "why_it_matters": "One of the world's most prestigious computer science and engineering research fellowships. For an undergraduate at MIST or Bangladeshi STEM universities, an ETH Zurich fellowship creates an unparalleled academic credential, securing direct pipelines into European and US direct-PhD programs.",
-      "deep_dive_analysis": "The ETH Zurich Student Summer Research Fellowship (SSRF) is an elite, fully funded institutional bridge designed to give global undergraduate and master's students direct immersion in world-leading computer science research. Operating across July and August at ETH Zurich's Department of Computer Science, fellows are integrated into dedicated labs under faculty supervision, collaborating with doctoral researchers on foundational open problems—ranging from compiler optimizations and distributed consensus to cryptographic privacy and hardware accelerators.\n\nApplicants are evaluated on academic merit, research trajectory, clarity of motivation, and faculty recommendations. The financial award is exceptionally generous: fellows receive a monthly living allowance of CHF 1,750 alongside fully paid accommodation, reimbursement of international air travel, and assistance with Swiss student visa logistics. For students targeting top-tier PhD or research engineering roles globally, publication output or faculty letters of recommendation from ETH Zurich represent a decisive competitive edge.",
+      "why_it_matters": "For ambitious Bangladeshi engineering and science undergraduates eyeing global tech diplomacy, AI regulation, or national policy leadership, this is one of the highest-leverage fellowships in the world, matching the prestige of the Rhodes and Marshall scholarships with distinct Asian economic focus.",
+      "deep_dive_analysis": "Established at Tsinghua University—often dubbed China's MIT—the Schwarzman Scholars program is explicitly engineered to train next-generation decision-makers in navigating China’s geopolitical and technological centrality. As the global order bifurcates into competing technological and economic spheres (US-China tech decoupling, supply chain realignment, and divergent AI development standards), leaders who lack firsthand fluency in Chinese industrial policy, manufacturing ecosystems, and political institutions will be at an enormous analytical disadvantage.\n\nFor STEM and engineering graduates from institutions like MIST, the fellowship provides an uncommon bridge out of purely functional engineering into sovereign policy design, technology governance, and venture capital. Fellows spend an intensive year living at Schwarzman College in Beijing, engaging in seminars led by former heads of state, global chief executives, and leading researchers, coupled with targeted deep-dive travel across industrial innovation hubs like Shenzhen and Shanghai.\n\nThe application process demands far more than exceptional academic transcripts. Successful candidates must demonstrate exceptional leadership impact: founding initiatives, leading technical projects with societal ramifications, or displaying clear strategic vision for their home countries. Bangladeshi applicants who can articulate a coherent thesis on South Asian energy transitions, cross-border high-tech manufacturing, or digital public infrastructure stand out against generic candidate profiles.",
+      "opportunity_meta": {
+        "is_opportunity": true,
+        "deadline": "2027-09-15",
+        "funding_or_reward": "Fully Funded (Tuition, $4,000+ living stipend, flights, housing, laptop)",
+        "eligibility": "Undergraduate degree holders under 29 years of age; open to all nationalities"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Cap-Stone Track",
+            "definition": "An intensive culminating project or policy brief presented before academic and industry committees to demonstrate subject matter mastery."
+          },
+          {
+            "term": "Dual-Track Diplomacy",
+            "definition": "Diplomatic engagement combining formal government statecraft with informal, academic, and private industry relationship-building."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Schwarzman Scholars Official Admissions Office",
+          "source_type": "OPPORTUNITY_PORTAL",
+          "credibility_note": "Direct program administration portal from Schwarzman College, Tsinghua University",
+          "original_url": "https://www.schwarzmanscholars.org/admissions/",
+          "discussion_or_secondary_url": "https://www.tsinghua.edu.cn/en/"
+        }
+      }
+    },
+    {
+      "id": "opp-cern-openlab-summer-student-programme-geneva-2027",
+      "topic_slug": "opp-cern-openlab-summer-student-programme-geneva-2027",
+      "type": "OPPORTUNITY",
+      "category": "OPPORTUNITIES",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "CERN openlab Summer Student Programme 2027: 9-Week Funded High-Performance Computing Residency",
+      "summary_points": [
+        "CERN openlab invites applications from undergraduate and master’s students in computer science, physics, electrical engineering, and applied mathematics for its 9-week Geneva residency.",
+        "Participants work on frontier high-performance computing (HPC), quantum computing algorithms, machine learning for particle tracking, and large-scale data storage fabrics.",
+        "Covers travel expenses, comprehensive Geneva accommodation allowance, and a daily subsistence allowance of approximately 90 CHF per day."
+      ],
+      "why_it_matters": "Unlike standard software internships, openlab places undergraduates on bleeding-edge computational problems handling petabytes of LHC collision data. A CERN fellowship instantly elevates an engineer's profile for top global PhD admissions or high-frequency/distributed systems engineering roles.",
+      "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": true,
         "deadline": "2027-01-31",
-        "funding_or_reward": "Fully Funded (CHF 4,000 monthly allowance + travel + housing)",
-        "eligibility": "Undergraduate & Master's students in Computer Science, EE, or related STEM disciplines"
+        "funding_or_reward": "Fully Funded (Travel + ~90 CHF/day living stipend + housing support)",
+        "eligibility": "BSc or MSc students in CS, EE, or Physics with at least 3 years of university completed"
       },
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "Direct-PhD Pipeline",
-            "definition": "An academic progression path where outstanding undergraduate degree holders bypass a terminal master's degree to enter doctoral research directly with full fellowship funding."
+            "term": "High-Performance Computing (HPC)",
+            "definition": "The practice of aggregating computing power across thousands of networked processors to solve massive computational and physics problems in parallel."
+          },
+          {
+            "term": "CERN openlab",
+            "definition": "A unique public-private partnership between CERN and leading tech companies (Intel, Oracle, Siemens) accelerating cutting-edge computing tools for science."
           }
         ],
         "source_verification": {
-          "primary_source_name": "ETH Zurich Department of Computer Science",
+          "primary_source_name": "CERN Careers Portal",
           "source_type": "OPPORTUNITY_PORTAL",
-          "credibility_note": "Official portal announcement by the Swiss Federal Institute of Technology in Zurich.",
-          "original_url": "https://inf.ethz.ch/studies/summer-research-fellowship.html",
-          "discussion_or_secondary_url": "https://ethz.ch/en/studies.html"
+          "credibility_note": "Official CERN scientific and educational outreach administration",
+          "original_url": "https://openlab.cern/education",
+          "discussion_or_secondary_url": "https://careers.cern/students"
         }
       }
     },
     {
-      "id": "opp-daad-wise-germany-research-internship-2027",
-      "topic_slug": "opp-daad-wise-germany-undergraduate-research-internship-2027",
+      "id": "opp-ict-division-bangladesh-smart-defense-cyber-grant-2027",
+      "topic_slug": "opp-ict-division-bangladesh-smart-defense-cyber-grant-2027",
       "type": "OPPORTUNITY",
       "category": "OPPORTUNITIES",
       "importance_tier": "STANDARD_BRIEF",
-      "headline": "DAAD WISE Fellowship 2027: Funded STEM Research Placements Across German Public Universities",
+      "headline": "Bangladesh ICT Division Announces BDT 25 Lakh Seed Grants for Critical Cyber Infrastructure Tooling",
       "summary_points": [
-        "The German Academic Exchange Service (DAAD) has launched the call for the Working Internships in Science and Engineering (WISE) program for 2027.",
-        "Targeted specifically at undergraduate students in South Asia, funding 2 to 3-month research internships under professors at German universities and research institutes (Max Planck, Fraunhofer, Helmholtz).",
-        "Provides a monthly stipend of €934, comprehensive health insurance, and a lump-sum international travel subsidy."
+        "The Information and Communication Technology (ICT) Division has published calls for project grants targeting undergraduate and early-career engineering teams solving national cyber defense challenges.",
+        "Priority development areas include SCADA/OT network monitoring for the national power grid, banking API fuzzing architectures, and automated fraud-detection engines.",
+        "Selected university-backed projects receive up to BDT 25 Lakhs in non-dilutive grant funding, testing lab access at the National Cyber Security Agency (NCSA), and direct integration mentoring."
       ],
-      "why_it_matters": "A direct stepping stone for engineering students from Bangladesh looking to conduct cutting-edge laboratory work in Germany with full institutional sponsorship, establishing strong roots for future DAAD or Erasmus Mundus graduate studies.",
+      "why_it_matters": "MIST, BUET, and DU engineering undergraduates developing indigenous cybersecurity and industrial IoT telemetry can convert academic capstones into funded, real-world defensive tooling without diluting company equity to external venture capital.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": true,
         "deadline": "2027-02-15",
-        "funding_or_reward": "Fully Funded (€934/month + travel + health coverage)",
-        "eligibility": "3rd or 4th year undergraduate engineering and science students"
+        "funding_or_reward": "Up to BDT 25 Lakhs Non-Dilutive Grant + Lab Infrastructure",
+        "eligibility": "Bangladeshi undergraduate engineering students & indigenous hardware/software teams"
       },
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "DAAD",
-            "definition": "Deutscher Akademischer Austauschdienst; the German national agency for international academic cooperation and university exchange scholarships."
-          }
-        ],
-        "source_verification": {
-          "primary_source_name": "DAAD Official Scholarship Portal",
-          "source_type": "OPPORTUNITY_PORTAL",
-          "credibility_note": "Official federal portal verified by the German Academic Exchange Service.",
-          "original_url": "https://www.daad.de/en/study-and-research-in-germany/scholarships/daad-scholarships/",
-          "discussion_or_secondary_url": "https://www.daad-bangladesh.org"
-        }
-      }
-    },
-    {
-      "id": "opp-bangladesh-bhtpa-national-semiconductor-design-fellowship-2027",
-      "topic_slug": "opp-bangladesh-bhtpa-national-semiconductor-design-fellowship-2027",
-      "type": "OPPORTUNITY",
-      "category": "OPPORTUNITIES",
-      "importance_tier": "STANDARD_BRIEF",
-      "headline": "BHTPA National Semiconductor VLSI & ASIC Incubation Fellowship 2027: Funded Domestic Advanced Training",
-      "summary_points": [
-        "The Bangladesh Hi-Tech Park Authority (BHTPA) in partnership with leading local VLSI design houses announced the 2027 National Semiconductor Incubation Fellowship.",
-        "Accepts top electrical, electronic, and computer engineering graduates for intensive, paid 6-month hands-on ASIC physical design and tape-out verification programs.",
-        "Fellows receive a monthly training honorarium of BDT 45,000, direct access to licensed Synopsys/Cadence EDA tooling, and guaranteed placement across domestic silicon design centers upon completion."
-      ],
-      "why_it_matters": "Crucial opportunity for engineering students at MIST, BUET, and other institutions to acquire industry-grade microelectronics design skills within Bangladesh, capitalizing on the national push to capture global semiconductor backend supply chains.",
-      "deep_dive_analysis": null,
-      "opportunity_meta": {
-        "is_opportunity": true,
-        "deadline": "2027-01-20",
-        "funding_or_reward": "BDT 45,000 Monthly Honorarium + Full Tooling Access",
-        "eligibility": "Final-year undergrads or fresh graduates in EEE, CSE, ETE from accredited Bangladeshi universities"
-      },
-      "side_panel": {
-        "jargon_buster": [
-          {
-            "term": "EDA Tooling",
-            "definition": "Electronic Design Automation software (e.g., Cadence, Synopsys) used by microelectronics engineers to design, simulate, and verify complex integrated circuits before fabrication."
+            "term": "SCADA / OT (Operational Technology)",
+            "definition": "Specialized industrial computer systems that monitor and control physical infrastructure machinery, such as electrical turbines, water gates, and power sub-stations."
           },
           {
-            "term": "Tape-out",
-            "definition": "The final stage of the microchip design cycle where graphic data is sent to the foundry for physical photomask production and wafer manufacturing."
+            "term": "Non-Dilutive Grant",
+            "definition": "Funding awarded to a project or company that does not require giving up shares, ownership equity, or voting control in return."
           }
         ],
         "source_verification": {
-          "primary_source_name": "Bangladesh Hi-Tech Park Authority (BHTPA) / ICT Division",
+          "primary_source_name": "Bangladesh ICT Division Circulars",
           "source_type": "OPPORTUNITY_PORTAL",
-          "credibility_note": "Official training gazette and portal announcement under the Ministry of Posts, Telecommunications and Information Technology.",
-          "original_url": "https://bhtpa.gov.bd/notices",
-          "discussion_or_secondary_url": "https://ictd.gov.bd"
+          "credibility_note": "Verified procurement and innovation grant circular issued by the ICT Division of Bangladesh",
+          "original_url": "https://ictd.gov.bd",
+          "discussion_or_secondary_url": "https://ncsa.gov.bd"
         }
       }
     }
