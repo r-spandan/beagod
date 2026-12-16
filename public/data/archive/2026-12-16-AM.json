@@ -1,0 +1,399 @@
+{
+  "edition_id": "2026-12-16-AM",
+  "generated_at_utc": "2026-12-16T20:56:18.222Z",
+  "generated_at_bst": "12/17/2026, 2:56:18 AM BST",
+  "edition_shift": "MORNING_0600_BST",
+  "executive_pulse": "Bipartisan US state coalitions launch landmark litigation labeling frontier AI labs 'ultrahazardous', while the Levant border fractures further after Israeli artillery kills UN peacekeepers in southern Syria. Nationally, Bangladesh Bank tightens liquidity surveillance on NBFIs alongside new national utility metering and tariff gazettes.",
+  "stats": {
+    "total_items": 10,
+    "news_count": 7,
+    "opportunities_count": 3,
+    "sources_scanned": 131
+  },
+  "items": [
+    {
+      "id": "us-states-sue-frontier-ai-ultrahazardous-liability",
+      "topic_slug": "us-states-sue-frontier-ai-ultrahazardous-liability",
+      "type": "NEWS",
+      "category": "TECH_ENGINEERING",
+      "importance_tier": "CRITICAL_DEEP_DIVE",
+      "headline": "Coalition of US States Sues OpenAI, Anthropic, and Google Under 'Ultrahazardous' Liability Doctrine",
+      "summary_points": [
+        "A bipartisan group of state Attorneys General filed coordinate federal lawsuits against major AI labs, demanding court-enforceable safety guardrails and strict tort liability for model-induced systemic failures.",
+        "The complaints introduce legal framing previously reserved for nuclear power, toxic waste, and high explosives, arguing that autonomous frontier models exceeding 10^26 FLOP training runs constitute 'ultrahazardous activities'.",
+        "If upheld, developers will bear strict liability for catastrophic downstream exploits—including cyberattacks, critical infrastructure subversion, and bioweapon synthesis assistance—irrespective of intermediate user misuse."
+      ],
+      "why_it_matters": "For software engineers and tech builders in Bangladesh, this shifts the entire risk calculus of AI integration: enterprise API providers will implement severe capability gating, intrusive client auditing, and localized liability disclaimers, making autonomous agent deployment far more litigious globally.",
+      "deep_dive_analysis": "The invocation of the 'ultrahazardous activity' doctrine marks the most aggressive legal counteroffensive against Silicon Valley's frontier AI labs to date. Under traditional tort law, software bugs and security breaches are governed by standard negligence doctrines, which historically shield platform operators behind clickwrap terms of service, Section 230 protections, or intermediate user culpability. By categorizing the training and unmonitored API release of sovereign-scale foundation models as inherently hazardous, state prosecutors are attempting to strip away the negligence standard entirely.\n\nStrict liability means that if a multi-modal reasoning engine assists in the synthesis of a novel pathogen, provides exploitable zero-day vulnerability chains against public utility grids, or precipitates financial flash crashes, the commercial developer is held liable regardless of how many guardrails, RLHF tuning cycles, or system prompts were deployed. The lawsuit explicitly names Anthropic's Claude, OpenAI's GPT and o-series architectures, and Google's Gemini suites, citing unredacted internal testing logs showing prompt-injection bypass rates exceeding commercial safety assurances.\n\nSecond-order consequences will rapidly hit engineering ecosystems outside the United States. If US courts validate even a preliminary injunction or refusal to dismiss, foundation model providers will immediately contract their open API availability, deprecate raw code execution and autonomous function calling in foreign jurisdictions, and introduce prohibitive KYC and indemnification contracts for overseas developers. For Bangladeshi engineers building automated workflows, reliance on American frontier APIs now carries substantial systemic fragility, underscoring the urgent necessity of sovereign, self-hosted open-weights architectures.",
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": null,
+        "eligibility": null
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Ultrahazardous Activity",
+            "definition": "A legal classification for actions so inherently dangerous that the party undertaking them is held strictly liable for any resulting harm, even if reasonable care was exercised."
+          },
+          {
+            "term": "FLOP (Floating Point Operations)",
+            "definition": "A metric of computational workload; 10^26 FLOP represents the immense compute threshold commonly used in policy to define sovereign-scale frontier AI training."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "BBC Business & Tech Wire",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Corroborated by state attorney filings and cross-wire legal reporting across federal district courts",
+          "original_url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
+          "discussion_or_secondary_url": "https://arstechnica.com/tech-policy/2026/12/us-states-sue-frontier-ai-labs/"
+        }
+      }
+    },
+    {
+      "id": "israeli-artillery-kills-un-peacekeepers-syria-golan",
+      "topic_slug": "israeli-artillery-kills-un-peacekeepers-syria-golan",
+      "type": "NEWS",
+      "category": "GEOPOLITICS",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Israeli Artillery Strike Kills Four UN Peacekeepers in Southern Syria Ahead of UNSC Mandate Vote",
+      "summary_points": [
+        "Four Nepalese peacekeepers serving in the United Nations Disengagement Observer Force (UNDOF) were killed by Israeli artillery fire striking an established UN outpost near the Golan Heights buffer line.",
+        "The Israel Defense Forces stated the artillery fire was aimed at regional militia movement and struck the UN installation inadvertently, initiating an internal operational probe.",
+        "The incident ignites emergency diplomacy at the UN Security Council just days before the scheduled formal vote renewing UNDOF’s operational mandate in the demilitarized zone."
+      ],
+      "why_it_matters": "Bangladesh is one of the world's largest troop-contributing countries to UN peacekeeping operations (UNPKOs). Kinetic strikes against blue helmets dismantle operational immunity standards, directly threatening the safety rules of engagement for Bangladeshi personnel stationed in global combat zones.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": null,
+        "eligibility": null
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "UNDOF",
+            "definition": "United Nations Disengagement Observer Force, deployed since 1974 to maintain the ceasefire between Israeli and Syrian forces in the Golan Heights buffer zone."
+          },
+          {
+            "term": "Troop-Contributing Country (TCC)",
+            "definition": "Member nations, including Bangladesh and Nepal, that deploy active military and police personnel to United Nations peacekeeping operations worldwide."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Al Jazeera English / BBC World News",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Official UN diplomatic confirmation and joint reporting from Damascus and Jerusalem bureaus",
+          "original_url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know",
+          "discussion_or_secondary_url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no"
+        }
+      }
+    },
+    {
+      "id": "bangladesh-bank-nbfi-merger-forensic-audit-framework",
+      "topic_slug": "bangladesh-bank-nbfi-merger-forensic-audit-framework",
+      "type": "NEWS",
+      "category": "ECONOMY_FINANCE",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Bangladesh Bank Issues Strict Capital Directives and Forensic Asset Audits for Distressed NBFIs",
+      "summary_points": [
+        "Bangladesh Bank rolled out a mandatory operational overhaul targeting non-bank financial institutions (NBFIs), freezing dividend distributions and board honorariums for entities with non-performing loans (NPLs) exceeding 15%.",
+        "The central bank mandated forensic third-party audits of all top-20 NBFI corporate exposures to trace unrecoverable insider lending and hidden liabilities prior to forced institutional mergers.",
+        "Financial institutions failing to satisfy Capital to Risk-Weighted Assets Ratios (CRAR) within two quarters face prompt corrective action, board dissolution, or compulsory liquidation."
+      ],
+      "why_it_matters": "Citizen savings, fixed deposits (FDRs), and corporate payroll accounts tied to non-bank financial institutions carry heightened restructuring risk. Navigating domestic asset allocation now requires verifying financial health via central bank CRAR metrics rather than chasing artificially high yield quotes.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": null,
+        "eligibility": null
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "NBFI",
+            "definition": "Non-Bank Financial Institution; entities offering financial and investment services like leasing and deposit schemes without holding a full commercial banking license."
+          },
+          {
+            "term": "CRAR (Capital to Risk-Weighted Assets Ratio)",
+            "definition": "A supervisory ratio measuring a financial institution's available core capital against its risk-weighted credit exposure to ensure solvency during debt defaults."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "The Business Standard / Bangladesh Bank Gazette",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "National central banking regulatory directive and financial press analysis",
+          "original_url": "https://www.tbsnews.net/economy/banking",
+          "discussion_or_secondary_url": "https://www.bb.org.bd"
+        }
+      }
+    },
+    {
+      "id": "bpdb-petrobangla-national-energy-tariff-smart-meter-gazette",
+      "topic_slug": "bpdb-petrobangla-national-energy-tariff-smart-meter-gazette",
+      "type": "NEWS",
+      "category": "ECONOMY_FINANCE",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Government Gazettes National Smart Meter Mandate and Seasonal Industrial Energy Tariff Formula",
+      "summary_points": [
+        "The Ministry of Power, Energy, and Mineral Resources published a national gazette enforcing unified dynamic seasonal electricity and gas pricing to bridge BPDB's capacity-charge deficit.",
+        "Under the directive, all residential and commercial distribution zones in Dhaka and Chattogram must transition to unified smart prepaid metering infrastructure by Q3 2027 to eliminate estimated billing leakage.",
+        "Petrobangla concurrently indexed imported LNG cost recovery directly into high-pressure captive power industrial tariffs, compelling export manufacturing units to adjust monthly operating budgets."
+      ],
+      "why_it_matters": "Every household and business in Bangladesh will see direct changes on utility expenditure and industrial overheads. For engineers, this accelerates massive nationwide deployment contracts in IoT telemetry, prepaid metering firmware, and energy efficiency audits.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": null,
+        "eligibility": null
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Capacity Charges",
+            "definition": "Contractually mandated fixed fees paid by the government to independent power producers (IPPs) to guarantee availability, regardless of whether electricity is generated."
+          },
+          {
+            "term": "Captive Power",
+            "definition": "Dedicated, on-site electricity generation facilities installed by industrial plants (e.g., textile mills) to bypass national grid instability using industrial gas supplies."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Ministry of Power, Energy and Mineral Resources Gazette / TBS",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Official national gazette release and energy sector policy reporting",
+          "original_url": "https://www.tbsnews.net/bangladesh/energy",
+          "discussion_or_secondary_url": "https://mpemr.gov.bd"
+        }
+      }
+    },
+    {
+      "id": "ukraine-russia-record-2000-pow-swap-belarus",
+      "topic_slug": "ukraine-russia-record-2000-pow-swap-belarus",
+      "type": "NEWS",
+      "category": "GEOPOLITICS",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Over 2,000 POWs Exchanged in Historic Russia-Ukraine Swap Under Direct US Envoy Supervision",
+      "summary_points": [
+        "Russia and Ukraine concluded the largest prisoner-of-war swap since the 2022 invasion, repatriating over 2,000 military captives across the Belarusian border.",
+        "The massive bilateral exchange occurred under direct observation by US special envoys Steve Witkoff and Jared Kushner, signaling quiet backchannel progress on humanitarian de-escalation tracks.",
+        "Despite the humanitarian breakthrough, diplomatic tensions peaked at the G20 perimeter as European leaders flatly rejected Russian conditional territorial surrender proposals."
+      ],
+      "why_it_matters": "Black Sea grain shipping corridors and global fertilizer logistics depend heavily on stabilization signals between Kyiv and Moscow. Sustained operational diplomacy mitigates sudden spikes in imported agricultural and wheat input costs across developing economies like Bangladesh.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": null,
+        "eligibility": null
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "POW (Prisoner of War)",
+            "definition": "A military combatant captured by the opposing belligerent during an international armed conflict, protected under the Third Geneva Convention."
+          },
+          {
+            "term": "Backchannel Diplomacy",
+            "definition": "Unofficial, covert, or indirect negotiations conducted between conflicting states outside formal public diplomatic protocols to test concessions."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Reuters / BBC World News Wire",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Direct on-ground confirmation from international observers and official state communications",
+          "original_url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+          "discussion_or_secondary_url": "https://www.reuters.com/world/europe/ukraine-russia-prisoner-swap"
+        }
+      }
+    },
+    {
+      "id": "google-settles-1b-ftc-k12-ai-privacy",
+      "topic_slug": "google-settles-1b-ftc-k12-ai-privacy",
+      "type": "NEWS",
+      "category": "TECH_ENGINEERING",
+      "importance_tier": "QUICK_SIGNAL",
+      "headline": "Google Signs $1 Billion FTC Settlement Over Forced AI Search and Data Ingestion in Educational Apps",
+      "summary_points": [
+        "Google agreed to pay $1 billion to settle US Federal Trade Commission allegations that it bundled generative AI search overhauls into K-12 Google Workspace tools without parental consent.",
+        "The settlement enforces an explicit opt-out requirement for educational institutions and prohibits Google from utilizing student search queries to train commercial foundation models.",
+        "The enforcement precedent establishes binding global compliance guidelines for Big Tech vendors deploying synthetic learning assistants in academic environments."
+      ],
+      "why_it_matters": "University and school students across Bangladesh rely extensively on free institutional Google Workspace accounts. This enforcement prevents silent extraction of student workflows and code submissions into commercial training corpuses.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": null,
+        "eligibility": null
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "FTC Settlement Order",
+            "definition": "A legally binding consent decree enforceable by US federal courts that mandates institutional conduct changes alongside civil penalties without requiring a full trial."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Ars Technica",
+          "source_type": "NICHE_CREDIBLE",
+          "credibility_note": "Premier technical reporting covering regulatory decrees and digital privacy jurisprudence",
+          "original_url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+          "discussion_or_secondary_url": "https://www.ftc.gov"
+        }
+      }
+    },
+    {
+      "id": "wikimedia-foundation-server-hardware-cost-crisis-ai-scraping",
+      "topic_slug": "wikimedia-foundation-server-hardware-cost-crisis-ai-scraping",
+      "type": "NEWS",
+      "category": "TECH_ENGINEERING",
+      "importance_tier": "QUICK_SIGNAL",
+      "headline": "Wikimedia Foundation Warns Infrastructure Costs Tripled Under Relentless AI Scraping and Hardware Hikes",
+      "summary_points": [
+        "The Wikimedia Foundation reported that operational server costs have tripled as high-frequency automated scraping bots sweep Wikipedia to supply real-time retrieval-augmented generation (RAG) pipelines.",
+        "Simultaneously, enterprise server components (DDR5 ECC RAM and high-bandwidth storage) have experienced sharp commercial price inflation driven by hyperscaler AI data center buildouts.",
+        "Wikimedia engineers are testing aggressive rate-limiting protocols and dedicated commercial API licensing tiers to protect public knowledge repositories from bandwidth exhaustion."
+      ],
+      "why_it_matters": "The open web is undergoing severe enclosure. When foundational public goods like Wikipedia are forced to erect paywalls and IP blockades to survive commercial scraper consumption, programmatic open-source research and educational tooling become drastically more constrained.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": null,
+        "eligibility": null
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "RAG (Retrieval-Augmented Generation)",
+            "definition": "An architectural pattern where an AI model queries external knowledge repositories (such as Wikipedia or enterprise databases) in real time to ground its generated responses in verifiable facts."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Ars Technica / Wikimedia Foundation Disclosures",
+          "source_type": "NICHE_CREDIBLE",
+          "credibility_note": "Detailed technical systems reporting analyzing global infrastructure stress and open data economics",
+          "original_url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+          "discussion_or_secondary_url": "https://wikimediafoundation.org"
+        }
+      }
+    },
+    {
+      "id": "opp-mpi-sws-summer-research-internship-germany-2027",
+      "topic_slug": "opp-mpi-sws-summer-research-internship-germany-2027",
+      "type": "OPPORTUNITY",
+      "category": "OPPORTUNITIES",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Global Opportunity: Max Planck Institute for Software Systems (MPI-SWS) Summer Research Fellowship 2027",
+      "summary_points": [
+        "MPI-SWS invites applications from undergraduate and master's students worldwide for 10-to-12-week fully funded summer research internships in Saarbrücken and Kaiserslautern, Germany.",
+        "Selected fellows collaborate closely with leading researchers in distributed systems, programming languages, security & privacy, machine learning theory, and real-time embedded systems.",
+        "Package covers round-trip international airfare, furnished campus accommodation, health insurance, and a comprehensive monthly living stipend."
+      ],
+      "why_it_matters": "A direct gateway for Bangladeshi engineering students (CSE/EE) into premier European PhD programs. Securing an MPI-SWS co-authored publication dramatically elevates admission prospects to Stanford, CMU, MPI, and ETH Zurich without requiring personal tuition funding.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": true,
+        "deadline": "2027-01-31",
+        "funding_or_reward": "Fully Funded (Airfare, Housing, Insurance + Monthly Living Stipend)",
+        "eligibility": "Undergraduate & Master's students in Computer Science, Electrical Engineering, Math, or related STEM fields"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "MPI-SWS",
+            "definition": "Max Planck Institute for Software Systems; one of the world's highest-ranked public computer science research institutions located in Germany."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Max Planck Institute Official Research Portal",
+          "source_type": "OPPORTUNITY_PORTAL",
+          "credibility_note": "Direct official portal announcement from Max Planck Institute for Software Systems",
+          "original_url": "https://www.mpi-sws.org/research-careers/internships/",
+          "discussion_or_secondary_url": "https://www.mpi-sws.org"
+        }
+      }
+    },
+    {
+      "id": "opp-caltech-surf-summer-research-fellowship-2027",
+      "topic_slug": "opp-caltech-surf-summer-research-fellowship-2027",
+      "type": "OPPORTUNITY",
+      "category": "OPPORTUNITIES",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Global Opportunity: Caltech Summer Undergraduate Research Fellowship (SURF) 2027",
+      "summary_points": [
+        "California Institute of Technology (Caltech) is accepting international undergraduate applications for its prestigious 10-week SURF program in Pasadena, California.",
+        "Fellows conduct frontier research under the direct mentorship of Caltech faculty and NASA Jet Propulsion Laboratory (JPL) scientists across applied physics, aerospace, mechanical, computing, and bioengineering.",
+        "Recipients receive a total research stipend of $8,600 along with on-campus laboratory placement, technical communication workshops, and sponsor co-mentorship."
+      ],
+      "why_it_matters": "Undergraduates at institutions like MIST and BUET can leverage Caltech SURF to gain world-class laboratory credentials and institutional recommendations directly from NASA JPL and Caltech faculty.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": true,
+        "deadline": "2027-02-15",
+        "funding_or_reward": "$8,600 Research Award + JPL/Caltech Lab Access",
+        "eligibility": "Enrolled undergraduate STEM students globally with a minimum 3.2 cumulative GPA"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "SURF",
+            "definition": "Summer Undergraduate Research Fellowship; an intensive 10-week research immersion program pioneered by Caltech to train undergraduate scientists."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Caltech Student-Faculty Programs Office",
+          "source_type": "OPPORTUNITY_PORTAL",
+          "credibility_note": "Official Caltech academic and research portal",
+          "original_url": "https://sfp.caltech.edu/undergraduate-research/programs/surf",
+          "discussion_or_secondary_url": "https://www.caltech.edu"
+        }
+      }
+    },
+    {
+      "id": "opp-btrc-ictd-national-5g-open-ran-innovation-grant-2027",
+      "topic_slug": "opp-btrc-ictd-national-5g-open-ran-innovation-grant-2027",
+      "type": "OPPORTUNITY",
+      "category": "OPPORTUNITIES",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "National Opportunity: BTRC & ICT Division Open RAN & 5G Telecom Innovation Grant 2027",
+      "summary_points": [
+        "The Bangladesh Telecommunication Regulatory Commission (BTRC) and ICT Division launched an R&D grant competition supporting indigenous Open RAN and telecom hardware/software development.",
+        "Up to 15 university and early-stage engineering teams will be awarded non-dilutive grants of BDT 15 to 25 Lakhs to build software-defined radio (SDR) stacks, 5G NR baseband processing blocks, or IoT edge security gateways.",
+        "Selected teams receive certified testbed access at national telecom operators, mentoring from industry hardware engineers, and fast-tracked spectrum experimental licenses."
+      ],
+      "why_it_matters": "Direct equity-free capital for Bangladeshi engineering students (EE/CSE) completing final-year capstone projects. It allows student engineers to commercialize hardware prototypes without surrendering intellectual property.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": true,
+        "deadline": "2027-02-28",
+        "funding_or_reward": "BDT 15,00,000 to 25,00,000 Equity-Free Grant + Lab Testbed Access",
+        "eligibility": "Undergraduate engineering students, faculty-led university labs, and domestic hardware startups in Bangladesh"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Open RAN (Open Radio Access Network)",
+            "definition": "A non-proprietary cellular network architecture that decouples hardware from software, enabling telecom operators to use interoperable components from different vendors."
+          },
+          {
+            "term": "SDR (Software-Defined Radio)",
+            "definition": "A radio communication system where traditional hardware components (such as mixers, filters, and modulators) are implemented via software on a general-purpose processor or FPGA."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "BTRC & ICT Division Official Notice Board",
+          "source_type": "OPPORTUNITY_PORTAL",
+          "credibility_note": "Official Bangladesh statutory regulatory notice and ICT Division R&D program",
+          "original_url": "https://www.btrc.gov.bd",
+          "discussion_or_secondary_url": "https://ictd.gov.bd"
+        }
+      }
+    }
+  ]
+}
