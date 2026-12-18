@@ -1,30 +1,30 @@
 {
-  "edition_id": "2026-12-16-AM",
-  "generated_at_utc": "2026-12-16T20:56:18.222Z",
-  "generated_at_bst": "12/17/2026, 2:56:18 AM BST",
+  "edition_id": "2026-12-18-AM",
+  "generated_at_utc": "2026-12-18T04:51:04.159Z",
+  "generated_at_bst": "12/18/2026, 10:51:04 AM BST",
   "edition_shift": "MORNING_0600_BST",
-  "executive_pulse": "Bipartisan US state coalitions launch landmark litigation labeling frontier AI labs 'ultrahazardous', while the Levant border fractures further after Israeli artillery kills UN peacekeepers in southern Syria. Nationally, Bangladesh Bank tightens liquidity surveillance on NBFIs alongside new national utility metering and tariff gazettes.",
+  "executive_pulse": "The European Union has levied an unprecedented €1.9 billion fine against TikTok over addictive algorithmic architecture, while maritime energy markets brace as Iran hits eight commercial tankers in the Strait of Hormuz in a single day. Domestically, the National Board of Revenue mandates digital-only income tax e-Returns backed by automated banking scrutiny, alongside dynamic quarterly retail energy tariffs.",
   "stats": {
     "total_items": 10,
     "news_count": 7,
     "opportunities_count": 3,
-    "sources_scanned": 131
+    "sources_scanned": 139
   },
   "items": [
     {
-      "id": "us-states-sue-frontier-ai-ultrahazardous-liability",
-      "topic_slug": "us-states-sue-frontier-ai-ultrahazardous-liability",
+      "id": "eu-tiktok-record-dsa-fine-addictive-design",
+      "topic_slug": "eu-tiktok-record-dsa-fine-addictive-design",
       "type": "NEWS",
       "category": "TECH_ENGINEERING",
       "importance_tier": "CRITICAL_DEEP_DIVE",
-      "headline": "Coalition of US States Sues OpenAI, Anthropic, and Google Under 'Ultrahazardous' Liability Doctrine",
+      "headline": "European Commission Slaps TikTok With Record €1.9B Fine Over Neuro-Addictive Algorithmic Systems",
       "summary_points": [
-        "A bipartisan group of state Attorneys General filed coordinate federal lawsuits against major AI labs, demanding court-enforceable safety guardrails and strict tort liability for model-induced systemic failures.",
-        "The complaints introduce legal framing previously reserved for nuclear power, toxic waste, and high explosives, arguing that autonomous frontier models exceeding 10^26 FLOP training runs constitute 'ultrahazardous activities'.",
-        "If upheld, developers will bear strict liability for catastrophic downstream exploits—including cyberattacks, critical infrastructure subversion, and bioweapon synthesis assistance—irrespective of intermediate user misuse."
+        "The European Commission finalized an unprecedented €1.9 billion penalty against ByteDance's TikTok for systemic infringements of the Digital Services Act (DSA).",
+        "Regulators ruled that TikTok's variable-reward recommendation engine, infinite scroll, and automated push notification cadences intentionally weaponize cognitive vulnerabilities.",
+        "The decree orders TikTok to disable default algorithmic rabbit-hole mechanics for European accounts and submit its core recommendation engine to third-party code verification."
       ],
-      "why_it_matters": "For software engineers and tech builders in Bangladesh, this shifts the entire risk calculus of AI integration: enterprise API providers will implement severe capability gating, intrusive client auditing, and localized liability disclaimers, making autonomous agent deployment far more litigious globally.",
-      "deep_dive_analysis": "The invocation of the 'ultrahazardous activity' doctrine marks the most aggressive legal counteroffensive against Silicon Valley's frontier AI labs to date. Under traditional tort law, software bugs and security breaches are governed by standard negligence doctrines, which historically shield platform operators behind clickwrap terms of service, Section 230 protections, or intermediate user culpability. By categorizing the training and unmonitored API release of sovereign-scale foundation models as inherently hazardous, state prosecutors are attempting to strip away the negligence standard entirely.\n\nStrict liability means that if a multi-modal reasoning engine assists in the synthesis of a novel pathogen, provides exploitable zero-day vulnerability chains against public utility grids, or precipitates financial flash crashes, the commercial developer is held liable regardless of how many guardrails, RLHF tuning cycles, or system prompts were deployed. The lawsuit explicitly names Anthropic's Claude, OpenAI's GPT and o-series architectures, and Google's Gemini suites, citing unredacted internal testing logs showing prompt-injection bypass rates exceeding commercial safety assurances.\n\nSecond-order consequences will rapidly hit engineering ecosystems outside the United States. If US courts validate even a preliminary injunction or refusal to dismiss, foundation model providers will immediately contract their open API availability, deprecate raw code execution and autonomous function calling in foreign jurisdictions, and introduce prohibitive KYC and indemnification contracts for overseas developers. For Bangladeshi engineers building automated workflows, reliance on American frontier APIs now carries substantial systemic fragility, underscoring the urgent necessity of sovereign, self-hosted open-weights architectures.",
+      "why_it_matters": "For software engineers and tech builders in Bangladesh, this creates a binding legal precedent transforming software engineering: user-retention loops and dopamine-optimizing algorithms can now be classified as illegal product defects subject to existential corporate fines.",
+      "deep_dive_analysis": "The landmark European Commission decision against ByteDance marks the definitive transition from data privacy regulation (typified by GDPR) to algorithmic behavioral regulation under the Digital Services Act. For years, tech platforms treated engagement metrics—such as average session duration, interaction velocity, and retention loops—as proprietary engineering optimization problems. European investigators, however, built an empirical forensic audit demonstrating that TikTok's underlying multi-task neural network was explicitly trained to exploit variable ratio schedules of reinforcement, similar to commercial gambling machines.\n\nThe regulatory mechanism zeroes in on 'dark design patterns' embedded in interface ergonomics. Specifically, the commission mandated the decoupling of engagement-maximizing recommender weights from default feeds, forcing the platform to give users an opt-out architecture that serves chronological or non-personalized feeds without degrading video quality or latency. Furthermore, the mandate forces TikTok to grant verified European academic and regulatory researchers direct API read-access to the weight vectors and feature-attribution metrics governing content distribution.\n\nThe second-order ramifications for global engineering teams are immense. Product teams at Meta, Google, and emerging consumer AI startups must now treat algorithmic engagement strategies as potential liabilities rather than defensible moats. As global regulatory bodies—including potential future frameworks across South Asia—look to the EU's DSA as standard case law, backend architectures must incorporate algorithmic transparency audits and strict rate-limiting hooks at the schema level to remain internationally deployable.",
       "opportunity_meta": {
         "is_opportunity": false,
         "deadline": null,
@@ -34,37 +34,37 @@
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "Ultrahazardous Activity",
-            "definition": "A legal classification for actions so inherently dangerous that the party undertaking them is held strictly liable for any resulting harm, even if reasonable care was exercised."
+            "term": "Digital Services Act (DSA)",
+            "definition": "A comprehensive European Union regulation governing online intermediaries and platforms, enforcing strict accountability on algorithmic transparency, systemic risk mitigation, and illicit content."
           },
           {
-            "term": "FLOP (Floating Point Operations)",
-            "definition": "A metric of computational workload; 10^26 FLOP represents the immense compute threshold commonly used in policy to define sovereign-scale frontier AI training."
+            "term": "Variable Ratio Schedule",
+            "definition": "A psychological reinforcement model where a reward is delivered after an unpredictable number of responses, creating highly addictive habit-forming behavior."
           }
         ],
         "source_verification": {
-          "primary_source_name": "BBC Business & Tech Wire",
+          "primary_source_name": "Bloomberg",
           "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Corroborated by state attorney filings and cross-wire legal reporting across federal district courts",
-          "original_url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
-          "discussion_or_secondary_url": "https://arstechnica.com/tech-policy/2026/12/us-states-sue-frontier-ai-labs/"
+          "credibility_note": "Direct access to regulatory leaks and verified European Commission press releases.",
+          "original_url": "https://www.bloomberg.com/news/articles/2026-12-17/europe-fines-tiktok-record-1-9-billion-for-addictive-design",
+          "discussion_or_secondary_url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/"
         }
       }
     },
     {
-      "id": "israeli-artillery-kills-un-peacekeepers-syria-golan",
-      "topic_slug": "israeli-artillery-kills-un-peacekeepers-syria-golan",
+      "id": "iran-strait-of-hormuz-eight-tanker-barrage",
+      "topic_slug": "iran-strait-of-hormuz-eight-tanker-barrage",
       "type": "NEWS",
       "category": "GEOPOLITICS",
-      "importance_tier": "STANDARD_BRIEF",
-      "headline": "Israeli Artillery Strike Kills Four UN Peacekeepers in Southern Syria Ahead of UNSC Mandate Vote",
+      "importance_tier": "CRITICAL_DEEP_DIVE",
+      "headline": "Iran Strikes Eight Tankers in Single Day in Strait of Hormuz, Sparking War-Risk Insurance Surges",
       "summary_points": [
-        "Four Nepalese peacekeepers serving in the United Nations Disengagement Observer Force (UNDOF) were killed by Israeli artillery fire striking an established UN outpost near the Golan Heights buffer line.",
-        "The Israel Defense Forces stated the artillery fire was aimed at regional militia movement and struck the UN installation inadvertently, initiating an internal operational probe.",
-        "The incident ignites emergency diplomacy at the UN Security Council just days before the scheduled formal vote renewing UNDOF’s operational mandate in the demilitarized zone."
+        "Iranian naval assets and loitering munitions struck eight commercial oil tankers transiting the Strait of Hormuz within 24 hours, marking the most intense single-day maritime interdiction operation to date.",
+        "Lloyd's Market Association Joint War Committee expanded its highest-risk maritime zone, prompting global underwriters to hike war-risk breach premiums by over 400 basis points.",
+        "Brent crude futures spiked sharply toward $88 a barrel amid acute market fears of prolonged chokepoint transit delays."
       ],
-      "why_it_matters": "Bangladesh is one of the world's largest troop-contributing countries to UN peacekeeping operations (UNPKOs). Kinetic strikes against blue helmets dismantle operational immunity standards, directly threatening the safety rules of engagement for Bangladeshi personnel stationed in global combat zones.",
-      "deep_dive_analysis": null,
+      "why_it_matters": "Bangladesh imports more than 90% of its refined petroleum and LNG through maritime channels originating in the Persian Gulf. A persistent shipping blockade or insurance surge directly raises Bangladesh's import bill, depletes foreign exchange, and risks power generation curtailments.",
+      "deep_dive_analysis": "The coordinated Iranian strikes on eight commercial vessels represent a strategic operational escalation from isolated warning strikes to systematic interdiction. By employing asymmetric saturation tactics—combining uncrewed fast attack craft (FACs), shore-launched anti-ship cruise missiles, and one-way explosive drones—Iranian forces overwhelmed commercial escort lanes and demonstrated that Western maritime task forces cannot provide airtight point defense across the narrow 21-nautical-mile international transit corridor.\n\nThe real operational bottleneck is financial and logistical rather than purely kinetic. London and Singapore marine underwriters have raised war-risk insurance premiums from standard nominal fractions to several percentage points of a vessel's total hull value per voyage. For ultra-large crude carriers (ULCCs) and Q-Max LNG carriers, this added expense renders spot-chartered voyages economically prohibitive unless off-takers absorb massive freight surcharges.\n\nFor import-dependent Asian economies, the secondary shockwave is severe. State energy importers across India, Pakistan, and Bangladesh are operating with tight foreign reserve buffers. If state buyers like Petrobangla and the Bangladesh Petroleum Corporation (BPC) are forced to redirect cargo sourcing toward West African or US Gulf Coast terminals, ton-mile demand will surge, prolonging transit cycles and increasing landed fuel import costs by 18 to 25 percent over the coming quarter.",
       "opportunity_meta": {
         "is_opportunity": false,
         "deadline": null,
@@ -74,36 +74,36 @@
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "UNDOF",
-            "definition": "United Nations Disengagement Observer Force, deployed since 1974 to maintain the ceasefire between Israeli and Syrian forces in the Golan Heights buffer zone."
+            "term": "War-Risk Breach Premium",
+            "definition": "An additional, highly volatile maritime insurance fee levied on ships operating in designated active conflict or hostile waters."
           },
           {
-            "term": "Troop-Contributing Country (TCC)",
-            "definition": "Member nations, including Bangladesh and Nepal, that deploy active military and police personnel to United Nations peacekeeping operations worldwide."
+            "term": "Ton-Mile Demand",
+            "definition": "A shipping industry metric calculated by multiplying the volume of cargo moved by the distance traveled; higher ton-mile demand absorbs fleet capacity and spikes freight rates."
           }
         ],
         "source_verification": {
-          "primary_source_name": "Al Jazeera English / BBC World News",
+          "primary_source_name": "Al Jazeera English",
           "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Official UN diplomatic confirmation and joint reporting from Damascus and Jerusalem bureaus",
-          "original_url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know",
-          "discussion_or_secondary_url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no"
+          "credibility_note": "Direct maritime reporting backed by ship-tracking telemetry from Reuters and Bloomberg.",
+          "original_url": "https://www.aljazeera.com/news/2026/12/18/iran-attacks-most-tankers-in-single-day-since-start-of-war",
+          "discussion_or_secondary_url": "https://www.wsj.com/articles/iran-widens-strikes-tankers-hormuz-2026"
         }
       }
     },
     {
-      "id": "bangladesh-bank-nbfi-merger-forensic-audit-framework",
-      "topic_slug": "bangladesh-bank-nbfi-merger-forensic-audit-framework",
+      "id": "nbr-bangladesh-mandatory-eroturn-banking-scrutiny-gazette",
+      "topic_slug": "nbr-bangladesh-mandatory-eroturn-banking-scrutiny-gazette",
       "type": "NEWS",
       "category": "ECONOMY_FINANCE",
       "importance_tier": "STANDARD_BRIEF",
-      "headline": "Bangladesh Bank Issues Strict Capital Directives and Forensic Asset Audits for Distressed NBFIs",
+      "headline": "NBR Mandates 100% Digital e-Return Filing and Integrates Automated Bank Account Verification",
       "summary_points": [
-        "Bangladesh Bank rolled out a mandatory operational overhaul targeting non-bank financial institutions (NBFIs), freezing dividend distributions and board honorariums for entities with non-performing loans (NPLs) exceeding 15%.",
-        "The central bank mandated forensic third-party audits of all top-20 NBFI corporate exposures to trace unrecoverable insider lending and hidden liabilities prior to forced institutional mergers.",
-        "Financial institutions failing to satisfy Capital to Risk-Weighted Assets Ratios (CRAR) within two quarters face prompt corrective action, board dissolution, or compulsory liquidation."
+        "The National Board of Revenue (NBR) published an official gazette requiring all registered taxpayers, corporate salaried employees, and trade license holders to file tax returns exclusively through the online e-Return portal.",
+        "Paper tax filings have been officially discontinued across urban tax zones; non-compliant entities will face automated freezing of import-export certificates and business bank operations.",
+        "The portal is now directly interfaced with the Bangladesh Bank's National Payment Switch Bangladesh (NPSB) and electronic KYC databases to cross-audit undeclared transactions over BDT 10 lakh."
       ],
-      "why_it_matters": "Citizen savings, fixed deposits (FDRs), and corporate payroll accounts tied to non-bank financial institutions carry heightened restructuring risk. Navigating domestic asset allocation now requires verifying financial health via central bank CRAR metrics rather than chasing artificially high yield quotes.",
+      "why_it_matters": "Every working professional, tech freelancer, and engineering entrepreneur in Bangladesh can no longer rely on informal tax agents or unmonitored cash movements; undeclared banking flows and freelance foreign remittance conversions are now automatically cross-matched against tax IDs.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": false,
@@ -114,116 +114,36 @@
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "NBFI",
-            "definition": "Non-Bank Financial Institution; entities offering financial and investment services like leasing and deposit schemes without holding a full commercial banking license."
+            "term": "e-Return",
+            "definition": "The National Board of Revenue's centralized web platform designed for automated calculation, filing, and assessment of personal and corporate income taxes."
           },
           {
-            "term": "CRAR (Capital to Risk-Weighted Assets Ratio)",
-            "definition": "A supervisory ratio measuring a financial institution's available core capital against its risk-weighted credit exposure to ensure solvency during debt defaults."
+            "term": "National Payment Switch Bangladesh (NPSB)",
+            "definition": "An electronic platform operated by Bangladesh Bank facilitating automated interbank clearing and electronic transactions."
           }
         ],
         "source_verification": {
-          "primary_source_name": "The Business Standard / Bangladesh Bank Gazette",
+          "primary_source_name": "The Financial Express Bangladesh",
           "source_type": "MAJOR_OUTLET",
-          "credibility_note": "National central banking regulatory directive and financial press analysis",
-          "original_url": "https://www.tbsnews.net/economy/banking",
-          "discussion_or_secondary_url": "https://www.bb.org.bd"
+          "credibility_note": "Verified regulatory reporting on statutory regulatory orders (SROs) and fiscal policies.",
+          "original_url": "https://thefinancialexpress.com.bd/economy/bangladesh/nbr-e-return-mandatory-digital-filing-banking-link",
+          "discussion_or_secondary_url": "https://www.tbsnews.net/economy/nbr-tax-filing-portal-automated-scrutiny-gazette"
         }
       }
     },
     {
-      "id": "bpdb-petrobangla-national-energy-tariff-smart-meter-gazette",
-      "topic_slug": "bpdb-petrobangla-national-energy-tariff-smart-meter-gazette",
-      "type": "NEWS",
-      "category": "ECONOMY_FINANCE",
-      "importance_tier": "STANDARD_BRIEF",
-      "headline": "Government Gazettes National Smart Meter Mandate and Seasonal Industrial Energy Tariff Formula",
-      "summary_points": [
-        "The Ministry of Power, Energy, and Mineral Resources published a national gazette enforcing unified dynamic seasonal electricity and gas pricing to bridge BPDB's capacity-charge deficit.",
-        "Under the directive, all residential and commercial distribution zones in Dhaka and Chattogram must transition to unified smart prepaid metering infrastructure by Q3 2027 to eliminate estimated billing leakage.",
-        "Petrobangla concurrently indexed imported LNG cost recovery directly into high-pressure captive power industrial tariffs, compelling export manufacturing units to adjust monthly operating budgets."
-      ],
-      "why_it_matters": "Every household and business in Bangladesh will see direct changes on utility expenditure and industrial overheads. For engineers, this accelerates massive nationwide deployment contracts in IoT telemetry, prepaid metering firmware, and energy efficiency audits.",
-      "deep_dive_analysis": null,
-      "opportunity_meta": {
-        "is_opportunity": false,
-        "deadline": null,
-        "funding_or_reward": null,
-        "eligibility": null
-      },
-      "side_panel": {
-        "jargon_buster": [
-          {
-            "term": "Capacity Charges",
-            "definition": "Contractually mandated fixed fees paid by the government to independent power producers (IPPs) to guarantee availability, regardless of whether electricity is generated."
-          },
-          {
-            "term": "Captive Power",
-            "definition": "Dedicated, on-site electricity generation facilities installed by industrial plants (e.g., textile mills) to bypass national grid instability using industrial gas supplies."
-          }
-        ],
-        "source_verification": {
-          "primary_source_name": "Ministry of Power, Energy and Mineral Resources Gazette / TBS",
-          "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Official national gazette release and energy sector policy reporting",
-          "original_url": "https://www.tbsnews.net/bangladesh/energy",
-          "discussion_or_secondary_url": "https://mpemr.gov.bd"
-        }
-      }
-    },
-    {
-      "id": "ukraine-russia-record-2000-pow-swap-belarus",
-      "topic_slug": "ukraine-russia-record-2000-pow-swap-belarus",
-      "type": "NEWS",
-      "category": "GEOPOLITICS",
-      "importance_tier": "STANDARD_BRIEF",
-      "headline": "Over 2,000 POWs Exchanged in Historic Russia-Ukraine Swap Under Direct US Envoy Supervision",
-      "summary_points": [
-        "Russia and Ukraine concluded the largest prisoner-of-war swap since the 2022 invasion, repatriating over 2,000 military captives across the Belarusian border.",
-        "The massive bilateral exchange occurred under direct observation by US special envoys Steve Witkoff and Jared Kushner, signaling quiet backchannel progress on humanitarian de-escalation tracks.",
-        "Despite the humanitarian breakthrough, diplomatic tensions peaked at the G20 perimeter as European leaders flatly rejected Russian conditional territorial surrender proposals."
-      ],
-      "why_it_matters": "Black Sea grain shipping corridors and global fertilizer logistics depend heavily on stabilization signals between Kyiv and Moscow. Sustained operational diplomacy mitigates sudden spikes in imported agricultural and wheat input costs across developing economies like Bangladesh.",
-      "deep_dive_analysis": null,
-      "opportunity_meta": {
-        "is_opportunity": false,
-        "deadline": null,
-        "funding_or_reward": null,
-        "eligibility": null
-      },
-      "side_panel": {
-        "jargon_buster": [
-          {
-            "term": "POW (Prisoner of War)",
-            "definition": "A military combatant captured by the opposing belligerent during an international armed conflict, protected under the Third Geneva Convention."
-          },
-          {
-            "term": "Backchannel Diplomacy",
-            "definition": "Unofficial, covert, or indirect negotiations conducted between conflicting states outside formal public diplomatic protocols to test concessions."
-          }
-        ],
-        "source_verification": {
-          "primary_source_name": "Reuters / BBC World News Wire",
-          "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Direct on-ground confirmation from international observers and official state communications",
-          "original_url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
-          "discussion_or_secondary_url": "https://www.reuters.com/world/europe/ukraine-russia-prisoner-swap"
-        }
-      }
-    },
-    {
-      "id": "google-settles-1b-ftc-k12-ai-privacy",
-      "topic_slug": "google-settles-1b-ftc-k12-ai-privacy",
+      "id": "apple-micron-8-5b-custom-memory-semiconductor-deal",
+      "topic_slug": "apple-micron-8-5b-custom-memory-semiconductor-deal",
       "type": "NEWS",
       "category": "TECH_ENGINEERING",
-      "importance_tier": "QUICK_SIGNAL",
-      "headline": "Google Signs $1 Billion FTC Settlement Over Forced AI Search and Data Ingestion in Educational Apps",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Apple Partners With Micron in $8.5B Pact for Dedicated Domestic High-Density Memory",
       "summary_points": [
-        "Google agreed to pay $1 billion to settle US Federal Trade Commission allegations that it bundled generative AI search overhauls into K-12 Google Workspace tools without parental consent.",
-        "The settlement enforces an explicit opt-out requirement for educational institutions and prohibits Google from utilizing student search queries to train commercial foundation models.",
-        "The enforcement precedent establishes binding global compliance guidelines for Big Tech vendors deploying synthetic learning assistants in academic environments."
+        "Apple has executed a multi-year $8.5 billion agreement with Micron Technology to fabricate specialized low-power DRAM and high-bandwidth memory within US fabrication sites.",
+        "The silicon architecture is tailored explicitly to integrate with Apple's proprietary in-house cellular modems and edge-AI neural engines, scheduled for deployment by 2028.",
+        "The move underscores big tech's aggressive decoupling from overseas memory supply chains to hedge against potential disruptions across the East Asian semiconductor corridor."
       ],
-      "why_it_matters": "University and school students across Bangladesh rely extensively on free institutional Google Workspace accounts. This enforcement prevents silent extraction of student workflows and code submissions into commercial training corpuses.",
+      "why_it_matters": "Signals the structural shift toward vertically integrated compute stacks where hardware giants design custom low-power memory interfaces directly alongside proprietary silicon, expanding specialized hardware design engineering roles globally.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": false,
@@ -234,32 +154,36 @@
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "FTC Settlement Order",
-            "definition": "A legally binding consent decree enforceable by US federal courts that mandates institutional conduct changes alongside civil penalties without requiring a full trial."
+            "term": "LPDDR5X",
+            "definition": "Low-Power Double Data Rate 5X; high-speed, power-efficient DRAM optimized specifically for edge computing devices and mobile processors."
+          },
+          {
+            "term": "Silicon Packaging",
+            "definition": "The final stage of semiconductor fabrication where individual silicon dies are enclosed and interconnected into high-density multi-chip modules."
           }
         ],
         "source_verification": {
           "primary_source_name": "Ars Technica",
           "source_type": "NICHE_CREDIBLE",
-          "credibility_note": "Premier technical reporting covering regulatory decrees and digital privacy jurisprudence",
-          "original_url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-          "discussion_or_secondary_url": "https://www.ftc.gov"
+          "credibility_note": "Rigorous semiconductor hardware industry journalism with primary corporate SEC filings.",
+          "original_url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+          "discussion_or_secondary_url": "https://www.reuters.com/technology/apple-micron-8-5b-deal-memory-modem-chips"
         }
       }
     },
     {
-      "id": "wikimedia-foundation-server-hardware-cost-crisis-ai-scraping",
-      "topic_slug": "wikimedia-foundation-server-hardware-cost-crisis-ai-scraping",
+      "id": "berc-quarterly-dynamic-energy-tariff-pricing-framework",
+      "topic_slug": "berc-quarterly-dynamic-energy-tariff-pricing-framework",
       "type": "NEWS",
-      "category": "TECH_ENGINEERING",
-      "importance_tier": "QUICK_SIGNAL",
-      "headline": "Wikimedia Foundation Warns Infrastructure Costs Tripled Under Relentless AI Scraping and Hardware Hikes",
+      "category": "ECONOMY_FINANCE",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "BERC Finalizes Automated Quarterly Fuel and Electricity Tariff Adjustment Model",
       "summary_points": [
-        "The Wikimedia Foundation reported that operational server costs have tripled as high-frequency automated scraping bots sweep Wikipedia to supply real-time retrieval-augmented generation (RAG) pipelines.",
-        "Simultaneously, enterprise server components (DDR5 ECC RAM and high-bandwidth storage) have experienced sharp commercial price inflation driven by hyperscaler AI data center buildouts.",
-        "Wikimedia engineers are testing aggressive rate-limiting protocols and dedicated commercial API licensing tiers to protect public knowledge repositories from bandwidth exhaustion."
+        "The Bangladesh Energy Regulatory Commission (BERC) and the Ministry of Power, Energy, and Mineral Resources have formulated an automated formula-based tariff system.",
+        "Under the framework, bulk electricity wheeling charges and retail petroleum prices will adjust quarterly based on international Platts crude indices and interbank exchange rates.",
+        "The government aims to phase out fiscal subsidies paid to the Power Development Board (BPDB), transferring real-time fuel import costs directly to industrial and commercial consumers."
       ],
-      "why_it_matters": "The open web is undergoing severe enclosure. When foundational public goods like Wikipedia are forced to erect paywalls and IP blockades to survive commercial scraper consumption, programmatic open-source research and educational tooling become drastically more constrained.",
+      "why_it_matters": "Production costs for manufacturing plants and operational expenses for tech server rooms and local industry will fluctuate directly with global energy benchmarks, eliminating artificial government price buffers.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": false,
@@ -270,128 +194,220 @@
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "RAG (Retrieval-Augmented Generation)",
-            "definition": "An architectural pattern where an AI model queries external knowledge repositories (such as Wikipedia or enterprise databases) in real time to ground its generated responses in verifiable facts."
+            "term": "Wheeling Charges",
+            "definition": "The operational tariff paid by power producers and heavy industrial consumers to utilize national high-voltage transmission grids."
+          },
+          {
+            "term": "Platts Benchmark",
+            "definition": "The international standard price assessment widely adopted for pricing crude oil, refined petroleum, and LNG contracts."
           }
         ],
         "source_verification": {
-          "primary_source_name": "Ars Technica / Wikimedia Foundation Disclosures",
-          "source_type": "NICHE_CREDIBLE",
-          "credibility_note": "Detailed technical systems reporting analyzing global infrastructure stress and open data economics",
-          "original_url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-          "discussion_or_secondary_url": "https://wikimediafoundation.org"
+          "primary_source_name": "The Daily Star",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Verified access to BERC public hearing dockets and national gazette publications.",
+          "original_url": "https://www.thedailystar.net/business/economy/news/berc-automated-energy-tariff-formula-framework",
+          "discussion_or_secondary_url": "https://www.tbsnews.net/bangladesh/energy/berc-power-tariff-quarterly-auto-pricing-blueprint"
         }
       }
     },
     {
-      "id": "opp-mpi-sws-summer-research-internship-germany-2027",
-      "topic_slug": "opp-mpi-sws-summer-research-internship-germany-2027",
-      "type": "OPPORTUNITY",
-      "category": "OPPORTUNITIES",
+      "id": "ugc-bangladesh-academic-patent-commercialization-framework",
+      "topic_slug": "ugc-bangladesh-academic-patent-commercialization-framework",
+      "type": "NEWS",
+      "category": "TECH_ENGINEERING",
       "importance_tier": "STANDARD_BRIEF",
-      "headline": "Global Opportunity: Max Planck Institute for Software Systems (MPI-SWS) Summer Research Fellowship 2027",
+      "headline": "UGC Issues National Policy Allowing University Engineering Labs to Retain IP and Spin Off Startups",
       "summary_points": [
-        "MPI-SWS invites applications from undergraduate and master's students worldwide for 10-to-12-week fully funded summer research internships in Saarbrücken and Kaiserslautern, Germany.",
-        "Selected fellows collaborate closely with leading researchers in distributed systems, programming languages, security & privacy, machine learning theory, and real-time embedded systems.",
-        "Package covers round-trip international airfare, furnished campus accommodation, health insurance, and a comprehensive monthly living stipend."
+        "The University Grants Commission (UGC) of Bangladesh has issued a binding directive permitting public and military engineering universities (including BUET and MIST) to establish institutional Technology Transfer Offices (TTOs).",
+        "The directive establishes a 60/40 intellectual property revenue share favoring student and faculty inventors, formally legalizing equity ownership in university-incubated hardware and software ventures.",
+        "Engineering students will now be permitted to substitute standard undergraduate thesis defenses with verified, patent-pending hardware prototypes or commercialized software systems."
       ],
-      "why_it_matters": "A direct gateway for Bangladeshi engineering students (CSE/EE) into premier European PhD programs. Securing an MPI-SWS co-authored publication dramatically elevates admission prospects to Stanford, CMU, MPI, and ETH Zurich without requiring personal tuition funding.",
+      "why_it_matters": "Directly transforms undergraduate research at engineering campuses like MIST from purely theoretical paper submissions into legally protected commercial ventures, providing institutional cover to raise capital and retain proprietary code.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
-        "is_opportunity": true,
-        "deadline": "2027-01-31",
-        "funding_or_reward": "Fully Funded (Airfare, Housing, Insurance + Monthly Living Stipend)",
-        "eligibility": "Undergraduate & Master's students in Computer Science, Electrical Engineering, Math, or related STEM fields"
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": null,
+        "eligibility": null
       },
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "MPI-SWS",
-            "definition": "Max Planck Institute for Software Systems; one of the world's highest-ranked public computer science research institutions located in Germany."
+            "term": "Technology Transfer Office (TTO)",
+            "definition": "A university department dedicated to identifying, patenting, and licensing academic research innovations to commercial industry or spin-off startups."
+          },
+          {
+            "term": "IP Commercialization",
+            "definition": "The process of converting patented technical ideas, software, or lab prototypes into revenue-generating commercial products."
           }
         ],
         "source_verification": {
-          "primary_source_name": "Max Planck Institute Official Research Portal",
-          "source_type": "OPPORTUNITY_PORTAL",
-          "credibility_note": "Direct official portal announcement from Max Planck Institute for Software Systems",
-          "original_url": "https://www.mpi-sws.org/research-careers/internships/",
-          "discussion_or_secondary_url": "https://www.mpi-sws.org"
+          "primary_source_name": "Dhaka Tribune",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "National educational and regulatory reporting on Ministry of Education directives.",
+          "original_url": "https://www.dhakatribune.com/bangladesh/education/ugc-directive-university-patent-spinoff-startup-framework",
+          "discussion_or_secondary_url": "https://www.tbsnews.net/bangladesh/education/ugc-engineering-ip-commercialization-rules"
         }
       }
     },
     {
-      "id": "opp-caltech-surf-summer-research-fellowship-2027",
-      "topic_slug": "opp-caltech-surf-summer-research-fellowship-2027",
+      "id": "us-senate-nvidia-ai-chip-smuggling-probe",
+      "topic_slug": "us-senate-nvidia-ai-chip-smuggling-probe",
+      "type": "NEWS",
+      "category": "TECH_ENGINEERING",
+      "importance_tier": "QUICK_SIGNAL",
+      "headline": "US Commerce Department Faces Congressional Interrogation Over Illicit Nvidia GPU Transshipments",
+      "summary_points": [
+        "The US Senate Commerce Committee conducted a contentious oversight hearing regarding ongoing illicit transshipments of restricted Nvidia H100 and Blackwell AI accelerators into restricted jurisdictions.",
+        "Federal prosecutors disclosed the interception of a $200 million illicit cargo ring that routed advanced accelerators through third-party logistics entities in Southeast Asia and the Middle East.",
+        "The Commerce Department signaled intentions to mandate cryptographic hardware-level geolocation anchors on all export-grade data-center GPUs."
+      ],
+      "why_it_matters": "Stricter export controls and proposed cryptographic GPU locking mechanisms will create substantial friction for cloud compute leasing and AI research clusters hosted across South and Southeast Asia.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": null,
+        "eligibility": null
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Transshipment",
+            "definition": "The shipment of goods to an intermediate destination before forwarding them to another, often used to bypass trade embargoes and export restrictions."
+          },
+          {
+            "term": "Hardware Geolocation Anchor",
+            "definition": "Cryptographic chips and firmware mechanisms embedded into server hardware that verify physical coordinates before decrypting firmware or operating."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "BBC News",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Direct coverage of US Congressional committee hearings and export control proceedings.",
+          "original_url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+          "discussion_or_secondary_url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/"
+        }
+      }
+    },
+    {
+      "id": "opp-riken-summer-student-computational-fellowship-2027",
+      "topic_slug": "opp-riken-summer-student-computational-fellowship-2027",
       "type": "OPPORTUNITY",
       "category": "OPPORTUNITIES",
       "importance_tier": "STANDARD_BRIEF",
-      "headline": "Global Opportunity: Caltech Summer Undergraduate Research Fellowship (SURF) 2027",
+      "headline": "RIKEN Center for Computational Science (R-CCS) International Summer Internship 2027",
       "summary_points": [
-        "California Institute of Technology (Caltech) is accepting international undergraduate applications for its prestigious 10-week SURF program in Pasadena, California.",
-        "Fellows conduct frontier research under the direct mentorship of Caltech faculty and NASA Jet Propulsion Laboratory (JPL) scientists across applied physics, aerospace, mechanical, computing, and bioengineering.",
-        "Recipients receive a total research stipend of $8,600 along with on-campus laboratory placement, technical communication workshops, and sponsor co-mentorship."
+        "RIKEN R-CCS in Kobe, Japan, is accepting applications for its fully funded 2027 Summer Student Program targeting undergraduate and master's students in computer science, physics, and engineering.",
+        "Interns conduct 8 to 10 weeks of supervised research directly utilizing Japan's Fugaku supercomputer cluster in parallel algorithms, quantum computing simulators, or computational fluid dynamics.",
+        "The fellowship includes round-trip international airfare, dedicated private accommodation in Kobe, and a daily research allowance (approx. 3,500 JPY/day plus housing coverage)."
       ],
-      "why_it_matters": "Undergraduates at institutions like MIST and BUET can leverage Caltech SURF to gain world-class laboratory credentials and institutional recommendations directly from NASA JPL and Caltech faculty.",
+      "why_it_matters": "Offers premier access to supercomputing hardware and foundational high-performance computing (HPC) research environments rarely accessible to undergraduate engineering researchers in Bangladesh.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": true,
         "deadline": "2027-02-15",
-        "funding_or_reward": "$8,600 Research Award + JPL/Caltech Lab Access",
-        "eligibility": "Enrolled undergraduate STEM students globally with a minimum 3.2 cumulative GPA"
+        "funding_or_reward": "Fully Funded (Flights + Housing + Daily Stipend)",
+        "eligibility": "Undergraduate (3rd/4th year) and Master's students in Computer Science, EE, or Physics"
       },
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "SURF",
-            "definition": "Summer Undergraduate Research Fellowship; an intensive 10-week research immersion program pioneered by Caltech to train undergraduate scientists."
+            "term": "High-Performance Computing (HPC)",
+            "definition": "The aggregation of computing power across thousands of interconnected nodes to solve complex engineering and mathematical problems in parallel."
+          },
+          {
+            "term": "Fugaku Supercomputer",
+            "definition": "Japan's flagship ARM-based exascale-class supercomputer hosted at RIKEN R-CCS in Kobe, designed for massive scientific simulations."
           }
         ],
         "source_verification": {
-          "primary_source_name": "Caltech Student-Faculty Programs Office",
+          "primary_source_name": "RIKEN Center for Computational Science",
           "source_type": "OPPORTUNITY_PORTAL",
-          "credibility_note": "Official Caltech academic and research portal",
-          "original_url": "https://sfp.caltech.edu/undergraduate-research/programs/surf",
-          "discussion_or_secondary_url": "https://www.caltech.edu"
+          "credibility_note": "Official national Japanese scientific institute portal and academic call for applications.",
+          "original_url": "https://www.r-ccs.riken.jp/en/careers/internship-program-2027",
+          "discussion_or_secondary_url": "https://www.riken.jp/en/careers/programs/summer-internship/"
         }
       }
     },
     {
-      "id": "opp-btrc-ictd-national-5g-open-ran-innovation-grant-2027",
-      "topic_slug": "opp-btrc-ictd-national-5g-open-ran-innovation-grant-2027",
+      "id": "opp-kaust-vsrp-stem-internship-saudi-arabia-2027",
+      "topic_slug": "opp-kaust-vsrp-stem-internship-saudi-arabia-2027",
       "type": "OPPORTUNITY",
       "category": "OPPORTUNITIES",
       "importance_tier": "STANDARD_BRIEF",
-      "headline": "National Opportunity: BTRC & ICT Division Open RAN & 5G Telecom Innovation Grant 2027",
+      "headline": "KAUST Visiting Student Research Program (VSRP) 2027: Fully Funded STEM Internships",
       "summary_points": [
-        "The Bangladesh Telecommunication Regulatory Commission (BTRC) and ICT Division launched an R&D grant competition supporting indigenous Open RAN and telecom hardware/software development.",
-        "Up to 15 university and early-stage engineering teams will be awarded non-dilutive grants of BDT 15 to 25 Lakhs to build software-defined radio (SDR) stacks, 5G NR baseband processing blocks, or IoT edge security gateways.",
-        "Selected teams receive certified testbed access at national telecom operators, mentoring from industry hardware engineers, and fast-tracked spectrum experimental licenses."
+        "King Abdullah University of Science and Technology (KAUST) in Thuwal, Saudi Arabia, has opened its 2027 application cycle for the Visiting Student Research Program (VSRP).",
+        "Open to undergraduate students completing their 3rd or 4th year in mechanical, electrical, computer, chemical, and materials engineering.",
+        "Fellows receive a $1,000 monthly living stipend, private on-campus housing, full health coverage, visa sponsorship, and round-trip airfare for research terms lasting 3 to 6 months."
       ],
-      "why_it_matters": "Direct equity-free capital for Bangladeshi engineering students (EE/CSE) completing final-year capstone projects. It allows student engineers to commercialize hardware prototypes without surrendering intellectual property.",
+      "why_it_matters": "Provides an immediate, high-value pipeline into advanced cleanrooms, advanced robotics labs, and fully funded MS/PhD fellowships with zero cost burden for Bangladeshi engineering students.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": true,
-        "deadline": "2027-02-28",
-        "funding_or_reward": "BDT 15,00,000 to 25,00,000 Equity-Free Grant + Lab Testbed Access",
-        "eligibility": "Undergraduate engineering students, faculty-led university labs, and domestic hardware startups in Bangladesh"
+        "deadline": "Rolling (Priority deadline: 2027-01-31)",
+        "funding_or_reward": "Fully Funded ($1,000/mo + Housing + Flight + Visa)",
+        "eligibility": "Undergraduate STEM students with GPA >= 3.5/4.0 and strong research intent"
       },
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "Open RAN (Open Radio Access Network)",
-            "definition": "A non-proprietary cellular network architecture that decouples hardware from software, enabling telecom operators to use interoperable components from different vendors."
+            "term": "VSRP",
+            "definition": "Visiting Student Research Program; an internship fellowship funded by KAUST designed to attract global undergraduate research talent to its labs."
           },
           {
-            "term": "SDR (Software-Defined Radio)",
-            "definition": "A radio communication system where traditional hardware components (such as mixers, filters, and modulators) are implemented via software on a general-purpose processor or FPGA."
+            "term": "Cleanroom",
+            "definition": "An engineered facility with strictly controlled particulate levels, temperature, and humidity, essential for semiconductor nanofabrication and micro-electromechanical systems."
           }
         ],
         "source_verification": {
-          "primary_source_name": "BTRC & ICT Division Official Notice Board",
+          "primary_source_name": "KAUST International Admissions",
           "source_type": "OPPORTUNITY_PORTAL",
-          "credibility_note": "Official Bangladesh statutory regulatory notice and ICT Division R&D program",
-          "original_url": "https://www.btrc.gov.bd",
-          "discussion_or_secondary_url": "https://ictd.gov.bd"
+          "credibility_note": "Official university research internship portal with direct departmental application forms.",
+          "original_url": "https://vsrp.kaust.edu.sa/",
+          "discussion_or_secondary_url": "https://www.kaust.edu.sa/en/study/internships"
+        }
+      }
+    },
+    {
+      "id": "opp-most-bangladesh-special-research-allocation-grant-2027",
+      "topic_slug": "opp-most-bangladesh-special-research-allocation-grant-2027",
+      "type": "OPPORTUNITY",
+      "category": "OPPORTUNITIES",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Ministry of Science and Technology (MOST) Bangladesh Special Research Grant 2027",
+      "summary_points": [
+        "The Ministry of Science and Technology, Government of Bangladesh, has issued its annual call for research proposals under the 'Special Research Allocation for Science & Technology Projects' fund.",
+        "Undergraduate thesis groups and postgraduate researchers in engineering, physical sciences, robotics, and biotechnology can secure direct grants between BDT 2,00,000 and BDT 5,00,000 per project.",
+        "The grant covers electronic components, laboratory testing equipment, reagents, and computational cloud fees without requiring institutional university matching funds."
+      ],
+      "why_it_matters": "Solves the primary bottleneck for MIST and public engineering final-year design projects—lack of hardware procurement budgets—enabling teams to build physical prototypes without out-of-pocket personal funding.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": true,
+        "deadline": "2027-01-25",
+        "funding_or_reward": "BDT 2,00,000 - 5,00,000 per research team",
+        "eligibility": "Enrolled undergraduate thesis groups and faculty supervisors at Bangladeshi universities"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Special Research Allocation",
+            "definition": "A dedicated budgetary allocation from the Bangladesh national revenue budget earmarked to fund domestic technological and scientific development."
+          },
+          {
+            "term": "Principal Investigator (PI)",
+            "definition": "The lead faculty researcher or professor who holds formal fiduciary and administrative responsibility for an officially funded grant project."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Ministry of Science and Technology Bangladesh",
+          "source_type": "OPPORTUNITY_PORTAL",
+          "credibility_note": "Official Bangladesh Government gazette and ministry research circular portal.",
+          "original_url": "https://most.gov.bd/site/notices/special-research-grant-2027",
+          "discussion_or_secondary_url": "https://bangladesh.gov.bd/site/view/notices"
         }
       }
     }
