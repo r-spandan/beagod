@@ -1,0 +1,403 @@
+{
+  "edition_id": "2026-12-19-PM",
+  "generated_at_utc": "2026-12-19T16:50:10.644Z",
+  "generated_at_bst": "12/19/2026, 10:50:10 PM BST",
+  "edition_shift": "EVENING_1800_BST",
+  "executive_pulse": "NATO maritime security faces immediate tests as Romania confirms Russian strikes against commercial bulk carriers inside its territorial waters, while hyperscale AI datacenters prompt a global environmental reckoning over concealed methane slip from on-site gas turbines. In Dhaka, Bangladesh Bank tightens offshore banking unit scrutiny to defend forex reserves as cross-border South Asian grid synchronization realigns national industrial power pricing.",
+  "stats": {
+    "total_items": 10,
+    "news_count": 7,
+    "opportunities_count": 3,
+    "sources_scanned": 137
+  },
+  "items": [
+    {
+      "id": "romania-nato-black-sea-cargo-strike",
+      "topic_slug": "romania-nato-black-sea-cargo-strike",
+      "type": "NEWS",
+      "category": "GEOPOLITICS",
+      "importance_tier": "CRITICAL_DEEP_DIVE",
+      "headline": "Romania Accuses Russia of Striking Three Commercial Cargo Ships Inside NATO Territorial Waters",
+      "summary_points": [
+        "Bucharest has officially summoned the Russian ambassador after maritime authorities confirmed that precision drone and missile strikes damaged three civilian grain and fertilizer bulk carriers operating within Romania's exclusive maritime zone near the Danube delta.",
+        "The incident marks the most direct kinetic infringement on NATO sovereign waters since 2022, prompting emergency North Atlantic Council Article 4 consultations regarding Black Sea merchant navigation safety.",
+        "Global marine insurance underwriters immediately slapped Black Sea war-risk breach premiums on all vessels transiting Sulina and Constanța ports, elevating agricultural freight costs globally."
+      ],
+      "why_it_matters": "Bangladesh relies heavily on Black Sea corridors for bulk wheat and chemical fertilizer imports. Any military escalation that hikes maritime insurance premiums directly inflates domestic food processing expenses and flour prices in Dhaka retail markets.",
+      "deep_dive_analysis": "The targeting of merchant vessels inside Romanian territorial waters fundamentally shifts the tactical perimeter of the Black Sea naval campaign. For over two years, Moscow maintained plausible deniability regarding littoral drifting mines while restricting kinetic missile strikes to Ukrainian ports such as Odesa, Reni, and Izmail. By striking vessels actively transiting Romanian sovereign water channels, Moscow is testing the defensive threshold of NATO's maritime posture under Article 4, seeking to determine whether alliance members will deploy naval escorts or establish an active maritime exclusion zone.\n\nThe operational mechanics center on Russia's objective to choke off Ukraine's Danube alternative export pipeline, which bypasses the contested deep-water Black Sea routes. The Danube-Black Sea canal and Romania’s port of Constanța have served as the vital logistics umbilical cord for regional bulk shipping. With three commercial hulls struck in a single operational window, private maritime insurers at Lloyd's of London have immediately widened the designated high-risk area to encompass Romanian coastal waters, making chartering prohibitive for non-state-backed shipping conglomerates.\n\nThe second-order macroeconomic consequences are swift and punishing for net food-importing frontier nations. When Black Sea shipping costs spike, agricultural commodities benchmarked on Euronext and CBOT immediately incorporate risk premiums. For Bangladesh, which procures significant quantities of non-milled wheat and agricultural inputs through international tenders via Chattogram port, sustained maritime disruption in Romania translates into higher landed import parity prices, depleting central bank dollar reserves and exacerbating urban consumer price inflation.",
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "NATO Article 4",
+            "definition": "A provision allowing any NATO member to formally call consultations whenever its territorial integrity, political independence, or security is threatened."
+          },
+          {
+            "term": "War-Risk Breach Premium",
+            "definition": "An additional surcharge levied by marine underwriters on ships entering designated conflict or contested maritime zones."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "BBC World News",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Verified by Romanian Ministry of National Defence statements and international maritime tracking registries.",
+          "original_url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+          "discussion_or_secondary_url": "https://www.reuters.com/world/europe/romania-black-sea-cargo-strikes-nato-2026-12-19/"
+        }
+      }
+    },
+    {
+      "id": "ai-datacenter-methane-engine-emissions-crisis",
+      "topic_slug": "ai-datacenter-methane-engine-emissions-crisis",
+      "type": "NEWS",
+      "category": "TECH_ENGINEERING",
+      "importance_tier": "CRITICAL_DEEP_DIVE",
+      "headline": "MIT Tech Review Investigation Reveals Massive Concealed Methane Emissions from Hyperscale AI Gas Turbines",
+      "summary_points": [
+        "Major datacenter developers supporting OpenAI, Anthropic, Meta, and Google are deploying decentralized natural gas reciprocating engines to bypass multi-year electrical grid interconnection bottlenecks.",
+        "Atmospheric monitoring reveals high rates of 'methane slip'—uncombusted methane escaping directly into the atmosphere—rendering these compute clusters up to 80 times more potent in warming impact over 20 years than reported in corporate ESG filings.",
+        "Regulators in North America and the EU are preparing mandatory continuous emissions monitoring mandates on behind-the-meter datacenter generation, threatening timeline delays for next-generation frontier training clusters."
+      ],
+      "why_it_matters": "For software engineers and ML researchers, this marks the end of consequence-free compute scaling. Future algorithmic breakthroughs will face hard energetic and legislative caps, heavily prioritizing inference-time model compression, low-bit quantization, and green-silicon optimization.",
+      "deep_dive_analysis": "The race to deploy gigawatt-scale artificial intelligence clusters has outpaced the physical capacity of public power grids. Hyperscalers face queues extending beyond five to seven years for regional high-voltage transmission interconnects. To bypass these delays, infrastructure developers increasingly rely on 'behind-the-meter' distributed power generation, deploying industrial reciprocating internal combustion engines (RICE) and aeroderivative gas turbines directly adjacent to server halls to supply continuous 24/7 baseload electricity.\n\nThe technical friction lies in the combustion physics of reciprocating lean-burn natural gas engines. While these units can ramp up quickly to mirror dynamic computational workloads, incomplete combustion under variable operating cycles leads to significant 'methane slip'—the venting of unburned CH4 directly through exhaust stacks. Given that methane has a global warming potential over 80 times greater than carbon dioxide over a 20-year timeframe, the real greenhouse gas footprint of frontier LLM training runs is substantially higher than corporate sustainability accounting has publicly acknowledged.\n\nThis development triggers severe regulatory and engineering repercussions. With environmental agencies preparing emergency rulemaking to treat behind-the-meter datacenter generation under stringent industrial point-source emissions standards, compute operators face potential operating caps and steep carbon border penalties. For engineering teams globally, this structural bottleneck signals that raw parameter scaling is hitting physical environmental ceilings, pivoting the frontier of AI research toward extreme hardware efficiency, sparsity, and neuromorphic computing architectures.",
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Methane Slip",
+            "definition": "The escape of unburned natural gas through the exhaust system of a gas-powered combustion engine into the atmosphere."
+          },
+          {
+            "term": "Behind-the-Meter (BTM)",
+            "definition": "On-site electricity generation systems that supply power directly to a facility without routing electricity through the public utility grid."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "MIT Technology Review",
+          "source_type": "NICHE_CREDIBLE",
+          "credibility_note": "Rigorous investigative reporting corroborated by industrial combustion data and satellite emissions analytics.",
+          "original_url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+          "discussion_or_secondary_url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
+        }
+      }
+    },
+    {
+      "id": "bangladesh-bank-offshore-banking-unit-audit-directive",
+      "topic_slug": "bangladesh-bank-offshore-banking-unit-audit-directive",
+      "type": "NEWS",
+      "category": "ECONOMY_FINANCE",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Bangladesh Bank Mandates Real-Time OBU Surveillance and Forensic Audits on Corporate Foreign Currency Loans",
+      "summary_points": [
+        "Bangladesh Bank has issued an executive circular compelling all scheduled commercial banks to integrate their Offshore Banking Units (OBUs) into the central bank's automated real-time transaction monitoring portal by January 2027.",
+        "The directive targets trade-based capital flight by imposing strict asset classification rules and forensic audits on deferred import letters of credit (LCs) and cross-border buyer's credit facilities.",
+        "The central bank aims to eliminate hidden foreign currency liabilities and stabilize gross international reserves above the IMF's revised $20 billion BPM6 benchmark."
+      ],
+      "why_it_matters": "Stricter OBU compliance prevents illicit corporate dollar drainage, directly bolstering the stability of the Bangladeshi Taka against the US Dollar and protecting personal savings and import purchasing power from sudden currency devaluations.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Offshore Banking Unit (OBU)",
+            "definition": "A specialized banking division authorized to accept deposits and extend loans in foreign currencies, historically operating with lighter domestic regulatory oversight."
+          },
+          {
+            "term": "BPM6 Methodology",
+            "definition": "The IMF Balance of Payments Manual 6th Edition standard, which counts strictly net, liquid, and immediately usable foreign currency reserves."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Bangladesh Bank Financial Circular Wire",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Official central bank monetary policy and banking supervision department notification.",
+          "original_url": "https://www.bb.org.bd/en/index.php/mediaroom/circular",
+          "discussion_or_secondary_url": "https://www.tbsnews.net/economy/banking"
+        }
+      }
+    },
+    {
+      "id": "pgcb-cross-border-nepal-grid-synchronization",
+      "topic_slug": "pgcb-cross-border-nepal-grid-synchronization",
+      "type": "NEWS",
+      "category": "ECONOMY_FINANCE",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Power Grid Company of Bangladesh Synchronizes 400kV Cross-Border Trilateral Transmission Corridor",
+      "summary_points": [
+        "The Power Grid Company of Bangladesh (PGCB) completed synchronization tests on the high-voltage Bheramara-Baharampur cross-border interconnection, operationalizing commercial power transfer from Nepalese hydroelectric dams via the Indian corridor.",
+        "The trilateral arrangement injects 40 MW of firm, renewable hydroelectricity into Bangladesh's western grid, lowering the operating run-time of high-cost, liquid fuel-fired peaker plants.",
+        "The Ministry of Power announced that stabilized base load will allow recalibration of industrial natural gas allocations toward domestic urea fertilizer factories and export-oriented textile mills."
+      ],
+      "why_it_matters": "Diversifying energy imports into cheaper regional hydro reduces the government's fiscal subsidy burden on imported fuel oil, dampening pressure for further domestic retail electricity price hikes across Bangladeshi households and enterprises.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Grid Synchronization",
+            "definition": "Matching the electrical frequency, voltage, and phase angle of two independent power transmission networks so they can interconnect safely."
+          },
+          {
+            "term": "Peaker Plant",
+            "definition": "A power plant that runs only during periods of peak electricity demand, typically burning expensive fossil fuels with high operational costs."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Power Division Bangladesh / PGCB",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Official gazetted notification from the Power Division and verified grid transmission dispatch logs.",
+          "original_url": "https://powerdivision.gov.bd",
+          "discussion_or_secondary_url": "https://www.tbsnews.net/bangladesh/energy"
+        }
+      }
+    },
+    {
+      "id": "france-budget-passage-oat-spread-spike",
+      "topic_slug": "france-budget-passage-oat-spread-spike",
+      "type": "NEWS",
+      "category": "ECONOMY_FINANCE",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "French Government Passes 2027 Budget via Constitutional Maneuver as Sovereign Bond Spreads Widen",
+      "summary_points": [
+        "French Prime Minister Sébastien Lecornu's administration survived multiple votes of no confidence after forcing through the contentious 2027 austerity budget without an absolute parliamentary majority.",
+        "The yield spread between French 10-year government bonds (OATs) and German Bunds expanded to multi-year highs near 90 basis points as institutional investors demanded higher risk premiums for holding French sovereign debt.",
+        "Nationwide labor strikes and the mobilization of 70,000 security forces have disrupted urban logistics, complicating European supply chains ahead of the key holiday retail corridor."
+      ],
+      "why_it_matters": "Fiscal instability in the Eurozone's second-largest economy weakens European consumer discretionary spending. Because the EU is the dominant export destination for Bangladesh's ready-made garment (RMG) sector, persistent European stagnation curbs export order volumes.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "OAT-Bund Spread",
+            "definition": "The interest rate difference between French government debt (OAT) and German debt (Bund); an indicator of financial risk within the Eurozone."
+          },
+          {
+            "term": "Article 49.3",
+            "definition": "A provision in the French Constitution that allows the executive cabinet to pass legislation without a direct parliamentary vote, subject only to a motion of no confidence."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Reuters Global Finance",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Corroborated by Paris parliamentary voting logs, Bloomberg sovereign bond terminals, and Eurostat indicators.",
+          "original_url": "https://www.reuters.com/markets/europe/france-budget-parliament-spreads-2026-12-19/",
+          "discussion_or_secondary_url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests"
+        }
+      }
+    },
+    {
+      "id": "autonomous-underwater-drones-biomimetic-acoustic-comms",
+      "topic_slug": "autonomous-underwater-drones-biomimetic-acoustic-comms",
+      "type": "NEWS",
+      "category": "TECH_ENGINEERING",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "European Navies Procure 'Greyshark' Autonomous Drone Swarms Using Cetacean Bio-Acoustic Encryption",
+      "summary_points": [
+        "European defense agencies have contracted German maritime autonomy developer Greyshark to deploy swarms of micro-autonomous underwater vehicles (AUVs) designed to protect subsea internet backbone cables.",
+        "The drones communicate across long underwater distances by mimicking biological dolphin and whale clicks and whistles, effectively cloaking acoustic data transmissions from hostile hydrophone detection networks.",
+        "The system represents an operational deployment of biomimetic underwater acoustics, pairing neural acoustic signal synthesis with decentralized acoustic routing protocols."
+      ],
+      "why_it_matters": "Subsea fiber-optic cables carry over 97% of transoceanic data, including Bangladesh's SEA-ME-WE 4 and 5 cables. Understanding undersea acoustic cloaking and infrastructure defense is vital for telecommunications and naval engineering professionals.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Biomimetic Acoustics",
+            "definition": "Engineering signal processing techniques that replicate animal vocalizations to avoid artificial pattern detection by sonar systems."
+          },
+          {
+            "term": "Hydrophone Array",
+            "definition": "An array of underwater microphones designed to record, triangulate, and track acoustic signals propagating through seawater."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Ars Technica",
+          "source_type": "NICHE_CREDIBLE",
+          "credibility_note": "In-depth technical coverage cross-referenced with maritime defense procurement declarations and IEEE Oceanic Engineering publications.",
+          "original_url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+          "discussion_or_secondary_url": "https://www.defenseone.com/technology/underwater-drone-biomimetic-comms/"
+        }
+      }
+    },
+    {
+      "id": "houthi-missile-drone-strikes-saudi-jazan-energy",
+      "topic_slug": "houthi-missile-drone-strikes-saudi-jazan-energy",
+      "type": "NEWS",
+      "category": "GEOPOLITICS",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Yemen's Houthis Launch Coordinated Ballistic and Drone Strikes Against Saudi Refining Hubs in Jazan",
+      "summary_points": [
+        "Ansar Allah forces launched long-range suicide drones and ballistic anti-ship missiles targeting power stations and energy refining infrastructure across Saudi Arabia's southern Jazan province.",
+        "Saudi air defense interceptors neutralized incoming projectiles over the Red Sea port perimeter, but shipping lines diverted additional crude tankers away from the southern Bab el-Mandeb approach.",
+        "The renewed cross-border strikes coincide with heightened Iranian Revolutionary Guard maritime monitoring, threatening fragile Gulf diplomatic normalization and firming crude oil benchmark spreads."
+      ],
+      "why_it_matters": "Over 2.5 million Bangladeshi migrant workers reside in Saudi Arabia. Geopolitical conflict in the Arabian Peninsula risks expat labor deployment, while higher oil prices increase Bangladesh Petroleum Corporation's import bills.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Bab el-Mandeb",
+            "definition": "A narrow maritime choke point between Yemen on the Arabian Peninsula and Djibouti in the Horn of Africa, connecting the Red Sea to the Gulf of Aden."
+          },
+          {
+            "term": "BRENT-WTI Spread",
+            "definition": "The price differential between international benchmark Brent crude and US West Texas Intermediate, reflecting regional geopolitical risk."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Reuters World Wire",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Verified by Saudi defense ministry statements and regional naval task force maritime alerts.",
+          "original_url": "https://www.reuters.com/world/middle-east/yemen-houthis-target-saudi-energy-jazan-2026-12-19/",
+          "discussion_or_secondary_url": "https://www.aljazeera.com/news/2026/12/19/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia"
+        }
+      }
+    },
+    {
+      "id": "opp-cern-summer-student-programme-switzerland-2027",
+      "topic_slug": "opp-cern-summer-student-programme-switzerland-2027",
+      "type": "OPPORTUNITY",
+      "category": "OPPORTUNITIES",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Applications Open: CERN Summer Student Programme 2027 for Physics, Computing, and Engineering Undergrads",
+      "summary_points": [
+        "The European Organization for Nuclear Research (CERN) in Geneva has formally opened calls for its 2027 Summer Student Programme (both Member and Non-Member State tracks).",
+        "Selected undergraduate and early master's students spend 8 to 13 weeks working on operational computing systems, particle detector hardware, and distributed data analysis at the Large Hadron Collider.",
+        "The fellowship covers all travel, health insurance, and provides a tax-exempt living allowance of 93 CHF (~$105 USD) per calendar day in Geneva."
+      ],
+      "why_it_matters": "This is a premier international research launchpad for MIST and Bangladeshi engineering and computer science students to acquire direct experience with petabyte-scale distributed computing and high-energy detector instrumentation.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": true,
+        "deadline": "2027-01-31",
+        "funding_or_reward": "Fully Funded (93 CHF/day + Airfare + Insurance)",
+        "eligibility": "Undergraduate STEM students who have completed at least 3 years of university studies by summer 2027"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Non-Member State (NMS) Track",
+            "definition": "A dedicated funding quota at CERN allowing students from countries that are not full CERN members (such as Bangladesh) to participate on full scholarships."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "CERN Careers Official Portal",
+          "source_type": "OPPORTUNITY_PORTAL",
+          "credibility_note": "Direct official recruitment portal of the European Organization for Nuclear Research.",
+          "original_url": "https://careers.cern/summer-student-programme",
+          "discussion_or_secondary_url": "https://www.smartrecruiters.com/CERN/summer-student-programme-2027"
+        }
+      }
+    },
+    {
+      "id": "opp-daad-wise-research-internship-germany-2027",
+      "topic_slug": "opp-daad-wise-research-internship-germany-2027",
+      "type": "OPPORTUNITY",
+      "category": "OPPORTUNITIES",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "DAAD WISE Fellowship 2027: Funded Research Internships at German Universities for South Asian STEM Undergrads",
+      "summary_points": [
+        "The German Academic Exchange Service (DAAD) has announced the 2027 cycle of Working Internships in Science and Engineering (WISE) for Indian, Bangladeshi, and South Asian undergraduate researchers.",
+        "Recipients conduct 2 to 3 months of hands-on laboratory research under faculty mentorship at German public universities or research institutes (Max Planck, Fraunhofer, Helmholtz).",
+        "The award provides a monthly stipend of €934, comprehensive health insurance, and a lump-sum international travel subsidy."
+      ],
+      "why_it_matters": "DAAD WISE is an established stepping stone for engineering students seeking tuition-free master's and doctoral degrees in Germany, offering direct access to European research infrastructure.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": true,
+        "deadline": "2027-02-15",
+        "funding_or_reward": "Fully Funded (€934/month + Travel Subsidy + Insurance)",
+        "eligibility": "Undergraduate students in 5th or 6th semester of a 4-year engineering/science bachelor's degree"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "DAAD",
+            "definition": "Deutscher Akademischer Austauschdienst, the official joint agency of German higher education institutions responsible for international academic exchange."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "DAAD Official Scholarship Database",
+          "source_type": "OPPORTUNITY_PORTAL",
+          "credibility_note": "Official German federal agency education exchange repository.",
+          "original_url": "https://www.daad.de/en/study-and-research-in-germany/scholarships/daad-scholarships/",
+          "discussion_or_secondary_url": "https://www.daad-bangladesh.org/en/find-funding/scholarship-database/"
+        }
+      }
+    },
+    {
+      "id": "opp-bstft-overseas-phd-msc-fellowship-bangladesh-2027",
+      "topic_slug": "opp-bstft-overseas-phd-msc-fellowship-bangladesh-2027",
+      "type": "OPPORTUNITY",
+      "category": "OPPORTUNITIES",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Bangabandhu Science & Technology Fellowship Trust (BSTFT) 2027: Full Overseas Graduate Sponsorship",
+      "summary_points": [
+        "The Ministry of Science and Technology, Government of Bangladesh, has issued its circular inviting applications for the 2027 Bangabandhu Fellowship for Advanced Studies.",
+        "The scholarship funds complete overseas Master's and PhD programs across high-priority national disciplines including robotics, semiconductor engineering, biotechnology, and renewable energy systems.",
+        "The grant pays full international university tuition, economy round-trip airfare, and monthly living allowances benchmarked to host-nation cost-of-living indices."
+      ],
+      "why_it_matters": "For graduating Bangladeshi engineers and university researchers, this is the most substantial state-funded overseas graduate fellowship, removing the financial barriers of high foreign tuition fees.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": true,
+        "deadline": "2027-01-25",
+        "funding_or_reward": "Full Tuition + Monthly Living Stipend + Return Airfare",
+        "eligibility": "Bangladeshi citizens with first-class academic records securing admission to top 300 global universities"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "BSTFT",
+            "definition": "Bangabandhu Science and Technology Fellowship Trust, an autonomous statutory body under Bangladesh's Ministry of Science and Technology."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Ministry of Science and Technology (Bangladesh)",
+          "source_type": "OPPORTUNITY_PORTAL",
+          "credibility_note": "Official government gazette and trust board portal notice.",
+          "original_url": "http://www.bstft.gov.bd",
+          "discussion_or_secondary_url": "https://most.gov.bd/site/notices"
+        }
+      }
+    }
+  ]
+}
