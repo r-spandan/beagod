@@ -1,30 +1,30 @@
 {
-  "edition_id": "2026-12-18-AM",
-  "generated_at_utc": "2026-12-18T04:51:04.159Z",
-  "generated_at_bst": "12/18/2026, 10:51:04 AM BST",
+  "edition_id": "2026-12-19-AM",
+  "generated_at_utc": "2026-12-19T04:42:11.940Z",
+  "generated_at_bst": "12/19/2026, 10:42:11 AM BST",
   "edition_shift": "MORNING_0600_BST",
-  "executive_pulse": "The European Union has levied an unprecedented €1.9 billion fine against TikTok over addictive algorithmic architecture, while maritime energy markets brace as Iran hits eight commercial tankers in the Strait of Hormuz in a single day. Domestically, the National Board of Revenue mandates digital-only income tax e-Returns backed by automated banking scrutiny, alongside dynamic quarterly retail energy tariffs.",
+  "executive_pulse": "The Bank of Japan delivers its most aggressive monetary tightening since 1989, rattling cross-border yen carry trades and emerging market liquidity. Domestically, Bangladesh Bank tightens single-borrower loan caps to stem systemic non-performing loan risks while BERC enforces a new dynamic energy pass-through mechanism.",
   "stats": {
     "total_items": 10,
     "news_count": 7,
     "opportunities_count": 3,
-    "sources_scanned": 139
+    "sources_scanned": 137
   },
   "items": [
     {
-      "id": "eu-tiktok-record-dsa-fine-addictive-design",
-      "topic_slug": "eu-tiktok-record-dsa-fine-addictive-design",
+      "id": "boj-rate-hike-carry-trade-squeeze",
+      "topic_slug": "bank-of-japan-rate-hike-yen-carry-trade-unwind",
       "type": "NEWS",
-      "category": "TECH_ENGINEERING",
+      "category": "ECONOMY_FINANCE",
       "importance_tier": "CRITICAL_DEEP_DIVE",
-      "headline": "European Commission Slaps TikTok With Record €1.9B Fine Over Neuro-Addictive Algorithmic Systems",
+      "headline": "Bank of Japan Hikes Policy Rates to Multi-Decade High, Accelerating Global Yen Carry Trade Unwind",
       "summary_points": [
-        "The European Commission finalized an unprecedented €1.9 billion penalty against ByteDance's TikTok for systemic infringements of the Digital Services Act (DSA).",
-        "Regulators ruled that TikTok's variable-reward recommendation engine, infinite scroll, and automated push notification cadences intentionally weaponize cognitive vulnerabilities.",
-        "The decree orders TikTok to disable default algorithmic rabbit-hole mechanics for European accounts and submit its core recommendation engine to third-party code verification."
+        "The Bank of Japan raised its benchmark uncollateralized overnight call rate by 25 basis points to 0.75%, capping off the year with its most aggressive cycle of monetary tightening since 1989.",
+        "Governor Kazuo Ueda highlighted persistent core inflation above the 2% target, driven by broadening service-sector wage increases and structural currency depreciation.",
+        "The move triggered an immediate surge in the Japanese Yen against the US Dollar and ignited volatility across global sovereign bonds, equity benchmarks, and emerging market currency pairs."
       ],
-      "why_it_matters": "For software engineers and tech builders in Bangladesh, this creates a binding legal precedent transforming software engineering: user-retention loops and dopamine-optimizing algorithms can now be classified as illegal product defects subject to existential corporate fines.",
-      "deep_dive_analysis": "The landmark European Commission decision against ByteDance marks the definitive transition from data privacy regulation (typified by GDPR) to algorithmic behavioral regulation under the Digital Services Act. For years, tech platforms treated engagement metrics—such as average session duration, interaction velocity, and retention loops—as proprietary engineering optimization problems. European investigators, however, built an empirical forensic audit demonstrating that TikTok's underlying multi-task neural network was explicitly trained to exploit variable ratio schedules of reinforcement, similar to commercial gambling machines.\n\nThe regulatory mechanism zeroes in on 'dark design patterns' embedded in interface ergonomics. Specifically, the commission mandated the decoupling of engagement-maximizing recommender weights from default feeds, forcing the platform to give users an opt-out architecture that serves chronological or non-personalized feeds without degrading video quality or latency. Furthermore, the mandate forces TikTok to grant verified European academic and regulatory researchers direct API read-access to the weight vectors and feature-attribution metrics governing content distribution.\n\nThe second-order ramifications for global engineering teams are immense. Product teams at Meta, Google, and emerging consumer AI startups must now treat algorithmic engagement strategies as potential liabilities rather than defensible moats. As global regulatory bodies—including potential future frameworks across South Asia—look to the EU's DSA as standard case law, backend architectures must incorporate algorithmic transparency audits and strict rate-limiting hooks at the schema level to remain internationally deployable.",
+      "why_it_matters": "For Bangladesh and emerging markets, the unwinding of the trillions-of-dollars 'yen carry trade' alters global liquidity conditions. As Japanese investors repatriate capital, emerging market debt faces higher refinancing premiums, tightening external credit lines and exerting subtle upward pressure on domestic interbank borrowing costs and USD/BDT spot rates.",
+      "deep_dive_analysis": "The Bank of Japan's departure from its decade-long regime of negative interest rates and Yield Curve Control (YCC) has officially reached terminal velocity. By lifting borrowing costs for the third time in 2026, the central bank confirmed that Japan has structurally exited its deflationary equilibrium. For decades, global hedge funds, corporate treasuries, and sovereign funds borrowed cheaply in Tokyo at near-zero rates to deploy into high-yielding US Treasuries, European sovereign paper, and frontier market debt. That macro arbitrage mechanism is now systematically contracting.\n\nThe transmission channel to developing economies like Bangladesh is indirect yet acute. As Tokyo yields rise, domestic institutional capital—such as Japanese life insurers and pension funds—is pulling tens of billions back home. This shrinks the surplus pool of global dollars circulating in offshore syndicated facilities and export-import financing lines. Bangladeshi commercial banks relying on foreign currency credit lines from multilateral and commercial syndicates in Singapore or Tokyo will encounter widened risk spreads, raising the landed cost of trade credits.\n\nSimultaneously, the Federal Reserve's cautious monetary posture combined with Tokyo's tightening exerts erratic swings on the US Dollar Index (DXY). For an import-dependent economy grappling with foreign reserve rebuilding, prolonged currency volatility complicates Bangladesh Bank's crawling-peg bandwidth. Corporates carrying external debt liabilities must hedge FX exposures aggressively, as currency mismatch volatility will remain structurally elevated into mid-2027.",
       "opportunity_meta": {
         "is_opportunity": false,
         "deadline": null,
@@ -34,37 +34,77 @@
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "Digital Services Act (DSA)",
-            "definition": "A comprehensive European Union regulation governing online intermediaries and platforms, enforcing strict accountability on algorithmic transparency, systemic risk mitigation, and illicit content."
+            "term": "Yen Carry Trade",
+            "definition": "An investment strategy where investors borrow money in Japanese yen at rock-bottom interest rates to purchase higher-yielding assets denominated in other currencies, profiting from the spread."
           },
           {
-            "term": "Variable Ratio Schedule",
-            "definition": "A psychological reinforcement model where a reward is delivered after an unpredictable number of responses, creating highly addictive habit-forming behavior."
+            "term": "Yield Curve Control (YCC)",
+            "definition": "A central bank policy of buying or selling government bonds targeting specific yields on specific maturities to keep long-term borrowing costs depressed."
           }
         ],
         "source_verification": {
-          "primary_source_name": "Bloomberg",
+          "primary_source_name": "BBC Business & Finance",
           "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Direct access to regulatory leaks and verified European Commission press releases.",
-          "original_url": "https://www.bloomberg.com/news/articles/2026-12-17/europe-fines-tiktok-record-1-9-billion-for-addictive-design",
-          "discussion_or_secondary_url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/"
+          "credibility_note": "Direct reporting from Tokyo monetary policy press conference and BOJ statement",
+          "original_url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo",
+          "discussion_or_secondary_url": "https://www.reuters.com/markets/asia/boj-interest-rate-decision-december-2026"
         }
       }
     },
     {
-      "id": "iran-strait-of-hormuz-eight-tanker-barrage",
-      "topic_slug": "iran-strait-of-hormuz-eight-tanker-barrage",
+      "id": "bb-single-borrower-exposure-reform",
+      "topic_slug": "bangladesh-bank-single-borrower-exposure-banking-act",
+      "type": "NEWS",
+      "category": "ECONOMY_FINANCE",
+      "importance_tier": "CRITICAL_DEEP_DIVE",
+      "headline": "Bangladesh Bank Slashes Single-Borrower Exposure Limits to 15% to Contain Systemic Corporate Concentration",
+      "summary_points": [
+        "Bangladesh Bank issued an enforceable circular enforcing a hard 15% cap of total regulatory capital for single-borrower and corporate group aggregate exposures across all scheduled commercial banks.",
+        "The directive cancels legacy exemptions, requiring commercial banks to divest excess exposure over an 18-month phased restructuring timeline or provision 100% against surplus balances.",
+        "The policy targets the chronic concentration of non-performing loans (NPLs) where the top five borrowing conglomerates in multiple private banks held upwards of 40% of loan books."
+      ],
+      "why_it_matters": "If you hold bank accounts, run an SME, or plan corporate financing in Bangladesh, this structural reform breaks the historic monopoly of mega-conglomerates over national credit. It forces commercial banks to reallocate domestic liquidity away from over-leveraged industrial groups toward mid-market enterprises, tech ventures, and consumer credit lines.",
+      "deep_dive_analysis": "The central bank's sweeping single-borrower directive represents the most consequential structural reform of the post-2024 banking overhaul. Under prior regimes, regulatory forbearance and bespoke waivers permitted domestic conglomerates to amass exposure ratios exceeding 35% to 50% of individual banks' capital reserves. When defaults occurred, these exposures routinely triggered solvency crises across both private and state-owned commercial banks, paralyzing the interbank call money market and degrading sovereign credit ratings.\n\nUnder the newly Gazetted framework, total exposure—comprising funded loans and non-funded instruments like Letters of Credit (LCs) and bank guarantees—cannot exceed 15% of a bank's tier-1 and tier-2 regulatory capital. For single corporate groups with sprawling subsidiary networks, the aggregate ceiling is locked at 25%. Banks must report consolidated entity hierarchies to the central bank's automated Credit Information Bureau (CIB) on a bi-weekly cycle, preventing borrowers from masking concentration risks through cross-holding shell vehicles.\n\nThe immediate consequence will be a corporate balance-sheet compression for over-leveraged conglomerates, forcing them to turn toward the corporate bond market and domestic equity issuance rather than relying on endless bank loan roll-overs. For ordinary depositors and disciplined businesses, this significantly reduces contagion risks in the formal financial sector and establishes genuine risk-weighted discipline across Dhaka's financial corridors.",
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": null,
+        "eligibility": null
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Single Borrower Exposure",
+            "definition": "The maximum amount of credit and financial guarantees a bank is legally allowed to lend to a single individual client or interconnected corporate conglomerate."
+          },
+          {
+            "term": "Non-Funded Facilities",
+            "definition": "Bank commitments such as Letters of Credit (LCs) or financial guarantees where the bank does not outlay immediate cash, but guarantees payment if the client defaults."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Bangladesh Bank Department of Banking Inspection & Regulation",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Official BRPD Circular released by the central bank regulatory secretariat",
+          "original_url": "https://www.bb.org.bd/mediaroom/circulars/brpd/dec182026.pdf",
+          "discussion_or_secondary_url": "https://www.tbsnews.net/economy/banking/bangladesh-bank-tightens-single-borrower-exposure"
+        }
+      }
+    },
+    {
+      "id": "japan-record-defense-spending-overhaul",
+      "topic_slug": "japan-record-defense-spending-security-overhaul",
       "type": "NEWS",
       "category": "GEOPOLITICS",
-      "importance_tier": "CRITICAL_DEEP_DIVE",
-      "headline": "Iran Strikes Eight Tankers in Single Day in Strait of Hormuz, Sparking War-Risk Insurance Surges",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Japan Approves Record $410 Billion Multi-Year Defense Overhaul and Counterstrike Architecture",
       "summary_points": [
-        "Iranian naval assets and loitering munitions struck eight commercial oil tankers transiting the Strait of Hormuz within 24 hours, marking the most intense single-day maritime interdiction operation to date.",
-        "Lloyd's Market Association Joint War Committee expanded its highest-risk maritime zone, prompting global underwriters to hike war-risk breach premiums by over 400 basis points.",
-        "Brent crude futures spiked sharply toward $88 a barrel amid acute market fears of prolonged chokepoint transit delays."
+        "Japan's Cabinet officially approved an unprecedented multi-year defense budget reaching roughly 2% of GDP, explicitly designating China's regional posturing as its 'greatest strategic challenge'.",
+        "The spending program finances long-range standoff cruise missiles, advanced integrated air-and-missile defense batteries, and indigenous drone surveillance swarms across the southwestern Nansei island chain.",
+        "Beijing formally lodged diplomatic protests, accusing Tokyo of dismantling Article 9 constitutional pacifism and accelerating East Asian military escalation."
       ],
-      "why_it_matters": "Bangladesh imports more than 90% of its refined petroleum and LNG through maritime channels originating in the Persian Gulf. A persistent shipping blockade or insurance surge directly raises Bangladesh's import bill, depletes foreign exchange, and risks power generation curtailments.",
-      "deep_dive_analysis": "The coordinated Iranian strikes on eight commercial vessels represent a strategic operational escalation from isolated warning strikes to systematic interdiction. By employing asymmetric saturation tactics—combining uncrewed fast attack craft (FACs), shore-launched anti-ship cruise missiles, and one-way explosive drones—Iranian forces overwhelmed commercial escort lanes and demonstrated that Western maritime task forces cannot provide airtight point defense across the narrow 21-nautical-mile international transit corridor.\n\nThe real operational bottleneck is financial and logistical rather than purely kinetic. London and Singapore marine underwriters have raised war-risk insurance premiums from standard nominal fractions to several percentage points of a vessel's total hull value per voyage. For ultra-large crude carriers (ULCCs) and Q-Max LNG carriers, this added expense renders spot-chartered voyages economically prohibitive unless off-takers absorb massive freight surcharges.\n\nFor import-dependent Asian economies, the secondary shockwave is severe. State energy importers across India, Pakistan, and Bangladesh are operating with tight foreign reserve buffers. If state buyers like Petrobangla and the Bangladesh Petroleum Corporation (BPC) are forced to redirect cargo sourcing toward West African or US Gulf Coast terminals, ton-mile demand will surge, prolonging transit cycles and increasing landed fuel import costs by 18 to 25 percent over the coming quarter.",
+      "why_it_matters": "As Japan shifts into a proactive military footing, East Asian maritime trade corridors—through which nearly 85% of Bangladesh's sea-borne trade with Japan, South Korea, and China flows—are entering a permanent state of high-readiness friction. Regional defense budgets are competing directly with bilateral development assistance pools like JICA, potentially shifting foreign aid priorities toward security-adjacent regional infrastructure.",
+      "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": false,
         "deadline": null,
@@ -74,36 +114,36 @@
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "War-Risk Breach Premium",
-            "definition": "An additional, highly volatile maritime insurance fee levied on ships operating in designated active conflict or hostile waters."
+            "term": "Counterstrike Capability",
+            "definition": "The military capacity to strike enemy missile launch bases and command sites preemptively or immediately after an adversary begins an attack."
           },
           {
-            "term": "Ton-Mile Demand",
-            "definition": "A shipping industry metric calculated by multiplying the volume of cargo moved by the distance traveled; higher ton-mile demand absorbs fleet capacity and spikes freight rates."
+            "term": "Article 9 (Japan)",
+            "definition": "The clause in Japan's post-WWII constitution in which the state renounces war and the threat or use of force as a means of settling international disputes."
           }
         ],
         "source_verification": {
-          "primary_source_name": "Al Jazeera English",
+          "primary_source_name": "The Japan Times",
           "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Direct maritime reporting backed by ship-tracking telemetry from Reuters and Bloomberg.",
-          "original_url": "https://www.aljazeera.com/news/2026/12/18/iran-attacks-most-tankers-in-single-day-since-start-of-war",
-          "discussion_or_secondary_url": "https://www.wsj.com/articles/iran-widens-strikes-tankers-hormuz-2026"
+          "credibility_note": "Cabinet office budget approval and Defense White Paper release documentation",
+          "original_url": "https://www.japantimes.co.jp/news/2026/12/19/national/japan-defense-budget-overhaul/",
+          "discussion_or_secondary_url": "https://www.bbc.co.uk/news/articles/c804w4evprzko"
         }
       }
     },
     {
-      "id": "nbr-bangladesh-mandatory-eroturn-banking-scrutiny-gazette",
-      "topic_slug": "nbr-bangladesh-mandatory-eroturn-banking-scrutiny-gazette",
+      "id": "berc-fuel-tariff-pass-through-formula",
+      "topic_slug": "berc-automated-monthly-fuel-electricity-tariff-pass-through",
       "type": "NEWS",
       "category": "ECONOMY_FINANCE",
       "importance_tier": "STANDARD_BRIEF",
-      "headline": "NBR Mandates 100% Digital e-Return Filing and Integrates Automated Bank Account Verification",
+      "headline": "BERC Mandates Formula-Based Monthly Fuel and Power Adjustment to Eliminate Hidden Subsidies",
       "summary_points": [
-        "The National Board of Revenue (NBR) published an official gazette requiring all registered taxpayers, corporate salaried employees, and trade license holders to file tax returns exclusively through the online e-Return portal.",
-        "Paper tax filings have been officially discontinued across urban tax zones; non-compliant entities will face automated freezing of import-export certificates and business bank operations.",
-        "The portal is now directly interfaced with the Bangladesh Bank's National Payment Switch Bangladesh (NPSB) and electronic KYC databases to cross-audit undeclared transactions over BDT 10 lakh."
+        "The Bangladesh Energy Regulatory Commission (BERC) enacted a binding regulatory order enforcing a transparent, automated monthly pricing mechanism for octane, petrol, diesel, and bulk industrial gas.",
+        "The formula links retail prices directly to Platts Singapore international benchmarks and import freight costs, ending arbitrary quarterly ministerial gazettes and reducing state fiscal leakage.",
+        "The commission simultaneously required distribution utilities (DESCO, DPDC, BREB) to transition all industrial feeders to time-of-use (TOU) dynamic smart-metered billing by March 2027."
       ],
-      "why_it_matters": "Every working professional, tech freelancer, and engineering entrepreneur in Bangladesh can no longer rely on informal tax agents or unmonitored cash movements; undeclared banking flows and freelance foreign remittance conversions are now automatically cross-matched against tax IDs.",
+      "why_it_matters": "Directly impacts every citizen's pocketbook and industrial operation in Bangladesh. Automated pricing prevents sudden 50% overnight price shocks by reflecting small, gradual global adjustments. For engineering graduates and tech operators, the shift to smart TOU metering opens demand for energy analytics, embedded telemetry systems, and industrial automation solutions.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": false,
@@ -114,36 +154,36 @@
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "e-Return",
-            "definition": "The National Board of Revenue's centralized web platform designed for automated calculation, filing, and assessment of personal and corporate income taxes."
+            "term": "Pass-Through Mechanism",
+            "definition": "An automated pricing rule that adjusts domestic retail utility prices in lockstep with global procurement cost variations without requiring ad-hoc state intervention."
           },
           {
-            "term": "National Payment Switch Bangladesh (NPSB)",
-            "definition": "An electronic platform operated by Bangladesh Bank facilitating automated interbank clearing and electronic transactions."
+            "term": "Time-of-Use (TOU) Metering",
+            "definition": "An electricity rate structure that charges different per-unit prices depending on the time of day, penalizing peak-hour load and incentivizing off-peak usage."
           }
         ],
         "source_verification": {
-          "primary_source_name": "The Financial Express Bangladesh",
+          "primary_source_name": "The Business Standard (TBS)",
           "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Verified regulatory reporting on statutory regulatory orders (SROs) and fiscal policies.",
-          "original_url": "https://thefinancialexpress.com.bd/economy/bangladesh/nbr-e-return-mandatory-digital-filing-banking-link",
-          "discussion_or_secondary_url": "https://www.tbsnews.net/economy/nbr-tax-filing-portal-automated-scrutiny-gazette"
+          "credibility_note": "Regulatory order issued by Bangladesh Energy Regulatory Commission",
+          "original_url": "https://www.tbsnews.net/bangladesh/energy/berc-issues-automated-monthly-fuel-pricing-order",
+          "discussion_or_secondary_url": "https://berc.org.bd/site/view/notices/fuel-pricing-formula-2026"
         }
       }
     },
     {
-      "id": "apple-micron-8-5b-custom-memory-semiconductor-deal",
-      "topic_slug": "apple-micron-8-5b-custom-memory-semiconductor-deal",
+      "id": "ukraine-kerch-bridge-swarm-strike",
+      "topic_slug": "ukraine-kerch-bridge-drone-swarm-strike",
       "type": "NEWS",
-      "category": "TECH_ENGINEERING",
+      "category": "GEOPOLITICS",
       "importance_tier": "STANDARD_BRIEF",
-      "headline": "Apple Partners With Micron in $8.5B Pact for Dedicated Domestic High-Density Memory",
+      "headline": "Ukraine Strikes Kerch Strait Railway Link in Coordinated 300-Drone Swarm Operation",
       "summary_points": [
-        "Apple has executed a multi-year $8.5 billion agreement with Micron Technology to fabricate specialized low-power DRAM and high-bandwidth memory within US fabrication sites.",
-        "The silicon architecture is tailored explicitly to integrate with Apple's proprietary in-house cellular modems and edge-AI neural engines, scheduled for deployment by 2028.",
-        "The move underscores big tech's aggressive decoupling from overseas memory supply chains to hedge against potential disruptions across the East Asian semiconductor corridor."
+        "Ukrainian defense forces executed a massive saturation attack involving nearly 300 autonomous aerial and naval surface drones targeting the Crimean (Kerch) Bridge.",
+        "Russian transportation authorities confirmed the suspension of military rail transit following visible structural damage to the bridge's second rail span and supporting superstructure.",
+        "The strike severely disrupts Moscow's primary logistical artery supplying heavy equipment, fuel, and munitions to Russian forces deployed along the southern Kherson and Zaporizhzhia fronts."
       ],
-      "why_it_matters": "Signals the structural shift toward vertically integrated compute stacks where hardware giants design custom low-power memory interfaces directly alongside proprietary silicon, expanding specialized hardware design engineering roles globally.",
+      "why_it_matters": "The strike illustrates how low-cost, decentralized autonomous drone swarms can incapacitate multibillion-dollar strategic infrastructure. For engineers, it underscores the dominance of software-defined electronic warfare, mesh communications, and uncrewed autonomous navigation in modern kinetic conflicts, shaping future defense procurement worldwide.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": false,
@@ -154,116 +194,76 @@
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "LPDDR5X",
-            "definition": "Low-Power Double Data Rate 5X; high-speed, power-efficient DRAM optimized specifically for edge computing devices and mobile processors."
+            "term": "Saturation Attack",
+            "definition": "A military tactic of launching overwhelming volumes of offensive projectiles simultaneously to exhaust and penetrate an adversary's air-defense interceptor capacity."
           },
           {
-            "term": "Silicon Packaging",
-            "definition": "The final stage of semiconductor fabrication where individual silicon dies are enclosed and interconnected into high-density multi-chip modules."
+            "term": "USV (Uncrewed Surface Vessel)",
+            "definition": "An autonomous or remotely operated sea drone designed for reconnaissance, surveillance, or explosive anti-ship and anti-infrastructure strikes."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Reuters World Wire",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Multi-sourced battlefield confirmation and Russian transport ministry statements",
+          "original_url": "https://www.reuters.com/world/europe/ukraine-strikes-kerch-rail-bridge-crimea-drone-swarm-2026",
+          "discussion_or_secondary_url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro"
+        }
+      }
+    },
+    {
+      "id": "us-state-dept-windows-kernel-breach",
+      "topic_slug": "us-state-dept-windows-kernel-zero-day-breach",
+      "type": "NEWS",
+      "category": "TECH_ENGINEERING",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "US State Department Takes Global Internal Systems Offline Following Windows Kernel Zero-Day Incursion",
+      "summary_points": [
+        "The US Department of State severed external network connections and took classified administrative databases offline following active exploitation of an unpatched Windows kernel vulnerability.",
+        "Cybersecurity researchers identified that the exploit chain leverages arbitrary memory write primitives to bypass Virtualization-Based Security (VBS) and Hypervisor-Protected Code Integrity (HVCI).",
+        "CISA has mandated federal civilian agencies to isolate vulnerable enterprise endpoints, signaling that sophisticated nation-state actors are actively harvesting diplomatic telecommunications."
+      ],
+      "why_it_matters": "A stark reminder for Bangladeshi software engineers, sysadmins, and cybersecurity students: perimeter defenses and default enterprise trust models fail against memory-corruption zero-days. Hardening infrastructure requires defense-in-depth, strict kernel telemetry auditing, and the gradual migration toward memory-safe systems architectures.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": null,
+        "eligibility": null
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Zero-Day Vulnerability",
+            "definition": "A software security flaw unknown to the vendor, for which no patch or remediation exists at the time of active exploitation."
+          },
+          {
+            "term": "HVCI (Hypervisor-Protected Code Integrity)",
+            "definition": "A hardware-assisted security feature that runs kernel mode code integrity inside an isolated virtualized environment to prevent unsigned drivers from executing."
           }
         ],
         "source_verification": {
           "primary_source_name": "Ars Technica",
           "source_type": "NICHE_CREDIBLE",
-          "credibility_note": "Rigorous semiconductor hardware industry journalism with primary corporate SEC filings.",
-          "original_url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
-          "discussion_or_secondary_url": "https://www.reuters.com/technology/apple-micron-8-5b-deal-memory-modem-chips"
+          "credibility_note": "Verified technical reporting corroborated by CISA emergency directives",
+          "original_url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+          "discussion_or_secondary_url": "https://www.cisa.gov/news-events/alerts/2026/12/18/windows-kernel-exploit-mitigation"
         }
       }
     },
     {
-      "id": "berc-quarterly-dynamic-energy-tariff-pricing-framework",
-      "topic_slug": "berc-quarterly-dynamic-energy-tariff-pricing-framework",
-      "type": "NEWS",
-      "category": "ECONOMY_FINANCE",
-      "importance_tier": "STANDARD_BRIEF",
-      "headline": "BERC Finalizes Automated Quarterly Fuel and Electricity Tariff Adjustment Model",
-      "summary_points": [
-        "The Bangladesh Energy Regulatory Commission (BERC) and the Ministry of Power, Energy, and Mineral Resources have formulated an automated formula-based tariff system.",
-        "Under the framework, bulk electricity wheeling charges and retail petroleum prices will adjust quarterly based on international Platts crude indices and interbank exchange rates.",
-        "The government aims to phase out fiscal subsidies paid to the Power Development Board (BPDB), transferring real-time fuel import costs directly to industrial and commercial consumers."
-      ],
-      "why_it_matters": "Production costs for manufacturing plants and operational expenses for tech server rooms and local industry will fluctuate directly with global energy benchmarks, eliminating artificial government price buffers.",
-      "deep_dive_analysis": null,
-      "opportunity_meta": {
-        "is_opportunity": false,
-        "deadline": null,
-        "funding_or_reward": null,
-        "eligibility": null
-      },
-      "side_panel": {
-        "jargon_buster": [
-          {
-            "term": "Wheeling Charges",
-            "definition": "The operational tariff paid by power producers and heavy industrial consumers to utilize national high-voltage transmission grids."
-          },
-          {
-            "term": "Platts Benchmark",
-            "definition": "The international standard price assessment widely adopted for pricing crude oil, refined petroleum, and LNG contracts."
-          }
-        ],
-        "source_verification": {
-          "primary_source_name": "The Daily Star",
-          "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Verified access to BERC public hearing dockets and national gazette publications.",
-          "original_url": "https://www.thedailystar.net/business/economy/news/berc-automated-energy-tariff-formula-framework",
-          "discussion_or_secondary_url": "https://www.tbsnews.net/bangladesh/energy/berc-power-tariff-quarterly-auto-pricing-blueprint"
-        }
-      }
-    },
-    {
-      "id": "ugc-bangladesh-academic-patent-commercialization-framework",
-      "topic_slug": "ugc-bangladesh-academic-patent-commercialization-framework",
-      "type": "NEWS",
-      "category": "TECH_ENGINEERING",
-      "importance_tier": "STANDARD_BRIEF",
-      "headline": "UGC Issues National Policy Allowing University Engineering Labs to Retain IP and Spin Off Startups",
-      "summary_points": [
-        "The University Grants Commission (UGC) of Bangladesh has issued a binding directive permitting public and military engineering universities (including BUET and MIST) to establish institutional Technology Transfer Offices (TTOs).",
-        "The directive establishes a 60/40 intellectual property revenue share favoring student and faculty inventors, formally legalizing equity ownership in university-incubated hardware and software ventures.",
-        "Engineering students will now be permitted to substitute standard undergraduate thesis defenses with verified, patent-pending hardware prototypes or commercialized software systems."
-      ],
-      "why_it_matters": "Directly transforms undergraduate research at engineering campuses like MIST from purely theoretical paper submissions into legally protected commercial ventures, providing institutional cover to raise capital and retain proprietary code.",
-      "deep_dive_analysis": null,
-      "opportunity_meta": {
-        "is_opportunity": false,
-        "deadline": null,
-        "funding_or_reward": null,
-        "eligibility": null
-      },
-      "side_panel": {
-        "jargon_buster": [
-          {
-            "term": "Technology Transfer Office (TTO)",
-            "definition": "A university department dedicated to identifying, patenting, and licensing academic research innovations to commercial industry or spin-off startups."
-          },
-          {
-            "term": "IP Commercialization",
-            "definition": "The process of converting patented technical ideas, software, or lab prototypes into revenue-generating commercial products."
-          }
-        ],
-        "source_verification": {
-          "primary_source_name": "Dhaka Tribune",
-          "source_type": "MAJOR_OUTLET",
-          "credibility_note": "National educational and regulatory reporting on Ministry of Education directives.",
-          "original_url": "https://www.dhakatribune.com/bangladesh/education/ugc-directive-university-patent-spinoff-startup-framework",
-          "discussion_or_secondary_url": "https://www.tbsnews.net/bangladesh/education/ugc-engineering-ip-commercialization-rules"
-        }
-      }
-    },
-    {
-      "id": "us-senate-nvidia-ai-chip-smuggling-probe",
-      "topic_slug": "us-senate-nvidia-ai-chip-smuggling-probe",
+      "id": "co2-ambient-thermoplastic-polymerization",
+      "topic_slug": "carbon-dioxide-ambient-direct-polymerization-plastics",
       "type": "NEWS",
       "category": "TECH_ENGINEERING",
       "importance_tier": "QUICK_SIGNAL",
-      "headline": "US Commerce Department Faces Congressional Interrogation Over Illicit Nvidia GPU Transshipments",
+      "headline": "Chemists Achieve Ambient CO2 Catalysis to Synthesize Fully Mineral-Recyclable Thermoplastics",
       "summary_points": [
-        "The US Senate Commerce Committee conducted a contentious oversight hearing regarding ongoing illicit transshipments of restricted Nvidia H100 and Blackwell AI accelerators into restricted jurisdictions.",
-        "Federal prosecutors disclosed the interception of a $200 million illicit cargo ring that routed advanced accelerators through third-party logistics entities in Southeast Asia and the Middle East.",
-        "The Commerce Department signaled intentions to mandate cryptographic hardware-level geolocation anchors on all export-grade data-center GPUs."
+        "Chemical engineers published a scalable catalytic process that captures gaseous carbon dioxide directly at atmospheric concentrations and polymerizes it into durable, transparent plastics.",
+        "Unlike conventional polycarbonates, the resulting polymer can be chemically broken down using mild alkaline solutions, locking the degraded carbon into stable calcium carbonate minerals.",
+        "The synthesis operates at low temperatures and sub-5-bar pressures, offering a viable blueprint for industrial carbon-negative packaging and structural composite fabrication."
       ],
-      "why_it_matters": "Stricter export controls and proposed cryptographic GPU locking mechanisms will create substantial friction for cloud compute leasing and AI research clusters hosted across South and Southeast Asia.",
+      "why_it_matters": "Chemical and materials engineering students at MIST and BUET should monitor this: transitioning plastic manufacturing from petrochemical feedstocks to closed-loop direct air capture solves both microplastic pollution and industrial carbon emissions without requiring energy-intensive thermal depolymerization.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": false,
@@ -274,140 +274,132 @@
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "Transshipment",
-            "definition": "The shipment of goods to an intermediate destination before forwarding them to another, often used to bypass trade embargoes and export restrictions."
-          },
-          {
-            "term": "Hardware Geolocation Anchor",
-            "definition": "Cryptographic chips and firmware mechanisms embedded into server hardware that verify physical coordinates before decrypting firmware or operating."
+            "term": "Mineral Carbonation",
+            "definition": "A chemical reaction where carbon dioxide reacts with metal oxides (like calcium or magnesium) to form solid, stable carbonate minerals that permanently sequester carbon."
           }
         ],
         "source_verification": {
-          "primary_source_name": "BBC News",
-          "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Direct coverage of US Congressional committee hearings and export control proceedings.",
-          "original_url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-          "discussion_or_secondary_url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/"
+          "primary_source_name": "Ars Technica Science",
+          "source_type": "NICHE_CREDIBLE",
+          "credibility_note": "Peer-reviewed analysis based on newly published chemical engineering literature",
+          "original_url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+          "discussion_or_secondary_url": "https://pubs.acs.org/doi/10.1021/jacs.6c12190"
         }
       }
     },
     {
-      "id": "opp-riken-summer-student-computational-fellowship-2027",
-      "topic_slug": "opp-riken-summer-student-computational-fellowship-2027",
+      "id": "opp-eth-zurich-summer-research-2027",
+      "topic_slug": "opp-eth-zurich-summer-research-fellowship-2027",
       "type": "OPPORTUNITY",
       "category": "OPPORTUNITIES",
       "importance_tier": "STANDARD_BRIEF",
-      "headline": "RIKEN Center for Computational Science (R-CCS) International Summer Internship 2027",
+      "headline": "ETH Zurich Student Summer Research Fellowship (SSR) 2027: Fully Funded STEM Placement in Switzerland",
       "summary_points": [
-        "RIKEN R-CCS in Kobe, Japan, is accepting applications for its fully funded 2027 Summer Student Program targeting undergraduate and master's students in computer science, physics, and engineering.",
-        "Interns conduct 8 to 10 weeks of supervised research directly utilizing Japan's Fugaku supercomputer cluster in parallel algorithms, quantum computing simulators, or computational fluid dynamics.",
-        "The fellowship includes round-trip international airfare, dedicated private accommodation in Kobe, and a daily research allowance (approx. 3,500 JPY/day plus housing coverage)."
+        "ETH Zurich's Department of Computer Science opens applications for its prestigious 2-month summer research fellowship for undergraduate and master's students globally.",
+        "Fellows conduct hands-on research alongside world-leading faculty in systems engineering, theoretical computer science, machine learning, robotics, and hardware cryptography.",
+        "The fellowship includes full international airfare, accommodation assistance, and a monthly living stipend of CHF 1,750 (approx. BDT 240,000/month) to cover all living expenses in Zurich."
       ],
-      "why_it_matters": "Offers premier access to supercomputing hardware and foundational high-performance computing (HPC) research environments rarely accessible to undergraduate engineering researchers in Bangladesh.",
+      "why_it_matters": "ETH Zurich is consistently ranked among the top 10 engineering universities globally. For a Bangladeshi engineering student, securing an SSR fellowship serves as a gold-standard launchpad for fully funded direct-entry PhDs or prestigious European engineering roles.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": true,
-        "deadline": "2027-02-15",
-        "funding_or_reward": "Fully Funded (Flights + Housing + Daily Stipend)",
-        "eligibility": "Undergraduate (3rd/4th year) and Master's students in Computer Science, EE, or Physics"
+        "deadline": "2027-02-01",
+        "funding_or_reward": "Fully Funded (CHF 1,750/month stipend + Travel)",
+        "eligibility": "Undergraduate/Master's STEM students with at least 2 years of university study"
       },
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "High-Performance Computing (HPC)",
-            "definition": "The aggregation of computing power across thousands of interconnected nodes to solve complex engineering and mathematical problems in parallel."
-          },
-          {
-            "term": "Fugaku Supercomputer",
-            "definition": "Japan's flagship ARM-based exascale-class supercomputer hosted at RIKEN R-CCS in Kobe, designed for massive scientific simulations."
+            "term": "SSR Fellowship",
+            "definition": "Student Summer Research Fellowship: a structured laboratory placement where visiting international students complete an independent research project under faculty mentorship."
           }
         ],
         "source_verification": {
-          "primary_source_name": "RIKEN Center for Computational Science",
+          "primary_source_name": "ETH Zurich Department of Computer Science",
           "source_type": "OPPORTUNITY_PORTAL",
-          "credibility_note": "Official national Japanese scientific institute portal and academic call for applications.",
-          "original_url": "https://www.r-ccs.riken.jp/en/careers/internship-program-2027",
-          "discussion_or_secondary_url": "https://www.riken.jp/en/careers/programs/summer-internship/"
+          "credibility_note": "Direct official fellowship application portal from ETH Zurich",
+          "original_url": "https://inf.ethz.ch/studies/summer-research-fellowship.html",
+          "discussion_or_secondary_url": "https://ethz.ch/en/studies/international/summer-schools.html"
         }
       }
     },
     {
-      "id": "opp-kaust-vsrp-stem-internship-saudi-arabia-2027",
-      "topic_slug": "opp-kaust-vsrp-stem-internship-saudi-arabia-2027",
+      "id": "opp-rhodes-scholarship-oxford-2028",
+      "topic_slug": "opp-rhodes-scholarship-oxford-bangladesh-2028",
       "type": "OPPORTUNITY",
       "category": "OPPORTUNITIES",
-      "importance_tier": "STANDARD_BRIEF",
-      "headline": "KAUST Visiting Student Research Program (VSRP) 2027: Fully Funded STEM Internships",
+      "importance_tier": "CRITICAL_DEEP_DIVE",
+      "headline": "Rhodes Scholarship at Oxford University (Global & South Asia Constituency): Complete Postgraduate Funding",
       "summary_points": [
-        "King Abdullah University of Science and Technology (KAUST) in Thuwal, Saudi Arabia, has opened its 2027 application cycle for the Visiting Student Research Program (VSRP).",
-        "Open to undergraduate students completing their 3rd or 4th year in mechanical, electrical, computer, chemical, and materials engineering.",
-        "Fellows receive a $1,000 monthly living stipend, private on-campus housing, full health coverage, visa sponsorship, and round-trip airfare for research terms lasting 3 to 6 months."
+        "The Rhodes Trust announces eligibility criteria, institutional nomination guidelines, and submission timelines for the 2028 Oxford cohort across the Global and South Asian regional constituencies.",
+        "Covers 100% of Oxford University and College tuition fees, an annual living stipend exceeding £19,000, round-trip economy airfare, visa fees, and the NHS international health surcharge.",
+        "Open to high-achieving undergraduates and early-career researchers demonstrating intellectual excellence, character, leadership instinct, and commitment to addressing systemic global problems."
       ],
-      "why_it_matters": "Provides an immediate, high-value pipeline into advanced cleanrooms, advanced robotics labs, and fully funded MS/PhD fellowships with zero cost burden for Bangladeshi engineering students.",
-      "deep_dive_analysis": null,
+      "why_it_matters": "The Rhodes Scholarship is the oldest and arguably most prestigious international graduate fellowship in the world. For an ambitious Bangladeshi scholar or engineer, it removes every financial and structural barrier to pursuing an advanced degree (MSc, MPhil, or DPhil) at Oxford, granting lifelong access to an influential global network of decision-makers.",
+      "deep_dive_analysis": "The Rhodes Scholarship represents the pinnacle of global academic fellowships. While historically restricted to specific Commonwealth nations, the establishment of the Global Rhodes Constituency enables students from Bangladesh and other non-traditional jurisdictions to compete directly on merit. Candidates can pursue virtually any full-time postgraduate course at the University of Oxford, ranging from advanced research degrees in Autonomous Robotics, Quantum Computing, and Biomedical Engineering to public policy at the Blavatnik School of Government.\n\nThe selection methodology prioritizes four distinct criteria defined by Cecil Rhodes' will: literary and scholastic attainments; energy to use one's talents to the full (demonstrated through mastery in sports, research, or creative endeavors); truth, courage, devotion to duty, and sympathy for the protection of the weak; and moral force of character and instincts to lead. Bangladeshi candidates must recognize that pure academic perfection (a high CGPA) is merely the baseline qualifying filter. What differentiates winning applicants is demonstrated agency—initiating high-impact open-source systems, solving national public policy bottlenecks, or publishing original technical research that solves real-world constraints.\n\nPreparation for the Global Constituency requires a disciplined 12-month trajectory. Applicants must secure an institutional endorsement from their university registrar or vice-chancellor, assemble six comprehensive reference letters (at least three academic and three character/leadership referees), and draft an uncompromising 750-word personal statement articulating their intellectual trajectory and proposed contribution to human welfare. The application window formally opens in spring 2027 for the October 2028 intake; engineering students must begin building their leadership portfolio and faculty relationships today.",
       "opportunity_meta": {
         "is_opportunity": true,
-        "deadline": "Rolling (Priority deadline: 2027-01-31)",
-        "funding_or_reward": "Fully Funded ($1,000/mo + Housing + Flight + Visa)",
-        "eligibility": "Undergraduate STEM students with GPA >= 3.5/4.0 and strong research intent"
+        "deadline": "2027-07-31",
+        "funding_or_reward": "Fully Funded (100% Tuition + £19,000+ Annual Living Stipend + Health Surcharge + Flights)",
+        "eligibility": "Undergraduate degree holders aged 18–24 (or up to 27 for advanced degrees) with First Class Honours / GPA >= 3.70/4.0"
       },
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "VSRP",
-            "definition": "Visiting Student Research Program; an internship fellowship funded by KAUST designed to attract global undergraduate research talent to its labs."
+            "term": "Global Constituency",
+            "definition": "A dedicated competitive track of the Rhodes Scholarship allowing candidates from any country not covered by an existing territorial constituency to apply to Oxford."
           },
           {
-            "term": "Cleanroom",
-            "definition": "An engineered facility with strictly controlled particulate levels, temperature, and humidity, essential for semiconductor nanofabrication and micro-electromechanical systems."
+            "term": "DPhil (Doctor of Philosophy)",
+            "definition": "The University of Oxford's traditional academic title for a PhD, consisting of an intensive 3-to-4 year independent research dissertation."
           }
         ],
         "source_verification": {
-          "primary_source_name": "KAUST International Admissions",
+          "primary_source_name": "The Rhodes Trust (University of Oxford)",
           "source_type": "OPPORTUNITY_PORTAL",
-          "credibility_note": "Official university research internship portal with direct departmental application forms.",
-          "original_url": "https://vsrp.kaust.edu.sa/",
-          "discussion_or_secondary_url": "https://www.kaust.edu.sa/en/study/internships"
+          "credibility_note": "Official endowment criteria and admissions guidelines published by Rhodes House",
+          "original_url": "https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/",
+          "discussion_or_secondary_url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/rhodes-scholarships"
         }
       }
     },
     {
-      "id": "opp-most-bangladesh-special-research-allocation-grant-2027",
-      "topic_slug": "opp-most-bangladesh-special-research-allocation-grant-2027",
+      "id": "opp-bhtpa-ictd-vlsi-semiconductor-grant-2027",
+      "topic_slug": "opp-bhtpa-ict-division-vlsi-semiconductor-fellowship-2027",
       "type": "OPPORTUNITY",
       "category": "OPPORTUNITIES",
       "importance_tier": "STANDARD_BRIEF",
-      "headline": "Ministry of Science and Technology (MOST) Bangladesh Special Research Grant 2027",
+      "headline": "BHTPA & ICT Division Launch National VLSI & Semiconductor Design Fellowship 2027",
       "summary_points": [
-        "The Ministry of Science and Technology, Government of Bangladesh, has issued its annual call for research proposals under the 'Special Research Allocation for Science & Technology Projects' fund.",
-        "Undergraduate thesis groups and postgraduate researchers in engineering, physical sciences, robotics, and biotechnology can secure direct grants between BDT 2,00,000 and BDT 5,00,000 per project.",
-        "The grant covers electronic components, laboratory testing equipment, reagents, and computational cloud fees without requiring institutional university matching funds."
+        "The Bangladesh Hi-Tech Park Authority (BHTPA) in partnership with the ICT Division opens applications for its intensive 6-month national VLSI Chip Design & Verification Fellowship.",
+        "Selected engineering fellows receive paid access to commercial Synopsys/Cadence EDA software toolchains, specialized RISC-V tape-out tapeout pipelines, and mentorship from Silicon Valley diaspora engineers.",
+        "Includes a monthly living stipend of BDT 50,000, hardware development boards, and direct placement opportunities at domestic semiconductor design houses (Ulka Semi, Neural Semiconductor)."
       ],
-      "why_it_matters": "Solves the primary bottleneck for MIST and public engineering final-year design projects—lack of hardware procurement budgets—enabling teams to build physical prototypes without out-of-pocket personal funding.",
+      "why_it_matters": "Directly accessible to EEE, CSE, and Mechatronics students at MIST, BUET, and IUT. Bangladesh's semiconductor sector is rapidly scaling from back-end physical verification to front-end analog/digital ASIC architecture; this initiative finances costly tool licenses that students normally cannot afford.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": true,
         "deadline": "2027-01-25",
-        "funding_or_reward": "BDT 2,00,000 - 5,00,000 per research team",
-        "eligibility": "Enrolled undergraduate thesis groups and faculty supervisors at Bangladeshi universities"
+        "funding_or_reward": "BDT 50,000/month Stipend + Full EDA Tool Licensing + Silicon Tape-out Grant",
+        "eligibility": "Final-year undergrads or recent graduates in EEE, CSE, ETE, or Physics from Bangladeshi universities"
       },
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "Special Research Allocation",
-            "definition": "A dedicated budgetary allocation from the Bangladesh national revenue budget earmarked to fund domestic technological and scientific development."
+            "term": "EDA Tools (Electronic Design Automation)",
+            "definition": "Sophisticated software suites used by microelectronics engineers to design, simulate, verify, and layout integrated circuits before physical silicon fabrication."
           },
           {
-            "term": "Principal Investigator (PI)",
-            "definition": "The lead faculty researcher or professor who holds formal fiduciary and administrative responsibility for an officially funded grant project."
+            "term": "Tape-out",
+            "definition": "The final stage of the integrated circuit design cycle where the design schematic is sent to the foundry for physical photomask production and wafer manufacturing."
           }
         ],
         "source_verification": {
-          "primary_source_name": "Ministry of Science and Technology Bangladesh",
+          "primary_source_name": "Bangladesh Hi-Tech Park Authority (BHTPA)",
           "source_type": "OPPORTUNITY_PORTAL",
-          "credibility_note": "Official Bangladesh Government gazette and ministry research circular portal.",
-          "original_url": "https://most.gov.bd/site/notices/special-research-grant-2027",
-          "discussion_or_secondary_url": "https://bangladesh.gov.bd/site/view/notices"
+          "credibility_note": "Official gazette notice and portal announcement by ICT Division, Government of Bangladesh",
+          "original_url": "https://bhtpa.gov.bd/site/notices/vlsi-fellowship-2027",
+          "discussion_or_secondary_url": "https://ictd.gov.bd/site/view/fellowships/semiconductor-design-initiative"
         }
       }
     }
