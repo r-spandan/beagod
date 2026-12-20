@@ -1,65 +1,5 @@
 [
   {
-    "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
-    "title": "Very Low Earth Orbit Disruption: Air-Breathing Electric Propulsion Clears Ground-Atmosphere Ingestion Milestones",
-    "topic_slug": "vleo-abep-satellite-propulsion-breakthrough",
-    "timestamp": "2026-12-05T20:12:45.648Z"
-  },
-  {
-    "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
-    "title": "Beirut Crisis Escalates: Hezbollah Mounts Direct Political Campaign Against State Judicial Council Over Weapons Sovereignty",
-    "topic_slug": "lebanon-hezbollah-judicial-council-confrontation",
-    "timestamp": "2026-12-05T20:12:45.648Z"
-  },
-  {
-    "url": "https://www.tbsnews.net/bangladesh/energy",
-    "title": "Citizen Energy Policy: BERC Mandates Transparent Automated Pricing Formula for Domestic Fuel and Power",
-    "topic_slug": "berc-fuel-dynamic-pricing-formula-directive",
-    "timestamp": "2026-12-05T20:12:45.648Z"
-  },
-  {
-    "url": "https://mof.gov.bd/site/view/notices",
-    "title": "Governance Reform: Interim Administration Mandates Universal Digital Asset Disclosures for Megaproject Directors",
-    "topic_slug": "bangladesh-white-paper-mandatory-asset-disclosure",
-    "timestamp": "2026-12-05T20:12:45.648Z"
-  },
-  {
-    "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
-    "title": "Autonomous Disaster Response: Heterogeneous Quadruped & Drone Swarms Win DARPA Triage Challenge",
-    "topic_slug": "darpa-autonomous-multi-agent-triage-robotics",
-    "timestamp": "2026-12-05T20:12:45.648Z"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkV2eGE0TnpHZWYyS0pZbzJUcWRWRlJuY3Y5eUwxSjFRemplekE0QWpwQmF4cFRGdDZaQk1KVDZPYVNnVU9rWDU5VkRGNDlrMGxSaHhOREJVeWRFOE9uX0hpbXRnLWVmbnV5Vm1MUXkxcEpGYVJYXzFzWjJiSG43X2k4a25WVkRRYW1wTTlKdEJCNFgyQlpGNw?oc=5",
-    "title": "Cyber Warfare Evolution: British Intelligence Declassifies Assessment on State-Sponsored Autonomous Cognitive Disruption",
-    "topic_slug": "mi6-warns-ai-cognitive-warfare-cyber-sabotage",
-    "timestamp": "2026-12-05T20:12:45.648Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-    "title": "Military Justice Milestone: US Armed Forces Carry Out First Firing Squad Execution Since 1945",
-    "topic_slug": "us-military-executes-hasan-firing-squad-precedent",
-    "timestamp": "2026-12-05T20:12:45.648Z"
-  },
-  {
-    "url": "https://robotics.ethz.ch/education/robotics-student-fellowship.html",
-    "title": "Flagship Global Fellowship: ETH Zurich Robotics Student Fellowship (RSF) 2027 Opens for Engineering Undergrads",
-    "topic_slug": "eth-zurich-robotics-student-fellowship-2027",
-    "timestamp": "2026-12-05T20:12:45.648Z"
-  },
-  {
-    "url": "https://www.daad.de/en/study-and-research-in-germany/scholarships/",
-    "title": "STEM Global Internship: DAAD WISE 2027 Fellowship Opens for South Asian Engineering Undergraduates",
-    "topic_slug": "daad-wise-germany-stem-internship-fellowship-2027",
-    "timestamp": "2026-12-05T20:12:45.648Z"
-  },
-  {
-    "url": "https://www.bloomberg.com/company/careers/technology/engineering/",
-    "title": "High-Leverage Tech Career: Bloomberg Global Software Engineering & Data Fast-Track Opens for 2027",
-    "topic_slug": "bloomberg-global-software-engineering-quant-internship-2027",
-    "timestamp": "2026-12-05T20:12:45.648Z"
-  },
-  {
     "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
     "title": "Pentagon Confirms China Flight-Tested Unprecedented Class of Orbital Space Weapon",
     "topic_slug": "china-orbital-space-weapon-test-dod-breakthrough",
@@ -598,5 +538,65 @@
     "title": "Bangabandhu Science & Technology Fellowship Trust (BSTFT) 2027: Full Overseas Graduate Sponsorship",
     "topic_slug": "opp-bstft-overseas-phd-msc-fellowship-bangladesh-2027",
     "timestamp": "2026-12-19T16:50:10.644Z"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQVVjUzNMajJNVk82NDdoVXRYNWlvRDJORGNHMzhMXzNjYnJ0VHF3dmlCWE5yekM3MjFLaTRzUm0zNkpkOWFyNnNxVllHZGNkallzem40NmNIMTgxYXlYcG1GN2F6aUtid01UT055akg1ajJCcUVLRUdobC16LW9yekxFSXFPRUVkQkxDRG9vNk1tc3c2aUUxeUl4VmxqcVhwNXc?oc=5",
+    "title": "Iran Widens Maritime War Beyond Strait of Hormuz, Hitting Commercial Tankers at Outer Anchorages",
+    "topic_slug": "iran-widens-maritime-strikes-gulf-oman-anchorages",
+    "timestamp": "2026-12-20T04:30:47.811Z"
+  },
+  {
+    "url": "https://www.bb.org.bd/en/index.php/mediaroom/circular",
+    "title": "Bangladesh Bank Tightens Repo Corridor to 10.5%, Imposes Aggressive NPL Write-Downs Ahead of IMF Review",
+    "topic_slug": "bangladesh-bank-repo-corridor-npl-provisioning-squeeze",
+    "timestamp": "2026-12-20T04:30:47.811Z"
+  },
+  {
+    "url": "https://nbr.gov.bd/gazette",
+    "title": "NBR Mandates 100% Online e-Return Submissions and Automates Bank Account Cross-Auditing",
+    "topic_slug": "nbr-bangladesh-mandatory-online-tax-return-digital-matching",
+    "timestamp": "2026-12-20T04:30:47.811Z"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
+    "title": "Violent Tel Aviv Clashes Erupt as Netanyahu Mounts Street Campaign to Topple Prime Minister Eisenkot",
+    "topic_slug": "israel-tel-aviv-unrest-netanyahu-eisenkot-government-challenge",
+    "timestamp": "2026-12-20T04:30:47.811Z"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVnZYaVAxR3NJM1prWlQ5Z3BlbXVINDdiNEZ4V3hQZkZCd1pnVHFmQ2Q1bGNkUV9KWVlNMms1dzF2WHBSSm5fNzRHOU92SjFfQlFrWGFQcjJvY0lGSkpHVkJsdlFPVXlHRmZsN3RpRF9NX2F0TldjX25rOGNoSUs1bTZMR0IxdmZ1OVhvM0FldEltOWVwTUJVWg?oc=5",
+    "title": "US Intelligence Traces Deadly Serbian Arms Plant Blast to Russian GRU Sabotage Campaign",
+    "topic_slug": "serbia-munitions-plant-explosion-gru-hybrid-sabotage",
+    "timestamp": "2026-12-20T04:30:47.811Z"
+  },
+  {
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack",
+    "title": "Australia's Department of Home Affairs Hit by Massive State-Sponsored Network Breach",
+    "topic_slug": "australia-home-affairs-critical-infrastructure-cyberattack",
+    "timestamp": "2026-12-20T04:30:47.811Z"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+    "title": "China Tightens Dysprosium Quotas, Exposing Western Electric Vehicle and Defense Magnet Chokepoints",
+    "topic_slug": "china-heavy-rare-earths-dysprosium-magnet-supply-chokehold",
+    "timestamp": "2026-12-20T04:30:47.811Z"
+  },
+  {
+    "url": "https://oge.mit.edu/msrp/",
+    "title": "MIT Summer Research Program (MSRP) 2027: Fully Funded Flagship Research Fellowship at Cambridge",
+    "topic_slug": "opp-mit-summer-research-program-msrp-stem-2027",
+    "timestamp": "2026-12-20T04:30:47.811Z"
+  },
+  {
+    "url": "https://www.mpi-sws.org/research-internships/",
+    "title": "Max Planck Institute for Software Systems (MPI-SWS) Summer Research Internships 2027",
+    "topic_slug": "opp-mpi-sws-summer-research-internship-germany-2027",
+    "timestamp": "2026-12-20T04:30:47.811Z"
+  },
+  {
+    "url": "https://idea.gov.bd/",
+    "title": "ICT Division Bangladesh: Call for Applications for iDEA Project Innovation Seed Grant (Up to BDT 10 Lakh)",
+    "topic_slug": "opp-ict-division-idea-grant-bangladesh-deeptech-2027",
+    "timestamp": "2026-12-20T04:30:47.811Z"
   }
 ]
