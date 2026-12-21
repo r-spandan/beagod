@@ -1,125 +1,5 @@
 [
   {
-    "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
-    "title": "Pentagon Confirms China Flight-Tested Unprecedented Class of Orbital Space Weapon",
-    "topic_slug": "china-orbital-space-weapon-test-dod-breakthrough",
-    "timestamp": "2026-12-06T06:54:42.479Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
-    "title": "US Lawmakers Grill Nvidia CEO Over AI Semiconductor Smuggling Routes and Dual-Use Compute",
-    "topic_slug": "nvidia-senate-hearing-dual-use-ai-hardware",
-    "timestamp": "2026-12-06T06:54:42.479Z"
-  },
-  {
-    "url": "https://www.bb.org.bd",
-    "title": "Bangladesh Bank Activates Real-Time Interbank FX Clearing and Restructures Distressed Bank Boards",
-    "topic_slug": "bangladesh-bank-forex-clearing-bank-audits",
-    "timestamp": "2026-12-06T06:54:42.479Z"
-  },
-  {
-    "url": "https://etaxnbr.gov.bd",
-    "title": "National Board of Revenue Enforces Mandatory e-Return Filing for Salaried Citizens and TIN Holders",
-    "topic_slug": "bangladesh-nbr-mandatory-digital-ereturn-compliance",
-    "timestamp": "2026-12-06T06:54:42.479Z"
-  },
-  {
-    "url": "https://powerdivision.gov.bd",
-    "title": "Ministry of Power Gazettes Liberalized Corporate Power Purchase Agreements for Commercial Solar",
-    "topic_slug": "bangladesh-power-division-corporate-ppa-solar-reform",
-    "timestamp": "2026-12-06T06:54:42.479Z"
-  },
-  {
-    "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
-    "title": "European Space Agency Formally Mandates Sovereign Human Spaceflight Initiative",
-    "topic_slug": "esa-autonomous-human-spaceflight-charter-2026",
-    "timestamp": "2026-12-06T06:54:42.479Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko",
-    "title": "Coordinated Cyberattack Forces Greece Government Tax and Public Portals Offline",
-    "topic_slug": "greece-critical-infrastructure-cyber-attack-incident",
-    "timestamp": "2026-12-06T06:54:42.479Z"
-  },
-  {
-    "url": "https://www.mpi-sws.org/internships/",
-    "title": "Max Planck Institute for Software Systems (MPI-SWS) Summer Research Fellowship 2027",
-    "topic_slug": "opp-mpi-sws-computer-systems-internship-germany-2027",
-    "timestamp": "2026-12-06T06:54:42.479Z"
-  },
-  {
-    "url": "https://vsrp.kaust.edu.sa",
-    "title": "KAUST Visiting Student Research Program (VSRP) 2027: $1,000/Month Fully Funded Engineering Lab Placement",
-    "topic_slug": "opp-kaust-vsrp-visiting-student-research-internship-2027",
-    "timestamp": "2026-12-06T06:54:42.479Z"
-  },
-  {
-    "url": "https://summerofcode.withgoogle.com",
-    "title": "Google Summer of Code (GSoC) 2027: Contributor Timeline and Mentorship Stipend Framework",
-    "topic_slug": "opp-google-summer-of-code-gsoc-2027-contributor-call",
-    "timestamp": "2026-12-06T06:54:42.479Z"
-  },
-  {
-    "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel",
-    "title": "Eisenkot Secures Coalition Agreement to Unseat Netanyahu Ahead of Pivotal Knesset Confidence Vote",
-    "topic_slug": "israel-eisenkot-coalition-ousts-netanyahu-knesset-vote",
-    "timestamp": "2026-12-06T20:13:14.216Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o",
-    "title": "Wall Street Launches 24/7 Continuous Equities Trading Across Five Major US Exchanges",
-    "topic_slug": "wall-street-nasdaq-24-7-continuous-stock-trading-launch",
-    "timestamp": "2026-12-06T20:13:14.216Z"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOE1fdF84bDZXUXNwMnVTZURVaTl5Z3RXeVliN1JHbTBqSS1ocEFmNGxCUXBpdWhrbEdkb01GOWVHZDBCbnFsYkQwa2drSEp5UXpqRGtFal9Oai14azFWSzVIUkl0em12ekxHS0V0RFhMdTl0OGFoZ1hQOFVLLWNmX24yTXBGbWcxb0RKUXcxbElpZmNlMnNHaWJ4RVE5cVFIQTVSTS1feFY4Wi1fZVBZbUVpQl9HaGh3WlhlQm9OMlpkSjBULXN4U2lPSmoxdzVMT1dydlJSZ0tJZw",
-    "title": "US Government Aircraft Touches Down in Moscow as CIA Signals Spring Window for Ukraine Peace Talks",
-    "topic_slug": "us-moscow-backchannel-flight-cia-ukraine-spring-framework",
-    "timestamp": "2026-12-06T20:13:14.216Z"
-  },
-  {
-    "url": "https://www.bb.org.bd",
-    "title": "Bangladesh Bank Issues Strict NPL Restructuring Guidelines and Forensic Loan Recovery Mandate",
-    "topic_slug": "bangladesh-bank-npl-restructuring-directive-imf-reforms",
-    "timestamp": "2026-12-06T20:13:14.216Z"
-  },
-  {
-    "url": "https://mpemr.gov.bd",
-    "title": "Petrobangla Unveils Winter Industrial Gas Allocation Plan to Preserve Export Belts and Grid Stability",
-    "topic_slug": "bangladesh-petrobangla-winter-lng-gas-rationing-directive",
-    "timestamp": "2026-12-06T20:13:14.216Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
-    "title": "UK Business Secretary Explicitly Rejects Moratorium Laws on Frontier AI Development",
-    "topic_slug": "uk-rejects-ai-moratorium-divergence-with-eu-ai-act",
-    "timestamp": "2026-12-06T20:13:14.216Z"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaTdhcmdiMEg5YktBYmhrcWY2cC05dUtzTWRxYnZnZHBjSFRwNjF6TzVnb3dZQU5naTlwd1hkMkdDVFdwV2p2Z3ptVF9jMGYwS3RRQUo0QzN6Mkw5TDhoeWxqV0pGTWZYejluU0VLUmhxQXNQeURDdDRxdFJzUW8tc0hUWElYZ0ZFbU5SOWFXWklkU2NzMnVTTGp3",
-    "title": "Yemen's Houthis Claim Long-Range Drone Strike on Commercial Tower in Riyadh",
-    "topic_slug": "houthi-riyadh-skyscraper-strike-saudi-air-defense-escalation",
-    "timestamp": "2026-12-06T20:13:14.216Z"
-  },
-  {
-    "url": "https://www.epfl.ch/schools/ic/research/summer-internships/",
-    "title": "Call for Applications: EPFL Summer Research Fellowship 2027 in Computer Science & Engineering (Switzerland)",
-    "topic_slug": "opp-epfl-summer-research-fellowship-switzerland-2027",
-    "timestamp": "2026-12-06T20:13:14.216Z"
-  },
-  {
-    "url": "https://careers.cern/summer-student-programme",
-    "title": "Open Applications: CERN Summer Student Programme 2027 (Geneva, Switzerland)",
-    "topic_slug": "opp-cern-summer-student-programme-geneva-2027",
-    "timestamp": "2026-12-06T20:13:14.216Z"
-  },
-  {
-    "url": "https://edge.gov.bd",
-    "title": "Applications Open: EDGE Project Advanced VLSI & Embedded Systems Fellowship 2027",
-    "topic_slug": "opp-bangladesh-edge-vlsi-embedded-systems-fellowship-2027",
-    "timestamp": "2026-12-06T20:13:14.216Z"
-  },
-  {
     "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o",
     "title": "Historic 30-Year Bangladesh-India Ganges Water Treaty Expires Without Extension Agreement",
     "topic_slug": "bangladesh-india-ganges-water-treaty-expiry-stalemate",
@@ -598,5 +478,65 @@
     "title": "ICT Division Bangladesh: Call for Applications for iDEA Project Innovation Seed Grant (Up to BDT 10 Lakh)",
     "topic_slug": "opp-ict-division-idea-grant-bangladesh-deeptech-2027",
     "timestamp": "2026-12-20T04:30:47.811Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+    "title": "China Vows Countermeasures Against Escalating US AI Chip Export Controls Following Congressional Nvidia Scrutiny",
+    "topic_slug": "china-us-ai-chip-export-countermeasures",
+    "timestamp": "2026-12-21T20:57:30.315Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+    "title": "Microsoft Leadership Calls Out Rising 'Cyber Security Tax' Created by Unchecked Generative AI Deployments",
+    "topic_slug": "microsoft-nadella-ai-model-security-tax-warning",
+    "timestamp": "2026-12-21T20:57:30.315Z"
+  },
+  {
+    "url": "https://www.bb.org.bd",
+    "title": "Bangladesh Bank Re-Calibrates Crawling Peg Mid-Band as Gross Forex Reserves Stabilize Under IMF Prudent Benchmark",
+    "topic_slug": "bangladesh-bank-forex-reserves-crawling-peg-corridor",
+    "timestamp": "2026-12-21T20:57:30.315Z"
+  },
+  {
+    "url": "https://etaxnbr.gov.bd",
+    "title": "National Board of Revenue Enforces Automated TIN-Banking Interconnection for Mandatory e-Returns",
+    "topic_slug": "nbr-bangladesh-digital-tax-compliance-crackdown",
+    "timestamp": "2026-12-21T20:57:30.315Z"
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+    "title": "Autonomous Robotics Deployed at Scale in Utility Solar Construction to Overcome Skilled Labor Bottlenecks",
+    "topic_slug": "solar-installation-autonomous-robotics-deployment",
+    "timestamp": "2026-12-21T20:57:30.315Z"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "title": "Anthropic Deploys Frontier LLM for Autonomous Scientific Conjectures Across Genomic and Autoimmune Datasets",
+    "topic_slug": "anthropic-claude-biological-hypothesis-generation",
+    "timestamp": "2026-12-21T20:57:30.315Z"
+  },
+  {
+    "url": "https://www.aljazeera.com/news/2026/12/21",
+    "title": "Specialized Explosive Drones Sever Kerch Strait Rail Artery, Stranding Southern Russian Military Supply Logistics",
+    "topic_slug": "crimean-kerch-bridge-rail-severance-logistics-disruption",
+    "timestamp": "2026-12-21T20:57:30.315Z"
+  },
+  {
+    "url": "https://www.epfl.ch/education/studies/en/summer-fellowship/",
+    "title": "EPFL Summer Research Fellowship in Computer Science & Engineering 2027 Opens for Global Undergraduates",
+    "topic_slug": "opp-epfl-summer-fellowship-engineering-2027",
+    "timestamp": "2026-12-21T20:57:30.315Z"
+  },
+  {
+    "url": "https://en.ritsumei.ac.jp/admissions/monbukagakusho-university-recommendation/",
+    "title": "Japanese Government MEXT University Recommendation Scholarship Opens at Ritsumeikan for STEM Postgrads",
+    "topic_slug": "opp-ritsumeikan-monbukagakusho-mext-scholarship-2027",
+    "timestamp": "2026-12-21T20:57:30.315Z"
+  },
+  {
+    "url": "https://startupbangladesh.vc/challenge-2027",
+    "title": "Bangladesh Startup Summit 2027 Pre-Seed Grant Challenge Invites Deep-Tech and Agri-Tech Hardware Startups",
+    "topic_slug": "opp-bangladesh-startup-summit-seed-grant-challenge-2027",
+    "timestamp": "2026-12-21T20:57:30.315Z"
   }
 ]
