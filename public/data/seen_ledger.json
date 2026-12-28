@@ -1,65 +1,5 @@
 [
   {
-    "url": "https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure",
-    "title": "Massive Immigration API Vulnerability Leaks Millions of Passports Across Six Nations",
-    "topic_slug": "global-border-api-passport-exposure-cyber-audit",
-    "timestamp": "2026-12-12T05:38:09.421Z"
-  },
-  {
-    "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
-    "title": "Discord Drops Electron for 'Phoenix': Re-architecting Desktop Client in Native Rust",
-    "topic_slug": "discord-phoenix-rust-client-ditching-electron",
-    "timestamp": "2026-12-12T05:38:09.421Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
-    "title": "Kyiv and Moscow Signal Tentative Backing for Holiday Ceasefires Amid Severe Strategic Strikes",
-    "topic_slug": "ukraine-russia-holiday-ceasefire-diplomatic-framework",
-    "timestamp": "2026-12-12T05:38:09.421Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
-    "title": "Nvidia CEO Under Congressional Fire Following Admitted Chinese AI Silicon Smuggling",
-    "topic_slug": "nvidia-congressional-inquiry-ai-chip-smuggling-china",
-    "timestamp": "2026-12-12T05:38:09.421Z"
-  },
-  {
-    "url": "https://thefinancialexpress.com.bd/economy/bangladesh/nbr-tightens-e-return-rules",
-    "title": "NBR Hardens Digital e-Return Mandate: Automated Verification Linked with Banking and Utility Records",
-    "topic_slug": "bangladesh-nbr-digital-ereturn-mandatory-tax-compliance",
-    "timestamp": "2026-12-12T05:38:09.421Z"
-  },
-  {
-    "url": "https://www.bb.org.bd/en/index.php/econdata/index",
-    "title": "Bangladesh Bank Fortifies FX Buffer: Net Reserves Hover at $20B as Remittance Flows Rebound",
-    "topic_slug": "bangladesh-bank-bpm6-forex-reserves-crawling-peg-update",
-    "timestamp": "2026-12-12T05:38:09.421Z"
-  },
-  {
-    "url": "https://www.tbsnews.net/economy/bazaar/commodities-continue-be-dearer-328855",
-    "title": "Commerce Ministry and Competition Commission Launch Scrutiny Over Khatunganj Commodity Pricing",
-    "topic_slug": "bangladesh-commerce-ministry-essential-commodities-cartel-scrutiny",
-    "timestamp": "2026-12-12T05:38:09.421Z"
-  },
-  {
-    "url": "https://inf.ethz.ch/studies/summer-research-fellowship.html",
-    "title": "ETH Zurich Student Summer Research Fellowship (SSRF) 2027: Fully Funded Elite CS & Systems Lab Placement",
-    "topic_slug": "opp-eth-zurich-student-summer-research-fellowship-2027",
-    "timestamp": "2026-12-12T05:38:09.421Z"
-  },
-  {
-    "url": "https://www.daad.de/en/study-and-research-in-germany/scholarships/daad-scholarships/",
-    "title": "DAAD WISE Fellowship 2027: Funded STEM Research Placements Across German Public Universities",
-    "topic_slug": "opp-daad-wise-germany-undergraduate-research-internship-2027",
-    "timestamp": "2026-12-12T05:38:09.421Z"
-  },
-  {
-    "url": "https://bhtpa.gov.bd/notices",
-    "title": "BHTPA National Semiconductor VLSI & ASIC Incubation Fellowship 2027: Funded Domestic Advanced Training",
-    "topic_slug": "opp-bangladesh-bhtpa-national-semiconductor-design-fellowship-2027",
-    "timestamp": "2026-12-12T05:38:09.421Z"
-  },
-  {
     "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz",
     "title": "Qatari LNG Vessel Struck in Strait of Hormuz, Triggering Maritime Freight Spikes",
     "topic_slug": "qatar-lng-carrier-strait-of-hormuz-strike",
@@ -658,5 +598,65 @@
     "title": "ICT Division iDEA Project 2027: BDT 10 Lakh Equity-Free Pre-Seed Grants for Student Hardware & Software Startups",
     "topic_slug": "opp-bangladesh-ict-idea-preseed-grant-2027",
     "timestamp": "2026-12-26T05:25:29.682Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+    "title": "Singapore Formally Indicts Megaspeed Over Illicit Nvidia AI Chip Transshipment Network",
+    "topic_slug": "singapore-megaspeed-nvidia-chip-smuggling-indictment",
+    "timestamp": "2026-12-28T22:13:54.504Z"
+  },
+  {
+    "url": "https://www.tbsnews.net",
+    "title": "Bangladesh Bank Accelerates Forensic Audits: 14 Commercial Lenders Face Re-Capitalization and Liquidity Caps",
+    "topic_slug": "bangladesh-bank-forensic-audit-banking-sector-capital-adequacy",
+    "timestamp": "2026-12-28T22:13:54.504Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo",
+    "title": "Border Red Alert Issued Across Bangladesh Following Ousted PM Sheikh Hasina's Vow to Re-Enter",
+    "topic_slug": "bangladesh-hasina-blocked-entry-border-alert-extradition",
+    "timestamp": "2026-12-28T22:13:54.504Z"
+  },
+  {
+    "url": "https://www.tbsnews.net",
+    "title": "BERC and Energy Ministry Finalize Automated Dynamic Fuel Formula for Q1 2027",
+    "topic_slug": "bangladesh-berc-dynamic-fuel-pricing-q1-2027-directive",
+    "timestamp": "2026-12-28T22:13:54.504Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+    "title": "US AI Chip Export Restrictions Move Forward as Executive Branch Declines Veto",
+    "topic_slug": "us-ai-chip-export-curbs-congressional-enactment",
+    "timestamp": "2026-12-28T22:13:54.504Z"
+  },
+  {
+    "url": "https://www.aljazeera.com/news/2026/12/28/serbias-student-backed-saicic-declares-victory-in-presidential-election",
+    "title": "Student-Backed Coalition Sweeps Serbian Presidential Election in Landslide Victory",
+    "topic_slug": "serbia-student-movement-saicic-presidential-victory",
+    "timestamp": "2026-12-28T22:13:54.504Z"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+    "title": "Far-UVC 222-nm Photonic Sterilization Cleared for Public Transit and Dense Infrastructure",
+    "topic_slug": "far-uvc-222nm-pathogen-sterilization-standards",
+    "timestamp": "2026-12-28T22:13:54.504Z"
+  },
+  {
+    "url": "https://www.schwarzmanscholars.org",
+    "title": "Schwarzman Scholars Cohort 2027-2028: Fully Funded Master's Fellowship at Tsinghua University",
+    "topic_slug": "opp-schwarzman-scholars-leadership-fellowship-2027",
+    "timestamp": "2026-12-28T22:13:54.504Z"
+  },
+  {
+    "url": "https://www.riken.jp/en/careers/programs/",
+    "title": "Call for Applications: RIKEN Summer Student Internship 2027 in Wako & Kobe, Japan",
+    "topic_slug": "opp-riken-summer-student-program-japan-2027",
+    "timestamp": "2026-12-28T22:13:54.504Z"
+  },
+  {
+    "url": "https://startupbangladesh.vc",
+    "title": "Startup Bangladesh Limited Launches 'DeepTech Innovation Grant 2027' for Engineering Prototypes",
+    "topic_slug": "opp-startup-bangladesh-deeptech-cohort-2027",
+    "timestamp": "2026-12-28T22:13:54.504Z"
   }
 ]

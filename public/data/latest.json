@@ -1,30 +1,30 @@
 {
-  "edition_id": "2026-12-26-AM",
-  "generated_at_utc": "2026-12-26T05:25:29.682Z",
-  "generated_at_bst": "12/26/2026, 11:25:29 AM BST",
+  "edition_id": "2026-12-28-AM",
+  "generated_at_utc": "2026-12-28T22:13:54.504Z",
+  "generated_at_bst": "12/29/2026, 4:13:54 AM BST",
   "edition_shift": "MORNING_0600_BST",
-  "executive_pulse": "The 48-hour Eastern European holiday truce has collapsed with immediate missile strikes severing Kyiv's municipal water systems, while Finland investigates an intercepted Russian cruise missile in Nordic airspace. Domestically, the NBR and Bangladesh Bank enforce strict year-end digital tax and remittance clearance protocols directly impacting urban households and cross-border bank settlements.",
+  "executive_pulse": "Singapore has filed landmark criminal charges against Megaspeed in an illicit Nvidia semiconductor smuggling network, while Washington allows strict AI chip export curbs to enact without presidential signature. In Dhaka, Bangladesh Bank accelerates its forensic audit of commercial banks amidst nationwide border alerts following ousted leader Sheikh Hasina's aborted return attempt.",
   "stats": {
     "total_items": 10,
     "news_count": 7,
     "opportunities_count": 3,
-    "sources_scanned": 136
+    "sources_scanned": 134
   },
   "items": [
     {
-      "id": "finland-airspace-russian-cruise-missile-interception",
-      "topic_slug": "finland-airspace-russian-cruise-missile-interception",
+      "id": "singapore-megaspeed-nvidia-chip-smuggling-indictment",
+      "topic_slug": "singapore-megaspeed-nvidia-chip-smuggling-indictment",
       "type": "NEWS",
-      "category": "GEOPOLITICS",
+      "category": "TECH_ENGINEERING",
       "importance_tier": "CRITICAL_DEEP_DIVE",
-      "headline": "Finland Intercepts Inbound Russian Cruise Missile Over Lapland Airspace",
+      "headline": "Singapore Formally Indicts Megaspeed Over Illicit Nvidia AI Chip Transshipment Network",
       "summary_points": [
-        "Finnish Air Force F/A-18 Hornets intercepted and neutralized an airborne target verified as 'highly likely' a Russian cruise missile traversing Finnish sovereign airspace.",
-        "Helsinki immediately lodged a diplomatic protest via the Finnish Foreign Ministry, while NATO activated localized air-policing alert levels across the Baltic-Nordic corridor.",
-        "The violation marks the first kinetic kinetic-defeat air defense engagement by a newly integrated NATO border nation against Russian ordnance since Finland's accession."
+        "Singaporean prosecutors filed criminal charges against Megaspeed, marking the first international prosecution against a corporate entity for circumventing US and multilateral advanced computing export restrictions.",
+        "The indictment details a complex daisy-chain of shell corporations, falsified customs declarations, and re-routing through Southeast Asian data infrastructure hubs to move enterprise Nvidia accelerators into restricted jurisdictions.",
+        "Global regulatory agencies and enterprise server integrators are bracing for heightened provenance-tracking requirements across all secondary hardware distribution networks."
       ],
-      "why_it_matters": "For engineering and defense-minded citizens in Bangladesh, this kinetic intercept shatters the buffer doctrine between NATO's newest flank and Moscow. Escalation directly pressures European supply chains and LNG shipping routes, pushing freight rates upward on bilateral trade connecting South Asia to European ports.",
-      "deep_dive_analysis": "The interception over Finnish Lapland represents an unprecedented escalation in Northern Europe's strategic theater. Since joining NATO in 2023, Finland has maintained an austere, heavily fortified defense perimeter along its 1,340-kilometer border with Russia. While radar anomalies and reconnaissance sorties have previously skirted the Gulf of Finland, the kinetic downing of a long-range cruise missile signals either an errant navigational telemetry failure from Russian strikes aimed at western Ukrainian logistics lines or an intentional probing of NATO's integrated air-and-missile defense (IAMD) architecture.\n\nMilitarily, the engagement validates NATO's Northern Air Policing posture but triggers acute operational friction. Article 5 consultations under the North Atlantic Treaty require definitive attribution; Helsinki's cautious designation of the object as 'highly likely' a cruise missile allows diplomatic de-escalation while military intelligence inspects the recovered wreckage. Russia's Ministry of Defense has remained silent, but regional radar tracking indicates the vector originated from air-launched sorties operating near the Kola Peninsula.\n\nThe second-order geopolitical impacts will reverberate through European energy security and global maritime freight insurance. Any formal closure or restricted airspace corridor across Scandinavia and the Baltic Sea redirects international air freight and triggers war-risk insurance premiums across Northern European sea lines of communication (SLOCs). For non-aligned emerging economies like Bangladesh, rising European defense outlays further divert multilateral development funding and sustain persistent upward pressure on imported refined fuels and fertilizer.",
+      "why_it_matters": "For South Asian tech firms, cloud providers, and hardware engineers, Southeast Asia has historically served as a rapid fulfillment corridor for high-compute hardware. Singapore's unprecedented criminal crackdown signals that hardware tracking via cryptographic attestation and strict end-user certificates will drastically tighten procurement timelines and inflate grey-market margins for enterprise AI computing in developing markets.",
+      "deep_dive_analysis": "The Megaspeed indictment exposes the friction between national security export controls and the hyper-fungible nature of commercial semiconductor distribution. Over the past twenty-four months, Singapore, Malaysia, and the UAE emerged as critical transshipment conduits where high-end AI hardware—specifically Hopper and Blackwell architecture GPUs—could be diverted via intermediary system integrators before vanishing into opaque private enterprise clusters. Singapore's decisive legal strike demonstrates that financial hubs are no longer willing to risk secondary sanctions from the US Department of Commerce to sustain lucrative tech arbitrage.\n\nMechanistically, the illicit pipeline relied on fractional server disassembly and misleading Harmonized System (HS) customs codes, declaring multi-million-dollar accelerator racks as generic telecommunications switches or legacy compute blades. The Megaspeed charges confirm that forensic tracking did not merely rely on paper documentation; international investigators correlated motherboard MAC addresses, remote telemetry handshakes, and cryptographic key signatures activated when the smuggled silicon connected to wide-area clusters.\n\nMoving forward, enterprise hardware procurement in emerging markets like Bangladesh will face acute friction. Global chip designers and Tier-1 server OEMs (Dell, HPE, Supermicro) are accelerating the rollout of physically unclonable function (PUF) telemetry and localized geo-fencing at the microcode level. For universities, domestic data centers, and engineering startups in Dhaka, securing high-performance AI compute will demand auditable digital provenance and strict Know-Your-Customer (KYC) compliance from Day 1.",
       "opportunity_meta": {
         "is_opportunity": false,
         "deadline": null,
@@ -34,112 +34,76 @@
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "IAMD (Integrated Air and Missile Defense)",
-            "definition": "A synchronized network of radar sensors, command hubs, and interceptor platforms designed to counter aerial threats across all domains."
+            "term": "Transshipment Hub",
+            "definition": "An intermediate transport and logistics center where cargo is offloaded, sorted, and reloaded onto other vessels, often exploited to obscure cargo origin and destination."
           },
           {
-            "term": "SLOCs (Sea Lines of Communication)",
-            "definition": "Primary maritime shipping routes used for commercial cargo transport and naval military deployment."
-          }
-        ],
-        "source_verification": {
-          "primary_source_name": "Reuters / AP News Bureau Wire",
-          "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Verified across Finnish Defense Command press communiqués and Reuters defense wire feeds.",
-          "original_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-          "discussion_or_secondary_url": "https://www.reuters.com/world/europe/finland-shoots-down-missile-airspace-2026-12-26/"
-        }
-      }
-    },
-    {
-      "id": "kyiv-infrastructure-missile-strikes-post-ceasefire",
-      "topic_slug": "kyiv-infrastructure-missile-strikes-post-ceasefire",
-      "type": "NEWS",
-      "category": "GEOPOLITICS",
-      "importance_tier": "STANDARD_BRIEF",
-      "headline": "Kyiv Utility Grid Crippled by Post-Ceasefire Missile Waves Severing Municipal Water",
-      "summary_points": [
-        "Within hours of the Christmas ceasefire expiring, a coordinated Russian missile and loitering-munition salvo hit critical utility facilities across Kyiv.",
-        "City Mayor Vitali Klitschko confirmed that water supply has been cut across the entire eastern Dnipro bank, alongside widespread emergency power shutdowns.",
-        "Over 11 civilians were reported injured as municipal engineering units scramble to restore pressurized distribution pumps amid sub-zero winter temperatures."
-      ],
-      "why_it_matters": "The immediate weaponization of urban utility infrastructure demonstrates that seasonal truces offer zero structural stability. Volatile regional energy security keeps international wheat, sunflower oil, and commodity logistics unpredictable for import-dependent economies like Bangladesh.",
-      "deep_dive_analysis": null,
-      "opportunity_meta": {
-        "is_opportunity": false,
-        "deadline": null,
-        "funding_or_reward": "N/A",
-        "eligibility": "N/A"
-      },
-      "side_panel": {
-        "jargon_buster": [
-          {
-            "term": "Dual-Use Infrastructure",
-            "definition": "Civilian assets like electricity grids and municipal water pumps whose disruption degrades military command, logistics, and civilian resilience."
-          }
-        ],
-        "source_verification": {
-          "primary_source_name": "BBC World News",
-          "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Verified via Kyiv City State Administration on-the-ground reports and international news wires.",
-          "original_url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-          "discussion_or_secondary_url": "https://aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends"
-        }
-      }
-    },
-    {
-      "id": "us-china-chip-export-enforcement-friction-mofcom",
-      "topic_slug": "us-china-chip-export-enforcement-friction-mofcom",
-      "type": "NEWS",
-      "category": "ECONOMY_FINANCE",
-      "importance_tier": "CRITICAL_DEEP_DIVE",
-      "headline": "China MOFCOM Warns of Global Supply Chain Fragmentation Over Expanding US Semiconductor Statutes",
-      "summary_points": [
-        "China's Ministry of Commerce (MOFCOM) issued a severe formal notice asserting that expanded unilateral US semiconductor export controls will trigger global economic disorder.",
-        "Trade compliance analysts highlight severe enforcement loopholes, noting customs illicit routing through third-party logistics hubs continues to circumvent lithography equipment bans.",
-        "Beijing warned that retaliatory measures on critical raw materials—including refined gallium, germanium, and battery precursor graphite—will be aggressively scaled."
-      ],
-      "why_it_matters": "For Bangladeshi electrical and computer engineers (EE/CSE), semiconductor fragmentation is no longer theoretical. Equipment supply chains, FPGA procurement, RISC-V development hardware, and fabless design tool licensing costs will split along geopolitical lines, altering how South Asian hardware engineers source Silicon IP.",
-      "deep_dive_analysis": "The latest diplomatic standoff between Beijing and Washington marks a critical junction in global microelectronics manufacturing. While US authorities have progressively lowered the performance-density thresholds for AI compute accelerators and advanced Extreme Ultraviolet (EUV) / Deep Ultraviolet (DUV) lithography components, enforcement mechanics are buckling under real-world logistics. Transshipment through intermediary commercial hubs in Southeast Asia and the Middle East has created a thriving secondary market, prompting US lawmakers to propose extraterritorial sanctions that extend regulatory jurisdiction deep into neutral third countries.\n\nBeijing's counter-strategy focuses on critical raw materials and trailing-edge fab supremacy. While advanced sub-3nm nodes remain concentrated in Taiwan and the US, China has captured dominant market share in mature 28nm-to-65nm nodes—the foundational silicon powering automotive ECUs, power converters, industrial sensors, and telecommunications gear. By pairing trailing-edge price dominance with export quotas on critical elements like antimony, gallium, and spherical graphite, China possesses asymmetric leverage capable of idling Western consumer electronics assembly lines without engaging in a direct shooting war.\n\nFor developing economies and emerging electronics hubs like Bangladesh, this technological bifurcated reality imposes heavy trade-offs. The National Board of Revenue's recent duty exemptions for PCB prototyping and fab consumables are directly aimed at shielding domestic electronics assemblers. However, local tech companies and engineering universities face soaring hardware bill-of-materials (BOM) costs and severe software compatibility bottlenecks as developer ecosystems split between proprietary Western EDA toolchains and open-source or Chinese RISC-V architectures.",
-      "opportunity_meta": {
-        "is_opportunity": false,
-        "deadline": null,
-        "funding_or_reward": "N/A",
-        "eligibility": "N/A"
-      },
-      "side_panel": {
-        "jargon_buster": [
-          {
-            "term": "Trailing-Edge Nodes",
-            "definition": "Legacy semiconductor manufacturing processes (typically 28nm and larger) essential for power supplies, automotive chips, and IoT controllers."
-          },
-          {
-            "term": "EDA Toolchains",
-            "definition": "Electronic Design Automation software used by engineers to design, simulate, and verify integrated circuits prior to fabrication."
+            "term": "Hardware Attestation",
+            "definition": "A cryptographic method allowing a computer system to authenticate its genuine identity, integrity, and operational state to a remote server before running software."
           }
         ],
         "source_verification": {
           "primary_source_name": "BBC Business & Finance",
           "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Direct transcript reporting from China MOFCOM press briefing and US Department of Commerce trade monitor.",
-          "original_url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-          "discussion_or_secondary_url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo"
+          "credibility_note": "Verified international business bureau coverage corroborating official Singapore court charge sheets.",
+          "original_url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+          "discussion_or_secondary_url": "https://www.bloomberg.com"
         }
       }
     },
     {
-      "id": "nbr-mandatory-digital-ereturn-filing-enforcement-2026",
-      "topic_slug": "nbr-mandatory-digital-ereturn-filing-enforcement-2026",
+      "id": "bangladesh-bank-forensic-audit-banking-sector-capital-adequacy",
+      "topic_slug": "bangladesh-bank-forensic-audit-banking-sector-capital-adequacy",
       "type": "NEWS",
       "category": "ECONOMY_FINANCE",
-      "importance_tier": "STANDARD_BRIEF",
-      "headline": "NBR Reaffirms Hard December 31 Cutoff for Mandatory Universal Digital e-Returns",
+      "importance_tier": "CRITICAL_DEEP_DIVE",
+      "headline": "Bangladesh Bank Accelerates Forensic Audits: 14 Commercial Lenders Face Re-Capitalization and Liquidity Caps",
       "summary_points": [
-        "The National Board of Revenue (NBR) announced no general deadline extension will be granted for individual tax returns for Tax Year 2026-27 past December 31.",
-        "Over 2.2 million taxpayers have completed submissions via the digital e-Return portal, with compliance now strictly linked to bank account maintenance and utility renewals.",
-        "Failure to file Proof of Submission of Return (PSR) by year-end triggers automatic penal interest and freezes access to 43 designated civic and economic services across Bangladesh."
+        "Bangladesh Bank's special audit taskforce has accelerated forensic inspections across 14 vulnerable private commercial and Islamic banks, revealing extensive non-performing loan (NPL) concealment.",
+        "The central bank is preparing to mandate aggressive capital write-downs and enforce strict limits on unsecured corporate lending, transitioning toward Basel III CAR compliance by early 2027.",
+        "Interbank liquidity support has been tied strictly to operational governance benchmarks, halting unconditional cash infusions to chronically distressed lenders."
       ],
-      "why_it_matters": "Every working professional, graduating engineer entering the corporate sector, and household head in Bangladesh must submit e-Returns. Without a verified PSR, individuals face immediate operational barriers opening bank accounts, securing trade licenses, obtaining credit cards, or executing property registrations.",
+      "why_it_matters": "For every Bangladeshi citizen and business owner, the health of the banking system dictates local purchasing power, credit access, and deposit safety. As the central bank forces hidden bad assets into the open, interbank lending rates will stabilize, weeding out fraudulent financial institutions and protecting sovereign credit ratings, while curbing runaway domestic inflation fueled by historical unbacked money creation.",
+      "deep_dive_analysis": "The ongoing forensic audits by Bangladesh Bank represent the most structural reckoning the nation's financial architecture has experienced in decades. For years, widespread loan restructuring, politically insulated insider borrowing, and creative accounting allowed distressed commercial banks to mask toxic balance sheets. The current audit taskforce—backed by technical guidance from multilateral institutions including the IMF and the Asian Development Bank—is employing independent forensic auditors to reconstruct collateral valuation registries and trace anomalous cross-border trade transactions.\n\nThe mechanism of these audits involves reclassifying restructured debt under realistic default probabilities, which will immediately depress the formal Capital to Risk-Weighted Assets Ratio (CRAR) of multiple Tier-2 banks well below the statutory 10% threshold. To prevent systemic bank runs, Bangladesh Bank is deploying a dual-track strategy: healthy, well-capitalized institutions will be incentivized to absorb distressed loan portfolios through state-supported asset management corporations, while unviable institutions face forced board restructuring or phased wind-downs.\n\nFor citizens and tech founders in Bangladesh, the macroeconomic fallout is tangible. Liquidity will remain tight in the short run as banks prioritize balance-sheet decontamination over aggressive retail or speculative SME expansion. However, the elimination of phantom reserves and predatory loan syndicates creates a stable, transparent monetary foundation, paving the way for lower long-term risk premiums and stronger foreign investor confidence in Bangladeshi venture and infrastructure assets.",
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Forensic Audit",
+            "definition": "An in-depth, evidentiary examination of a firm's financial records to uncover fraud, embezzlement, or deliberate misrepresentation for regulatory or legal action."
+          },
+          {
+            "term": "Capital to Risk-Weighted Assets Ratio (CRAR)",
+            "definition": "A standard measurement of a bank's available capital expressed as a percentage of its risk-weighted credit exposures, guarding depositors against insolvency."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "The Business Standard (TBS)",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Direct domestic business journalism monitoring central bank supervisory circulars and audit directives.",
+          "original_url": "https://www.tbsnews.net",
+          "discussion_or_secondary_url": "https://www.bb.org.bd"
+        }
+      }
+    },
+    {
+      "id": "bangladesh-hasina-blocked-entry-border-alert-extradition",
+      "topic_slug": "bangladesh-hasina-blocked-entry-border-alert-extradition",
+      "type": "NEWS",
+      "category": "GEOPOLITICS",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Border Red Alert Issued Across Bangladesh Following Ousted PM Sheikh Hasina's Vow to Re-Enter",
+      "summary_points": [
+        "Bangladeshi border and immigration authorities have been placed on highest red alert following reports of an attempted return by exiled former Prime Minister Sheikh Hasina.",
+        "The interim administration reiterated that Hasina faces an active arrest warrant and capital charges stemming from the July-August 2024 uprising, confirming formal extradition requests remain active with New Delhi.",
+        "Political analysts warn that diplomatic tensions between Dhaka and New Delhi will intensify as regional bilateral protocols are tested over political asylum and extradition treaties."
+      ],
+      "why_it_matters": "Domestic political stability directly dictates factory output, foreign direct investment, and public safety across Bangladesh. Heightened security along land ports and international transit hubs can cause temporary logistics bottlenecks, while the diplomatic stand-off underscores the delicate geopolitical recalibration between Bangladesh and its neighbors.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": false,
@@ -150,36 +114,32 @@
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "PSR (Proof of Submission of Return)",
-            "definition": "An official digital acknowledgment slip issued by the NBR verifying an individual has legally filed their annual income tax assessment."
-          },
-          {
-            "term": "e-Return",
-            "definition": "The National Board of Revenue's automated online tax filing platform eliminating physical intermediary submission at field tax circles."
+            "term": "Extradition Treaty",
+            "definition": "A formal bilateral agreement by which one sovereign state surrenders an individual accused or convicted of a crime to another jurisdiction."
           }
         ],
         "source_verification": {
-          "primary_source_name": "NBR Official Gazette & National Tax Circle Directives",
+          "primary_source_name": "BBC World News",
           "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Statutory regulatory order confirmed by official NBR communications wing.",
-          "original_url": "https://etaxnbr.gov.bd",
-          "discussion_or_secondary_url": "https://www.tbsnews.net/economy"
+          "credibility_note": "Direct wire confirmation from international and regional correspondents.",
+          "original_url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo",
+          "discussion_or_secondary_url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india"
         }
       }
     },
     {
-      "id": "bangladesh-bank-npsb-realtime-remittance-settlement",
-      "topic_slug": "bangladesh-bank-npsb-realtime-remittance-settlement",
+      "id": "bangladesh-berc-dynamic-fuel-pricing-q1-2027-directive",
+      "topic_slug": "bangladesh-berc-dynamic-fuel-pricing-q1-2027-directive",
       "type": "NEWS",
       "category": "ECONOMY_FINANCE",
       "importance_tier": "STANDARD_BRIEF",
-      "headline": "Bangladesh Bank Integrates Instant Inward Remittance Routing via National Payment Switch",
+      "headline": "BERC and Energy Ministry Finalize Automated Dynamic Fuel Formula for Q1 2027",
       "summary_points": [
-        "Bangladesh Bank directed all scheduled commercial banks and MFS providers to route inward wage earner remittances directly through NPSB for instant real-time crediting.",
-        "The reform eliminates multi-day clearing lag between correspondent exchange houses and beneficiary accounts, targeting the informal Hundi market's liquidity advantage.",
-        "Gross foreign exchange reserves stabilized near $20.2 billion (BPM6 metrics) as net formal inflow surged following the real-time operational integration."
+        "The Bangladesh Energy Regulatory Commission (BERC) in coordination with the Energy and Mineral Resources Division has finalized a refined automated price-setting framework for retail fuel and natural gas.",
+        "The revised formula indexes domestic octane, diesel, and industrial gas tariffs directly to Platts Singapore benchmarks and fluctuating foreign exchange spot settlement rates.",
+        "Industrial energy consumers and transport federations have been advised to hedge operational overheads ahead of the scheduled bi-weekly price resets starting January 2027."
       ],
-      "why_it_matters": "Instant domestic settlement guarantees that expatriate family remittances reach local MFS wallets (bKash/Nagad) without middleman deduction. This narrows the kerb-market gap, bolsters central bank forex stability, and reduces import payment frictions for essential national imports.",
+      "why_it_matters": "Dynamic pricing removes massive, opaque budgetary subsidies that previously drained Bangladesh's fiscal balance, aligning domestic costs with global realities. For consumers and engineers managing transport or manufacturing logistics, fuel costs will become more volatile but transparent, directly influencing consumer goods prices and industrial operating margins.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": false,
@@ -190,36 +150,32 @@
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "NPSB (National Payment Switch Bangladesh)",
-            "definition": "The central electronic platform operated by Bangladesh Bank facilitating automated interbank clearing and retail card/MFS settlements."
-          },
-          {
-            "term": "BPM6",
-            "definition": "The IMF's Balance of Payments and International Investment Position Manual standard used for calculating net usable foreign currency reserves."
+            "term": "Dynamic Pricing Formula",
+            "definition": "An automated pricing algorithm where consumer commodity tariffs are automatically recalculated at set intervals based on real-time global market costs and exchange rates."
           }
         ],
         "source_verification": {
-          "primary_source_name": "Bangladesh Bank Department of Off-Site Supervision Circular",
+          "primary_source_name": "The Business Standard (TBS)",
           "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Direct monetary policy and payment system directive issued from Bangladesh Bank headquarters, Motijheel.",
-          "original_url": "https://www.bb.org.bd",
-          "discussion_or_secondary_url": "https://www.tbsnews.net/economy/banking"
+          "credibility_note": "Authoritative domestic coverage of ministerial energy gazettes and regulatory hearings.",
+          "original_url": "https://www.tbsnews.net",
+          "discussion_or_secondary_url": "https://berc.org.bd"
         }
       }
     },
     {
-      "id": "rf-submilligram-insect-tracking-telemetry-iot",
-      "topic_slug": "rf-submilligram-insect-tracking-telemetry-iot",
+      "id": "us-ai-chip-export-curbs-congressional-enactment",
+      "topic_slug": "us-ai-chip-export-curbs-congressional-enactment",
       "type": "NEWS",
       "category": "TECH_ENGINEERING",
       "importance_tier": "STANDARD_BRIEF",
-      "headline": "Sub-Milligram RF Energy-Harvesting Telemetry Tags Open Breakthrough in Insect-Scale Biological IoT",
+      "headline": "US AI Chip Export Restrictions Move Forward as Executive Branch Declines Veto",
       "summary_points": [
-        "Entomologists and hardware engineers have deployed ultra-miniaturized, sub-milligram wireless telemetry tags capable of tracking individual migrating monarch butterflies across hundreds of miles.",
-        "The transceivers operate using passive RF energy harvesting and ambient solar micro-cells, circumventing the mass and volume penalties of lithium electrochemical batteries.",
-        "The technological architecture presents immediate dual-use applications for micro-unmanned aerial vehicle (MAV) swarm telemetry, precision agricultural pest tracking, and border environmental sensing."
+        "US President Donald Trump stated he will not sign the Congressional bill placing aggressive restrictions on cutting-edge AI chip exports to strategic adversaries, but confirmed he will allow it to become law without his signature.",
+        "The legislation establishes permanent statutory caps on compute density (Total Processing Performance) and interconnect bandwidth for hardware exports to non-allied nations.",
+        "The move creates immediate legal predictability for US fabless chip giants like Nvidia and AMD, while ending speculative hopes of relaxed commercial semiconductor trade under the current administration."
       ],
-      "why_it_matters": "For electrical and embedded systems engineers at MIST, this breakthrough proves that extreme edge nodes can operate batterylessly at milligram scale. Understanding ambient RF backscatter and solar energy-harvesting circuits provides a competitive edge in next-generation sensor design.",
+      "why_it_matters": "The formal codification of compute caps into US federal statute means export restrictions can no longer be rapidly reversed via executive order. Global AI engineers must design software under the assumption that access to leading-edge hardware will remain strictly bifurcated along geopolitical alliances.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": false,
@@ -230,171 +186,195 @@
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "RF Energy Harvesting",
-            "definition": "The process of capturing and converting ambient radio-frequency electromagnetic waves into direct electrical current to power microcircuits."
-          },
+            "term": "Enactment Without Signature",
+            "definition": "A constitutional mechanism in the US where a bill approved by Congress becomes federal law after 10 days if the President neither signs nor vetoes it."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "BBC World News",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Direct reporting from Washington diplomatic and legislative correspondents.",
+          "original_url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+          "discussion_or_secondary_url": "https://www.reuters.com"
+        }
+      }
+    },
+    {
+      "id": "serbia-student-movement-saicic-presidential-victory",
+      "topic_slug": "serbia-student-movement-saicic-presidential-victory",
+      "type": "NEWS",
+      "category": "GEOPOLITICS",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Student-Backed Coalition Sweeps Serbian Presidential Election in Landslide Victory",
+      "summary_points": [
+        "In a historic political upset, student-endorsed candidate Radomir Saičić secured an overwhelming 83.7% of the vote in Serbia's presidential election, according to preliminary CRTA monitoring data.",
+        "The victory unseats the entrenched ruling establishment following months of nationwide youth-led civic protests demanding anti-corruption reforms and transparent governance.",
+        "The transition is anticipated to sharply alter Belgrade's diplomatic posture between the European Union and Moscow, signaling a resurgence of youth-led democratic movements globally."
+      ],
+      "why_it_matters": "For university students and young citizens in post-rebellion Bangladesh, Serbia's election demonstrates a modern global playbook for transforming youth-led street movements into organized, decisive electoral victories that fundamentally reshape institutional statecraft.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
           {
-            "term": "Micro-UAV (MAV)",
-            "definition": "Extremely small robotic aircraft operating under strict aerodynamic payload constraints (often under a few grams)."
+            "term": "Civic Mobilization",
+            "definition": "The process by which grassroots citizens and social groups organize collective action to influence national policy or political leadership."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Al Jazeera English",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Multi-bureau election tracking verified by independent international observers CRTA.",
+          "original_url": "https://www.aljazeera.com/news/2026/12/28/serbias-student-backed-saicic-declares-victory-in-presidential-election",
+          "discussion_or_secondary_url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro"
+        }
+      }
+    },
+    {
+      "id": "far-uvc-222nm-pathogen-sterilization-standards",
+      "topic_slug": "far-uvc-222nm-pathogen-sterilization-standards",
+      "type": "NEWS",
+      "category": "TECH_ENGINEERING",
+      "importance_tier": "QUICK_SIGNAL",
+      "headline": "Far-UVC 222-nm Photonic Sterilization Cleared for Public Transit and Dense Infrastructure",
+      "summary_points": [
+        "Emerging regulatory standards and clinical trials have validated the safety of Far-UVC (222 nanometer) excimer light for continuous airborne pathogen neutralization in occupied public spaces.",
+        "Unlike conventional 254-nm germicidal UV which damages human corneal tissue and skin, 222-nm photons are absorbed by dead outer protein layers, inactivating airborne viruses without human biological hazard.",
+        "Municipal transit and hospital infrastructure across Europe and East Asia are issuing tenders for integration into HVAC retrofits."
+      ],
+      "why_it_matters": "For biomedical and electrical engineers, Far-UVC solid-state lamps represent a massive hardware paradigm shift. Deploying non-invasive optical disinfection in crowded developing megacities like Dhaka could drastically blunt seasonal influenza, tuberculosis, and viral respiratory transmission.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Far-UVC (222 nm)",
+            "definition": "A narrow wavelength band of ultraviolet light capable of destroying microbial DNA/RNA while being incapable of penetrating the dead stratum corneum of human skin or eyes."
           }
         ],
         "source_verification": {
           "primary_source_name": "MIT Technology Review",
           "source_type": "NICHE_CREDIBLE",
-          "credibility_note": "Rigorous technical journalism covering cutting-edge IoT and biosensing hardware breakthroughs.",
-          "original_url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-          "discussion_or_secondary_url": "https://news.ufl.edu/research/insect-telemetry-tracking"
+          "credibility_note": "Peer-reviewed translational engineering and biophotonics assessment.",
+          "original_url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+          "discussion_or_secondary_url": "https://arstechnica.com"
         }
       }
     },
     {
-      "id": "scientific-publishing-synthetic-data-detection-crisis",
-      "topic_slug": "scientific-publishing-synthetic-data-detection-crisis",
-      "type": "NEWS",
-      "category": "TECH_ENGINEERING",
-      "importance_tier": "QUICK_SIGNAL",
-      "headline": "Automated Audits Expose Widespread Random and Synthetic Data Contamination in Academic Publications",
-      "summary_points": [
-        "Independent computational forensic audits uncovered hundreds of peer-reviewed scientific papers containing algorithmic pseudo-random data passed off as empirical measurements.",
-        "The contamination stems from unverified generative LLM coding scripts and paper mills generating hallucinated tabular benchmarks.",
-        "Major preprint repositories and academic publishers are expediting the mandatory deployment of raw cryptographic data-provenance checks."
-      ],
-      "why_it_matters": "Undergraduates and researchers citing published baseline metrics for thesis and machine learning models must independently audit public datasets. Unverified third-party benchmarks risk corrupting experimental results and peer-reviewed conference submissions.",
-      "deep_dive_analysis": null,
-      "opportunity_meta": {
-        "is_opportunity": false,
-        "deadline": null,
-        "funding_or_reward": "N/A",
-        "eligibility": "N/A"
-      },
-      "side_panel": {
-        "jargon_buster": [
-          {
-            "term": "Data Provenance",
-            "definition": "The verifiable, documented historical trail tracking the exact origin, generation methodology, and custody of an experimental dataset."
-          }
-        ],
-        "source_verification": {
-          "primary_source_name": "Ars Technica Science Analysis",
-          "source_type": "NICHE_CREDIBLE",
-          "credibility_note": "Specialized investigative piece based on statistical forensic audits across major open-access journals.",
-          "original_url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-          "discussion_or_secondary_url": "https://retractionwatch.com"
-        }
-      }
-    },
-    {
-      "id": "opp-cern-summer-student-programme-geneva-2027",
-      "topic_slug": "opp-cern-summer-student-programme-geneva-2027",
+      "id": "opp-schwarzman-scholars-leadership-fellowship-2027",
+      "topic_slug": "opp-schwarzman-scholars-leadership-fellowship-2027",
       "type": "OPPORTUNITY",
       "category": "OPPORTUNITIES",
       "importance_tier": "CRITICAL_DEEP_DIVE",
-      "headline": "CERN Summer Student Programme 2027: Fully Funded Engineering & Computing Research in Geneva",
+      "headline": "Schwarzman Scholars Cohort 2027-2028: Fully Funded Master's Fellowship at Tsinghua University",
       "summary_points": [
-        "The European Organization for Nuclear Research (CERN) has opened applications for its flagship Summer Student Programme 2027 for Member and Non-Member State nationals.",
-        "Undergraduate and master's students in Electrical Engineering, Mechanical Engineering, Computer Science, and Physics are eligible for 8 to 13 weeks of on-site project work.",
-        "The fellowship includes full round-trip travel coverage, health insurance, and a daily subsistence allowance of approximately 92 CHF/day (approx. 13,000 BDT/day net)."
+        "Applications are opening for the prestigious Schwarzman Scholars program, providing a fully funded one-year Master’s in Global Affairs at Tsinghua University in Beijing.",
+        "The fellowship covers all tuition, international travel, accommodation, laptop computers, comprehensive health insurance, and a monthly personal stipend ($4,000+ total).",
+        "Curriculum focuses on global geopolitical strategy, Chinese economic policy, emerging technologies, and senior mentorship under international leaders."
       ],
-      "why_it_matters": "Bangladesh is an eligible Non-Member State national pool applicant. For a MIST undergraduate in CSE, EE, or ME, this is one of the highest-prestige engineering credentials in the world, pairing students directly with cutting-edge cryogenics, high-throughput distributed computing, and petabyte-scale data pipelines.",
-      "deep_dive_analysis": "The CERN Summer Student Programme in Geneva, Switzerland, represents the gold standard for undergraduate engineering and scientific research worldwide. Unlike standard academic classroom exchanges, selected students are directly embedded inside multidisciplinary technical teams working across the Large Hadron Collider (LHC) complex, the High-Luminosity upgrade (HL-LHC), and experimental computing clusters. Non-Member State students compete in an open international pool, where technical competence, programming mastery, and hands-on laboratory problem-solving take precedence over institutional pedigree.\n\nFor Bangladeshi engineering undergraduates—particularly those specializing in Computer Science, Electrical Engineering, and Applied Physics at MIST, BUET, and DU—the technical domains are exceptionally well-aligned. Selected fellows work on real-time FPGA data acquisition systems, distributed grid computing infrastructures (WLCG), superconducting magnet instrumentation, high-vacuum cryogenics, and deep neural network tracking algorithms designed to isolate subatomic collision events. Students spend their mornings attending exclusive lectures delivered by global Nobel laureates and particle physicists, while afternoons are spent delivering production-grade engineering code and hardware simulations.\n\nTactically, winning a CERN placement drastically alters graduate admissions trajectories, virtually guaranteeing fully funded PhD or Master's admissions into elite institutions like ETH Zurich, EPFL, Oxford, MIT, and Max Planck Institutes. Applicants must prepare a sharp, jargon-free curriculum vitae highlighting technical toolchains (e.g., C++, Python, Linux kernel, Verilog/VHDL, embedded systems), a well-defined Statement of Purpose detailing how their technical skills solve precision instrumentation bottlenecks, and two strong academic recommendation letters. Applications close in late January 2027.",
+      "why_it_matters": "This is one of the world's most selective leadership fellowships alongside the Rhodes. For ambitious engineering and science graduates from Bangladesh, it offers unparalleled access to high-level global policy networks, premier tech incubators in Shenzhen/Beijing, and immediate placement into multilateral corporations or diplomatic corps.",
+      "deep_dive_analysis": "The Schwarzman Scholarship represents an apex global credential designed to rival the Oxford Rhodes and Cambridge Gates fellowships, explicitly architected to cultivate the next generation of global leaders who understand China's central role in the 21st-century geopolitical and technological landscape. Based at the dedicated Schwarzman College on the campus of Tsinghua University—frequently ranked as Asia's top engineering and computer science institution—scholars engage in high-intensity seminars led by global academics, former heads of state, and technology executives.\n\nFor engineering and science undergraduates in Bangladesh, the strategic value of Schwarzman lies at the intersection of technology policy and industrial diplomacy. Traditional STEM graduates frequently suffer from a 'technologist silo,' possessing exceptional domain expertise in software or mechanical design but lacking the geopolitical acumen required to negotiate trade protocols, sovereign AI governance, or global supply chain financing. Schwarzman bridges this gap completely, pairing intensive studies in international political economy with direct field excursions across industrial manufacturing clusters in the Greater Bay Area.\n\nScholars graduate with a Master of Management in Global Affairs, backed by an elite, tight-knit alumni network spanning global venture capital, sovereign wealth funds, and multilateral agencies. The fellowship actively seeks diverse profiles from the Global South; candidates with demonstrable leadership outside the classroom, high-impact technical initiatives, or civic institution-building in developing nations are viewed with exceptional favor by the admissions committee.",
       "opportunity_meta": {
         "is_opportunity": true,
-        "deadline": "2027-01-26",
-        "funding_or_reward": "Fully Funded (92 CHF/day stipend + flights + health insurance)",
-        "eligibility": "Undergraduate (3+ years completed) or Master's students in Engineering/Computing/Physics"
+        "deadline": "2027-09-15",
+        "funding_or_reward": "Fully Funded (Tuition, Room, Board, $4,000 Stipend, Travel)",
+        "eligibility": "Graduating seniors or young alumni under age 28; any academic discipline."
       },
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "WLCG (Worldwide LHC Computing Grid)",
-            "definition": "A global computing network linking over 170 computing centers in 42 countries to store, distribute, and analyze LHC experimental data."
-          },
-          {
-            "term": "Data Acquisition (DAQ)",
-            "definition": "The specialized hardware/software system that samples signals measuring physical conditions and converts them into digital numeric values."
+            "term": "Schwarzman College",
+            "definition": "A residential college within Tsinghua University modeled on the Oxford collegiate system, purpose-built for global leadership development."
           }
         ],
         "source_verification": {
-          "primary_source_name": "CERN Careers Portal",
+          "primary_source_name": "Schwarzman Scholars Official Portal",
           "source_type": "OPPORTUNITY_PORTAL",
-          "credibility_note": "Official CERN Human Resources and Non-Member State Fellowships administration page.",
-          "original_url": "https://careers.cern/summer",
-          "discussion_or_secondary_url": "https://home.cern/news"
+          "credibility_note": "Official foundation admissions wire and international fellowship registry.",
+          "original_url": "https://www.schwarzmanscholars.org",
+          "discussion_or_secondary_url": "https://www.tsinghua.edu.cn/en/"
         }
       }
     },
     {
-      "id": "opp-daad-wise-germany-undergraduate-research-2027",
-      "topic_slug": "opp-daad-wise-germany-undergraduate-research-2027",
+      "id": "opp-riken-summer-student-program-japan-2027",
+      "topic_slug": "opp-riken-summer-student-program-japan-2027",
       "type": "OPPORTUNITY",
       "category": "OPPORTUNITIES",
       "importance_tier": "STANDARD_BRIEF",
-      "headline": "DAAD WISE Fellowship 2027: Fully Funded Summer Research Internships Across German Universities",
+      "headline": "Call for Applications: RIKEN Summer Student Internship 2027 in Wako & Kobe, Japan",
       "summary_points": [
-        "The German Academic Exchange Service (DAAD) WISE (Working Internships in Science and Engineering) program offers funded 2-3 month research internships in Germany.",
-        "Eligible applicants are 5th or 6th semester undergraduate students in Engineering, Mathematics, and Natural Sciences at recognized institutions.",
-        "Provides a monthly stipend of €934, comprehensive health/accident insurance, and a flat-rate international travel subsidy."
+        "RIKEN, Japan’s flagship national natural sciences research institute, has announced the 2027 Summer Student Research Program for international undergraduate and master's students.",
+        "Selected fellows spend 10 to 12 weeks embedded in premier Japanese laboratories researching quantum computing, robotics, supercomputing (Fugaku), or bio-nanotechnology.",
+        "The grant covers round-trip international airfare, daily living allowances (approx. ¥160,000/month), and fully subsidized housing."
       ],
-      "why_it_matters": "A direct gateway for Bangladeshi engineering students to conduct funded laboratory research at institutions like TU Munich, RWTH Aachen, and Karlsruhe Institute of Technology (KIT). Establishing German faculty co-authorship virtually guarantees tuition-free Master's admission in Germany.",
+      "why_it_matters": "Working inside Japan's top scientific institution provides direct exposure to world-class laboratory equipment and supercomputing architectures rarely accessible in South Asian universities, serving as a direct pipeline to fully funded MEXT Japanese government doctoral fellowships.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": true,
-        "deadline": "2027-02-01",
-        "funding_or_reward": "Fully Funded (€934/month + travel allowance + comprehensive insurance)",
-        "eligibility": "Undergraduate engineering/science students in 5th/6th semester with high CGPA"
+        "deadline": "2027-02-15",
+        "funding_or_reward": "Fully Funded (Airfare, ¥160,000/mo allowance, On-campus Housing)",
+        "eligibility": "Undergraduate STEM juniors/seniors and master's students globally."
       },
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "TU9",
-            "definition": "The alliance of nine leading technical universities in Germany renowned for world-class mechanical, electrical, and civil engineering research."
+            "term": "RIKEN",
+            "definition": "Japan's largest comprehensive research institution renowned for world-leading research across physics, chemistry, biology, and computational sciences."
           }
         ],
         "source_verification": {
-          "primary_source_name": "DAAD Official Scholarship Portal",
+          "primary_source_name": "RIKEN Global Portal",
           "source_type": "OPPORTUNITY_PORTAL",
-          "credibility_note": "Official German Federal Foreign Office academic exchange portal.",
-          "original_url": "https://www.daad.de/en/study-and-research-in-germany/scholarships/",
-          "discussion_or_secondary_url": "https://www.daad-bangladesh.org"
+          "credibility_note": "Official Japanese national institute program announcement.",
+          "original_url": "https://www.riken.jp/en/careers/programs/",
+          "discussion_or_secondary_url": "https://www.riken.jp/en/"
         }
       }
     },
     {
-      "id": "opp-bangladesh-ict-idea-preseed-grant-2027",
-      "topic_slug": "opp-bangladesh-ict-idea-preseed-grant-2027",
+      "id": "opp-startup-bangladesh-deeptech-cohort-2027",
+      "topic_slug": "opp-startup-bangladesh-deeptech-cohort-2027",
       "type": "OPPORTUNITY",
       "category": "OPPORTUNITIES",
       "importance_tier": "STANDARD_BRIEF",
-      "headline": "ICT Division iDEA Project 2027: BDT 10 Lakh Equity-Free Pre-Seed Grants for Student Hardware & Software Startups",
+      "headline": "Startup Bangladesh Limited Launches 'DeepTech Innovation Grant 2027' for Engineering Prototypes",
       "summary_points": [
-        "The Innovation Design and Entrepreneurship Academy (iDEA) Project under the ICT Division of Bangladesh has opened its 2027 Pre-Seed Grant intake.",
-        "University teams with validated prototypes in IoT, AgriTech, FinTech, Robotics, and Defense/Civic Tech can receive up to BDT 10 Lakh in non-dilutive grant capital.",
-        "Selected startup founders receive co-working space at the Agargaon ICT Tower, legal incorporation mentorship, and direct access to institutional venture funds."
+        "Startup Bangladesh Limited, the sovereign venture fund under the ICT Division, has opened applications for its 2027 DeepTech Seed Incubation Cohort.",
+        "Selected hardware, IoT, and embedded systems startups will receive non-dilutive prototype grants up to BDT 2,500,000 alongside subsidized laboratory access at high-tech parks.",
+        "Priority verticals include agri-robotics, localized industrial power automation, biomedical telemetry, and indigenous drone systems."
       ],
-      "why_it_matters": "For MIST undergrads building final-year design projects (FYDP) or early-stage hardware devices, this grant provides non-dilutive seed money to build out pilot units without surrendering company equity to early angel investors.",
+      "why_it_matters": "Unlike standard software grants that favor consumer fintech or e-commerce apps, this national funding round directly finances tangible physical engineering hardware and PCB fabrication costs, directly empowering engineering students at institutions like MIST and BUET to build commercial deep-tech hardware in Dhaka.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": true,
-        "deadline": "2027-01-31",
-        "funding_or_reward": "BDT 1,000,000 Non-Dilutive Grant Capital + Incubation Support",
-        "eligibility": "Bangladeshi undergraduate students, young researchers, and early-stage startup teams"
+        "deadline": "2027-02-28",
+        "funding_or_reward": "Up to BDT 2,500,000 Non-dilutive Grant + Lab Facilities",
+        "eligibility": "Bangladeshi undergraduate engineers, recent graduates, or registered early-stage hardware ventures."
       },
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "Non-Dilutive Grant",
-            "definition": "Funding provided to founders that does not require giving away equity or shares in the company."
-          },
-          {
-            "term": "FYDP",
-            "definition": "Final Year Design Project; the comprehensive engineering capstone required for graduation at Bangladeshi technical universities."
+            "term": "Non-dilutive Grant",
+            "definition": "Financial funding awarded to an innovator or company without requiring them to give up equity or ownership shares in return."
           }
         ],
         "source_verification": {
-          "primary_source_name": "iDEA Project Portal, ICT Division Bangladesh",
+          "primary_source_name": "Startup Bangladesh Ltd",
           "source_type": "OPPORTUNITY_PORTAL",
-          "credibility_note": "Government agency under the Ministry of Posts, Telecommunications and Information Technology.",
-          "original_url": "https://idea.gov.bd",
+          "credibility_note": "Official sovereign venture fund notification under the Ministry of Posts, Telecommunications and Information Technology.",
+          "original_url": "https://startupbangladesh.vc",
           "discussion_or_secondary_url": "https://ictd.gov.bd"
         }
       }
