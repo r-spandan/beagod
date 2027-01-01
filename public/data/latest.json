@@ -1,30 +1,30 @@
 {
-  "edition_id": "2026-12-28-AM",
-  "generated_at_utc": "2026-12-28T22:13:54.504Z",
-  "generated_at_bst": "12/29/2026, 4:13:54 AM BST",
+  "edition_id": "2027-01-01-AM",
+  "generated_at_utc": "2027-01-01T19:39:58.442Z",
+  "generated_at_bst": "1/2/2027, 1:39:58 AM BST",
   "edition_shift": "MORNING_0600_BST",
-  "executive_pulse": "Singapore has filed landmark criminal charges against Megaspeed in an illicit Nvidia semiconductor smuggling network, while Washington allows strict AI chip export curbs to enact without presidential signature. In Dhaka, Bangladesh Bank accelerates its forensic audit of commercial banks amidst nationwide border alerts following ousted leader Sheikh Hasina's aborted return attempt.",
+  "executive_pulse": "The US opens 2027 by dramatically widening its industrial trade barriers with new auto tariffs on Canada and an outright ban on Chinese connected vehicles, while geopolitical tensions escalate in the Caribbean following US strikes on Cuban naval drone facilities. Domestically, escalating retail commodity price pressures in Bangladesh test urban consumer resilience as Bangladesh Bank enforces strict import letter-of-credit monitoring to defend foreign reserves.",
   "stats": {
     "total_items": 10,
     "news_count": 7,
     "opportunities_count": 3,
-    "sources_scanned": 134
+    "sources_scanned": 135
   },
   "items": [
     {
-      "id": "singapore-megaspeed-nvidia-chip-smuggling-indictment",
-      "topic_slug": "singapore-megaspeed-nvidia-chip-smuggling-indictment",
+      "id": "us-canada-china-auto-tariffs-ban-2027",
+      "topic_slug": "us-auto-tariff-escalation-chinese-connected-car-ban",
       "type": "NEWS",
-      "category": "TECH_ENGINEERING",
+      "category": "ECONOMY_FINANCE",
       "importance_tier": "CRITICAL_DEEP_DIVE",
-      "headline": "Singapore Formally Indicts Megaspeed Over Illicit Nvidia AI Chip Transshipment Network",
+      "headline": "US Imposes Punitive Auto Tariffs on Canada and Codifies Comprehensive Ban on Chinese Connected Vehicles",
       "summary_points": [
-        "Singaporean prosecutors filed criminal charges against Megaspeed, marking the first international prosecution against a corporate entity for circumventing US and multilateral advanced computing export restrictions.",
-        "The indictment details a complex daisy-chain of shell corporations, falsified customs declarations, and re-routing through Southeast Asian data infrastructure hubs to move enterprise Nvidia accelerators into restricted jurisdictions.",
-        "Global regulatory agencies and enterprise server integrators are bracing for heightened provenance-tracking requirements across all secondary hardware distribution networks."
+        "The Trump administration inaugurated 2027 by escalating tariffs on automotive imports from Canada while formally signing legislation barring Chinese-manufactured connected and electric vehicles from US domestic infrastructure.",
+        "The measures dismantle key cross-border duty exemptions under the USMCA framework, threatening to fragment North America's tightly integrated just-in-time automotive supply chain.",
+        "National security justifications cite foreign sensor arrays, telemetry transmission vulnerabilities, and subsidized industrial dumping as primary drivers of the sweeping exclusion."
       ],
-      "why_it_matters": "For South Asian tech firms, cloud providers, and hardware engineers, Southeast Asia has historically served as a rapid fulfillment corridor for high-compute hardware. Singapore's unprecedented criminal crackdown signals that hardware tracking via cryptographic attestation and strict end-user certificates will drastically tighten procurement timelines and inflate grey-market margins for enterprise AI computing in developing markets.",
-      "deep_dive_analysis": "The Megaspeed indictment exposes the friction between national security export controls and the hyper-fungible nature of commercial semiconductor distribution. Over the past twenty-four months, Singapore, Malaysia, and the UAE emerged as critical transshipment conduits where high-end AI hardware—specifically Hopper and Blackwell architecture GPUs—could be diverted via intermediary system integrators before vanishing into opaque private enterprise clusters. Singapore's decisive legal strike demonstrates that financial hubs are no longer willing to risk secondary sanctions from the US Department of Commerce to sustain lucrative tech arbitrage.\n\nMechanistically, the illicit pipeline relied on fractional server disassembly and misleading Harmonized System (HS) customs codes, declaring multi-million-dollar accelerator racks as generic telecommunications switches or legacy compute blades. The Megaspeed charges confirm that forensic tracking did not merely rely on paper documentation; international investigators correlated motherboard MAC addresses, remote telemetry handshakes, and cryptographic key signatures activated when the smuggled silicon connected to wide-area clusters.\n\nMoving forward, enterprise hardware procurement in emerging markets like Bangladesh will face acute friction. Global chip designers and Tier-1 server OEMs (Dell, HPE, Supermicro) are accelerating the rollout of physically unclonable function (PUF) telemetry and localized geo-fencing at the microcode level. For universities, domestic data centers, and engineering startups in Dhaka, securing high-performance AI compute will demand auditable digital provenance and strict Know-Your-Customer (KYC) compliance from Day 1.",
+      "why_it_matters": "For engineers and citizens in Bangladesh, this aggressive re-shoring drive accelerates global supply-chain bifurcation. As Chinese EV and hardware makers face total Western market lockouts, they will divert export volumes into South and Southeast Asia with aggressive pricing, while North American inflationary pressure dampens Western consumer purchasing power for developing-nation exports.",
+      "deep_dive_analysis": "The concurrent rollout of Canadian auto tariffs and a statutory embargo on Chinese connected vehicles marks a decisive structural pivot from targeted chip export controls to broad-spectrum industrial protectionism. North America's automotive sector functions on a frictionless, cross-border assembly model where raw materials, powertrains, and sub-assemblies routinely cross the US-Canada border up to six times prior to final assembly. Levying tariffs on Canadian automotive inputs fractures supply-chain parity, instantly inflating production costs for Detroit automakers while triggering retaliatory Canadian trade countermeasures on US agricultural and industrial machinery.\n\nSimultaneously, the complete statutory exclusion of Chinese connected vehicles establishes a precedent where software architecture, vehicle-to-everything (V2X) communications, and telematics systems are treated as active national security liabilities rather than commercial goods. Washington’s determination that embedded automotive sensors, LiDAR, and firmware could transmit spatial and infrastructural telemetry to foreign servers creates an insurmountable barrier for Chinese OEMs. This exclusion cuts Chinese manufacturers off from the world's most lucrative consumer market, forcing them to reallocate vehicle stockpiles and industrial capital toward the Global South, Latin America, and Southeast Asia.\n\nThe second-order macroeconomic impacts will ripple through developing markets like Bangladesh. While lower-cost Chinese EV imports and charging infrastructure will arrive in Dhaka at discounted rates, the escalation in North American consumer prices threatens to prolong elevated US interest rates. A persistently strong US dollar compounds currency depreciation pressure on the Bangladeshi Taka, elevating import costs for industrial raw materials and maintaining high borrowing costs for domestic infrastructure development.",
       "opportunity_meta": {
         "is_opportunity": false,
         "deadline": null,
@@ -34,37 +34,37 @@
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "Transshipment Hub",
-            "definition": "An intermediate transport and logistics center where cargo is offloaded, sorted, and reloaded onto other vessels, often exploited to obscure cargo origin and destination."
+            "term": "USMCA",
+            "definition": "The United States-Mexico-Canada Agreement, a free trade pact that replaced NAFTA to govern tariff-free commerce across North America."
           },
           {
-            "term": "Hardware Attestation",
-            "definition": "A cryptographic method allowing a computer system to authenticate its genuine identity, integrity, and operational state to a remote server before running software."
+            "term": "V2X (Vehicle-to-Everything)",
+            "definition": "Communication systems allowing vehicles to transmit wireless telemetry to other cars, road sensors, grid infrastructure, and remote cloud networks."
           }
         ],
         "source_verification": {
           "primary_source_name": "BBC Business & Finance",
           "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Verified international business bureau coverage corroborating official Singapore court charge sheets.",
-          "original_url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
-          "discussion_or_secondary_url": "https://www.bloomberg.com"
+          "credibility_note": "Direct coverage of international trade policy enactments and macro industrial shifts.",
+          "original_url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+          "discussion_or_secondary_url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o"
         }
       }
     },
     {
-      "id": "bangladesh-bank-forensic-audit-banking-sector-capital-adequacy",
-      "topic_slug": "bangladesh-bank-forensic-audit-banking-sector-capital-adequacy",
+      "id": "cuba-us-shipyard-strikes-drone-proliferation",
+      "topic_slug": "us-military-strikes-havana-naval-shipyard-drones",
       "type": "NEWS",
-      "category": "ECONOMY_FINANCE",
-      "importance_tier": "CRITICAL_DEEP_DIVE",
-      "headline": "Bangladesh Bank Accelerates Forensic Audits: 14 Commercial Lenders Face Re-Capitalization and Liquidity Caps",
+      "category": "GEOPOLITICS",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "US Strikes Havana Naval Facility as Intelligence Cites Chinese Collaboration on Caribbean Drone Systems",
       "summary_points": [
-        "Bangladesh Bank's special audit taskforce has accelerated forensic inspections across 14 vulnerable private commercial and Islamic banks, revealing extensive non-performing loan (NPL) concealment.",
-        "The central bank is preparing to mandate aggressive capital write-downs and enforce strict limits on unsecured corporate lending, transitioning toward Basel III CAR compliance by early 2027.",
-        "Interbank liquidity support has been tied strictly to operational governance benchmarks, halting unconditional cash infusions to chronically distressed lenders."
+        "US precision strikes targeted a major Cuban naval facility and shipyard housing between 30 aerial and 50 maritime unmanned surface/subsurface drones.",
+        "US defense assessments allege that Havana has leveraged dual-use technology and hardware from Chinese defense suppliers to manufacture long-range reconnaissance and strike drones 90 miles off the Florida coast.",
+        "Cuban defense officials denied offensive posturing, insisting the unmanned systems were engineered solely for domestic maritime patrol and coastal defense."
       ],
-      "why_it_matters": "For every Bangladeshi citizen and business owner, the health of the banking system dictates local purchasing power, credit access, and deposit safety. As the central bank forces hidden bad assets into the open, interbank lending rates will stabilize, weeding out fraudulent financial institutions and protecting sovereign credit ratings, while curbing runaway domestic inflation fueled by historical unbacked money creation.",
-      "deep_dive_analysis": "The ongoing forensic audits by Bangladesh Bank represent the most structural reckoning the nation's financial architecture has experienced in decades. For years, widespread loan restructuring, politically insulated insider borrowing, and creative accounting allowed distressed commercial banks to mask toxic balance sheets. The current audit taskforce—backed by technical guidance from multilateral institutions including the IMF and the Asian Development Bank—is employing independent forensic auditors to reconstruct collateral valuation registries and trace anomalous cross-border trade transactions.\n\nThe mechanism of these audits involves reclassifying restructured debt under realistic default probabilities, which will immediately depress the formal Capital to Risk-Weighted Assets Ratio (CRAR) of multiple Tier-2 banks well below the statutory 10% threshold. To prevent systemic bank runs, Bangladesh Bank is deploying a dual-track strategy: healthy, well-capitalized institutions will be incentivized to absorb distressed loan portfolios through state-supported asset management corporations, while unviable institutions face forced board restructuring or phased wind-downs.\n\nFor citizens and tech founders in Bangladesh, the macroeconomic fallout is tangible. Liquidity will remain tight in the short run as banks prioritize balance-sheet decontamination over aggressive retail or speculative SME expansion. However, the elimination of phantom reserves and predatory loan syndicates creates a stable, transparent monetary foundation, paving the way for lower long-term risk premiums and stronger foreign investor confidence in Bangladeshi venture and infrastructure assets.",
+      "why_it_matters": "The Caribbean is becoming an active staging ground for major-power proxy confrontations. Escalating military interventions close to the US homeland increase geopolitical volatility, elevating crude shipping insurance and maritime freight risk indices globally.",
+      "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": false,
         "deadline": null,
@@ -74,180 +74,196 @@
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "Forensic Audit",
-            "definition": "An in-depth, evidentiary examination of a firm's financial records to uncover fraud, embezzlement, or deliberate misrepresentation for regulatory or legal action."
+            "term": "Dual-Use Technology",
+            "definition": "Software, electronics, or equipment designed for commercial civilian purposes that can be readily repurposed into military weapons or intelligence assets."
           },
           {
-            "term": "Capital to Risk-Weighted Assets Ratio (CRAR)",
-            "definition": "A standard measurement of a bank's available capital expressed as a percentage of its risk-weighted credit exposures, guarding depositors against insolvency."
+            "term": "Unmanned Surface Vehicle (USV)",
+            "definition": "Autonomous or remote-controlled naval vessels that operate on the water surface without human crew, often deployed for reconnaissance or explosive strikes."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "BBC World News",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Direct reporting from damaged military sites with corroborated regional diplomatic wires.",
+          "original_url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
+          "discussion_or_secondary_url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report"
+        }
+      }
+    },
+    {
+      "id": "physical-ai-robotics-hardware-bottlenecks-2027",
+      "topic_slug": "physical-ai-robotics-actuator-sim2real-bottleneck",
+      "type": "NEWS",
+      "category": "TECH_ENGINEERING",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Physical AI Meets Hardware Reality: Humanoid Robotics Confronts Actuator and Simulation-to-Reality Plateaus",
+      "summary_points": [
+        "Despite rapid multimodal foundation model breakthroughs in digital environments, commercial physical AI deployments enter 2027 facing acute physical bottlenecks in precision actuators, high-density batteries, and sensor wear.",
+        "The persistent 'sim-to-real' gap—where policies trained across billions of synthetic physics simulations fail when confronting real-world friction and non-rigid deformations—continues to stall autonomous factory floors.",
+        "Supply chain concentrations in harmonic drive gearboxes and rare-earth permanent magnets have created severe component shortages across American and European robotics startups."
+      ],
+      "why_it_matters": "For engineering undergraduates at institutions like MIST, the engineering gold rush is shifting from purely generative language models to mechanical precision engineering, embedded motor control, tactile sensor fusion, and robust sim-to-real domain adaptation.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Sim-to-Real Gap",
+            "definition": "The performance drop observed when a reinforcement learning model trained in virtual physics simulations is deployed onto physical robotic hardware in the messy physical world."
+          },
+          {
+            "term": "Harmonic Drive",
+            "definition": "A specialized strain-wave gear system that provides high reduction ratios with zero backlash, critical for precision robotic joint manipulation."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Ars Technica",
+          "source_type": "NICHE_CREDIBLE",
+          "credibility_note": "Specialized deep-dive into robotics engineering, control theory, and hardware industrialization.",
+          "original_url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+          "discussion_or_secondary_url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/"
+        }
+      }
+    },
+    {
+      "id": "quantum-vortex-soap-bubble-hydrodynamics",
+      "topic_slug": "hydrodynamic-analogs-quantum-turbulence-modeling",
+      "type": "NEWS",
+      "category": "TECH_ENGINEERING",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Physicists Model Quantum Turbulence and Exotic Vortices Using Macroscopic Soap Bubble Hydrodynamics",
+      "summary_points": [
+        "Applied physicists demonstrated that two-dimensional fluid mechanics of thin soap films flowing past obstacles mathematically map onto the Gross-Pitaevskii equations governing superfluids.",
+        "The macroscopic hydrodynamic analog enables direct optical observation of vortex nucleation, shedding, and decay without requiring dilution refrigerators or sub-Kelvin liquid helium apparatus.",
+        "The model provides accessible experimental testbeds for verifying topological defect dynamics relevant to superconducting circuitry and quantum fluid computing architectures."
+      ],
+      "why_it_matters": "This breakthrough proves that high-level quantum topological phenomena can be investigated using low-cost optical and fluid mechanics setups, unlocking accessible experimental research pathways for resource-constrained engineering laboratories in developing nations.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Gross-Pitaevskii Equation",
+            "definition": "A non-linear Schrödinger differential equation used in quantum physics to describe the ground state of identical bosons in a Bose-Einstein condensate."
+          },
+          {
+            "term": "Topological Defect",
+            "definition": "Disruptions or singular vortex knots in an ordered medium that cannot be removed via smooth continuous physical deformations."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Ars Technica Science",
+          "source_type": "NICHE_CREDIBLE",
+          "credibility_note": "Peer-reviewed physics and computational mechanics reporting.",
+          "original_url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+          "discussion_or_secondary_url": "https://news.google.com"
+        }
+      }
+    },
+    {
+      "id": "bangladesh-khatunganj-commodity-price-spike",
+      "topic_slug": "bangladesh-khatunganj-essential-commodities-inflation-rally",
+      "type": "NEWS",
+      "category": "ECONOMY_FINANCE",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Wholesale Manipulation and Import Costs Drive Fresh Surge in Bangladesh Essential Commodity Prices",
+      "summary_points": [
+        "Wholesale commodity prices in Chattogram's Khatunganj hub registered sharp jumps, raising pulses by Tk 110-200 per maund, translating to retail hikes of Tk 5-10 per kg across Dhaka wet markets for lentils, sugar, and flour.",
+        "Packaged edible oil jumped to Tk 760 for a 5-liter container, while broiler chicken surged toward Tk 180 per kg, sharply compressing purchasing power for middle- and fixed-income households.",
+        "While importers cite international booking rates and elevated shipping freights, wholesale merchant associations allege speculative hoarding and market syndication, prompting calls for strict administrative market surveillance."
+      ],
+      "why_it_matters": "Food expenditure accounts for over 50% of monthly budgets for average urban households in Bangladesh. Unchecked wholesale markups directly erode real disposable incomes, tightening family budgets and forcing students and young professionals to navigate escalating cost-of-living constraints.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Khatunganj",
+            "definition": "The largest wholesale trading hub in Chattogram, Bangladesh, which sets national spot prices for imported consumer staples and agricultural commodities."
+          },
+          {
+            "term": "Maund",
+            "definition": "A traditional South Asian unit of mass historically standardized in Bangladesh at approximately 37.32 kilograms."
           }
         ],
         "source_verification": {
           "primary_source_name": "The Business Standard (TBS)",
           "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Direct domestic business journalism monitoring central bank supervisory circulars and audit directives.",
-          "original_url": "https://www.tbsnews.net",
+          "credibility_note": "Authoritative domestic coverage of supply chains, market syndication, and national consumer price indices.",
+          "original_url": "https://www.tbsnews.net/economy/bazaar/commodities-continue-be-dearer-328855",
+          "discussion_or_secondary_url": "https://www.tbsnews.net"
+        }
+      }
+    },
+    {
+      "id": "bangladesh-bank-lc-margin-forex-defense-q1-2027",
+      "topic_slug": "bangladesh-bank-tightens-import-lc-forex-reserves",
+      "type": "NEWS",
+      "category": "ECONOMY_FINANCE",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Bangladesh Bank Directs 100% Cash Margins on Luxury Imports to Shield Forex Reserves in Q1 2027",
+      "summary_points": [
+        "Bangladesh Bank issued an enforcement circular requiring commercial scheduled banks to maintain up to 100% cash margins for opening Letters of Credit (LCs) on non-essential and luxury consumer imports.",
+        "The macroprudential measure is designed to curb unnecessary dollar outflows and preserve gross international reserves above the revised $20 billion IMF threshold amid scheduled foreign debt amortization obligations.",
+        "Exceptions remain strictly enforced for essential industrial capital machinery, fertilizer, petroleum, and raw materials bound for 100% export-oriented readymade garment (RMG) factories."
+      ],
+      "why_it_matters": "This central bank directive prevents sharp depreciation of the Bangladeshi Taka against the US dollar. For tech consumers and engineering students, however, it means retail prices for imported laptops, components, smartphones, and lab hardware will stay elevated with tighter local availability.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "LC Cash Margin",
+            "definition": "The percentage of the total import value that a buyer must deposit upfront in cash with the bank before the bank issues a credit guarantee to foreign sellers."
+          },
+          {
+            "term": "Debt Amortization",
+            "definition": "The scheduled, periodic repayment of the principal and interest on outstanding foreign and institutional loans."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "The Business Standard / Bangladesh Bank Dispatches",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Direct central banking regulatory circular and fiscal reserve reporting.",
+          "original_url": "https://www.tbsnews.net/economy/banking",
           "discussion_or_secondary_url": "https://www.bb.org.bd"
         }
       }
     },
     {
-      "id": "bangladesh-hasina-blocked-entry-border-alert-extradition",
-      "topic_slug": "bangladesh-hasina-blocked-entry-border-alert-extradition",
+      "id": "uk-generational-tobacco-sales-ban-enacted",
+      "topic_slug": "uk-generational-tobacco-smoking-ban-law-enactment",
       "type": "NEWS",
       "category": "GEOPOLITICS",
-      "importance_tier": "STANDARD_BRIEF",
-      "headline": "Border Red Alert Issued Across Bangladesh Following Ousted PM Sheikh Hasina's Vow to Re-Enter",
-      "summary_points": [
-        "Bangladeshi border and immigration authorities have been placed on highest red alert following reports of an attempted return by exiled former Prime Minister Sheikh Hasina.",
-        "The interim administration reiterated that Hasina faces an active arrest warrant and capital charges stemming from the July-August 2024 uprising, confirming formal extradition requests remain active with New Delhi.",
-        "Political analysts warn that diplomatic tensions between Dhaka and New Delhi will intensify as regional bilateral protocols are tested over political asylum and extradition treaties."
-      ],
-      "why_it_matters": "Domestic political stability directly dictates factory output, foreign direct investment, and public safety across Bangladesh. Heightened security along land ports and international transit hubs can cause temporary logistics bottlenecks, while the diplomatic stand-off underscores the delicate geopolitical recalibration between Bangladesh and its neighbors.",
-      "deep_dive_analysis": null,
-      "opportunity_meta": {
-        "is_opportunity": false,
-        "deadline": null,
-        "funding_or_reward": "N/A",
-        "eligibility": "N/A"
-      },
-      "side_panel": {
-        "jargon_buster": [
-          {
-            "term": "Extradition Treaty",
-            "definition": "A formal bilateral agreement by which one sovereign state surrenders an individual accused or convicted of a crime to another jurisdiction."
-          }
-        ],
-        "source_verification": {
-          "primary_source_name": "BBC World News",
-          "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Direct wire confirmation from international and regional correspondents.",
-          "original_url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo",
-          "discussion_or_secondary_url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india"
-        }
-      }
-    },
-    {
-      "id": "bangladesh-berc-dynamic-fuel-pricing-q1-2027-directive",
-      "topic_slug": "bangladesh-berc-dynamic-fuel-pricing-q1-2027-directive",
-      "type": "NEWS",
-      "category": "ECONOMY_FINANCE",
-      "importance_tier": "STANDARD_BRIEF",
-      "headline": "BERC and Energy Ministry Finalize Automated Dynamic Fuel Formula for Q1 2027",
-      "summary_points": [
-        "The Bangladesh Energy Regulatory Commission (BERC) in coordination with the Energy and Mineral Resources Division has finalized a refined automated price-setting framework for retail fuel and natural gas.",
-        "The revised formula indexes domestic octane, diesel, and industrial gas tariffs directly to Platts Singapore benchmarks and fluctuating foreign exchange spot settlement rates.",
-        "Industrial energy consumers and transport federations have been advised to hedge operational overheads ahead of the scheduled bi-weekly price resets starting January 2027."
-      ],
-      "why_it_matters": "Dynamic pricing removes massive, opaque budgetary subsidies that previously drained Bangladesh's fiscal balance, aligning domestic costs with global realities. For consumers and engineers managing transport or manufacturing logistics, fuel costs will become more volatile but transparent, directly influencing consumer goods prices and industrial operating margins.",
-      "deep_dive_analysis": null,
-      "opportunity_meta": {
-        "is_opportunity": false,
-        "deadline": null,
-        "funding_or_reward": "N/A",
-        "eligibility": "N/A"
-      },
-      "side_panel": {
-        "jargon_buster": [
-          {
-            "term": "Dynamic Pricing Formula",
-            "definition": "An automated pricing algorithm where consumer commodity tariffs are automatically recalculated at set intervals based on real-time global market costs and exchange rates."
-          }
-        ],
-        "source_verification": {
-          "primary_source_name": "The Business Standard (TBS)",
-          "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Authoritative domestic coverage of ministerial energy gazettes and regulatory hearings.",
-          "original_url": "https://www.tbsnews.net",
-          "discussion_or_secondary_url": "https://berc.org.bd"
-        }
-      }
-    },
-    {
-      "id": "us-ai-chip-export-curbs-congressional-enactment",
-      "topic_slug": "us-ai-chip-export-curbs-congressional-enactment",
-      "type": "NEWS",
-      "category": "TECH_ENGINEERING",
-      "importance_tier": "STANDARD_BRIEF",
-      "headline": "US AI Chip Export Restrictions Move Forward as Executive Branch Declines Veto",
-      "summary_points": [
-        "US President Donald Trump stated he will not sign the Congressional bill placing aggressive restrictions on cutting-edge AI chip exports to strategic adversaries, but confirmed he will allow it to become law without his signature.",
-        "The legislation establishes permanent statutory caps on compute density (Total Processing Performance) and interconnect bandwidth for hardware exports to non-allied nations.",
-        "The move creates immediate legal predictability for US fabless chip giants like Nvidia and AMD, while ending speculative hopes of relaxed commercial semiconductor trade under the current administration."
-      ],
-      "why_it_matters": "The formal codification of compute caps into US federal statute means export restrictions can no longer be rapidly reversed via executive order. Global AI engineers must design software under the assumption that access to leading-edge hardware will remain strictly bifurcated along geopolitical alliances.",
-      "deep_dive_analysis": null,
-      "opportunity_meta": {
-        "is_opportunity": false,
-        "deadline": null,
-        "funding_or_reward": "N/A",
-        "eligibility": "N/A"
-      },
-      "side_panel": {
-        "jargon_buster": [
-          {
-            "term": "Enactment Without Signature",
-            "definition": "A constitutional mechanism in the US where a bill approved by Congress becomes federal law after 10 days if the President neither signs nor vetoes it."
-          }
-        ],
-        "source_verification": {
-          "primary_source_name": "BBC World News",
-          "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Direct reporting from Washington diplomatic and legislative correspondents.",
-          "original_url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
-          "discussion_or_secondary_url": "https://www.reuters.com"
-        }
-      }
-    },
-    {
-      "id": "serbia-student-movement-saicic-presidential-victory",
-      "topic_slug": "serbia-student-movement-saicic-presidential-victory",
-      "type": "NEWS",
-      "category": "GEOPOLITICS",
-      "importance_tier": "STANDARD_BRIEF",
-      "headline": "Student-Backed Coalition Sweeps Serbian Presidential Election in Landslide Victory",
-      "summary_points": [
-        "In a historic political upset, student-endorsed candidate Radomir Saičić secured an overwhelming 83.7% of the vote in Serbia's presidential election, according to preliminary CRTA monitoring data.",
-        "The victory unseats the entrenched ruling establishment following months of nationwide youth-led civic protests demanding anti-corruption reforms and transparent governance.",
-        "The transition is anticipated to sharply alter Belgrade's diplomatic posture between the European Union and Moscow, signaling a resurgence of youth-led democratic movements globally."
-      ],
-      "why_it_matters": "For university students and young citizens in post-rebellion Bangladesh, Serbia's election demonstrates a modern global playbook for transforming youth-led street movements into organized, decisive electoral victories that fundamentally reshape institutional statecraft.",
-      "deep_dive_analysis": null,
-      "opportunity_meta": {
-        "is_opportunity": false,
-        "deadline": null,
-        "funding_or_reward": "N/A",
-        "eligibility": "N/A"
-      },
-      "side_panel": {
-        "jargon_buster": [
-          {
-            "term": "Civic Mobilization",
-            "definition": "The process by which grassroots citizens and social groups organize collective action to influence national policy or political leadership."
-          }
-        ],
-        "source_verification": {
-          "primary_source_name": "Al Jazeera English",
-          "source_type": "MAJOR_OUTLET",
-          "credibility_note": "Multi-bureau election tracking verified by independent international observers CRTA.",
-          "original_url": "https://www.aljazeera.com/news/2026/12/28/serbias-student-backed-saicic-declares-victory-in-presidential-election",
-          "discussion_or_secondary_url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro"
-        }
-      }
-    },
-    {
-      "id": "far-uvc-222nm-pathogen-sterilization-standards",
-      "topic_slug": "far-uvc-222nm-pathogen-sterilization-standards",
-      "type": "NEWS",
-      "category": "TECH_ENGINEERING",
       "importance_tier": "QUICK_SIGNAL",
-      "headline": "Far-UVC 222-nm Photonic Sterilization Cleared for Public Transit and Dense Infrastructure",
+      "headline": "UK Formally Enacts Milestone Generational Smoking Ban Prohibiting Tobacco Sales to Anyone Born After 2008",
       "summary_points": [
-        "Emerging regulatory standards and clinical trials have validated the safety of Far-UVC (222 nanometer) excimer light for continuous airborne pathogen neutralization in occupied public spaces.",
-        "Unlike conventional 254-nm germicidal UV which damages human corneal tissue and skin, 222-nm photons are absorbed by dead outer protein layers, inactivating airborne viruses without human biological hazard.",
-        "Municipal transit and hospital infrastructure across Europe and East Asia are issuing tenders for integration into HVAC retrofits."
+        "A historic public health statute took effect in the United Kingdom on January 1, 2027, making it permanently illegal to sell tobacco products to anyone turning 18 this year or born after January 1, 2009.",
+        "The legislation establishes an annually rising minimum legal purchase age, effectively phasing out legal commercial cigarette access for an entire rising generation.",
+        "Public health economists predict the policy will slash National Health Service (NHS) oncology and cardiovascular burdens, serving as a global regulatory benchmark for preventive public policy."
       ],
-      "why_it_matters": "For biomedical and electrical engineers, Far-UVC solid-state lamps represent a massive hardware paradigm shift. Deploying non-invasive optical disinfection in crowded developing megacities like Dhaka could drastically blunt seasonal influenza, tuberculosis, and viral respiratory transmission.",
+      "why_it_matters": "The UK’s bold regulatory mechanism establishes a viable legal precedent for long-term state-level behavioral interventions. As developing countries grapple with non-communicable disease burdens, expect multilateral health agencies to pressure South Asian health ministries to evaluate similar phased generational bans.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": false,
@@ -258,124 +274,124 @@
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "Far-UVC (222 nm)",
-            "definition": "A narrow wavelength band of ultraviolet light capable of destroying microbial DNA/RNA while being incapable of penetrating the dead stratum corneum of human skin or eyes."
+            "term": "Generational Ban",
+            "definition": "A regulatory framework where an activity or product is banned based on an unchanging birthdate cutoff rather than a static age threshold."
           }
         ],
         "source_verification": {
-          "primary_source_name": "MIT Technology Review",
-          "source_type": "NICHE_CREDIBLE",
-          "credibility_note": "Peer-reviewed translational engineering and biophotonics assessment.",
-          "original_url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
-          "discussion_or_secondary_url": "https://arstechnica.com"
+          "primary_source_name": "BBC World News / AP News Wire",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Official statutory enactment coverage across British and European legislative monitors.",
+          "original_url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
+          "discussion_or_secondary_url": "https://news.google.com"
         }
       }
     },
     {
-      "id": "opp-schwarzman-scholars-leadership-fellowship-2027",
-      "topic_slug": "opp-schwarzman-scholars-leadership-fellowship-2027",
-      "type": "OPPORTUNITY",
-      "category": "OPPORTUNITIES",
-      "importance_tier": "CRITICAL_DEEP_DIVE",
-      "headline": "Schwarzman Scholars Cohort 2027-2028: Fully Funded Master's Fellowship at Tsinghua University",
-      "summary_points": [
-        "Applications are opening for the prestigious Schwarzman Scholars program, providing a fully funded one-year Master’s in Global Affairs at Tsinghua University in Beijing.",
-        "The fellowship covers all tuition, international travel, accommodation, laptop computers, comprehensive health insurance, and a monthly personal stipend ($4,000+ total).",
-        "Curriculum focuses on global geopolitical strategy, Chinese economic policy, emerging technologies, and senior mentorship under international leaders."
-      ],
-      "why_it_matters": "This is one of the world's most selective leadership fellowships alongside the Rhodes. For ambitious engineering and science graduates from Bangladesh, it offers unparalleled access to high-level global policy networks, premier tech incubators in Shenzhen/Beijing, and immediate placement into multilateral corporations or diplomatic corps.",
-      "deep_dive_analysis": "The Schwarzman Scholarship represents an apex global credential designed to rival the Oxford Rhodes and Cambridge Gates fellowships, explicitly architected to cultivate the next generation of global leaders who understand China's central role in the 21st-century geopolitical and technological landscape. Based at the dedicated Schwarzman College on the campus of Tsinghua University—frequently ranked as Asia's top engineering and computer science institution—scholars engage in high-intensity seminars led by global academics, former heads of state, and technology executives.\n\nFor engineering and science undergraduates in Bangladesh, the strategic value of Schwarzman lies at the intersection of technology policy and industrial diplomacy. Traditional STEM graduates frequently suffer from a 'technologist silo,' possessing exceptional domain expertise in software or mechanical design but lacking the geopolitical acumen required to negotiate trade protocols, sovereign AI governance, or global supply chain financing. Schwarzman bridges this gap completely, pairing intensive studies in international political economy with direct field excursions across industrial manufacturing clusters in the Greater Bay Area.\n\nScholars graduate with a Master of Management in Global Affairs, backed by an elite, tight-knit alumni network spanning global venture capital, sovereign wealth funds, and multilateral agencies. The fellowship actively seeks diverse profiles from the Global South; candidates with demonstrable leadership outside the classroom, high-impact technical initiatives, or civic institution-building in developing nations are viewed with exceptional favor by the admissions committee.",
-      "opportunity_meta": {
-        "is_opportunity": true,
-        "deadline": "2027-09-15",
-        "funding_or_reward": "Fully Funded (Tuition, Room, Board, $4,000 Stipend, Travel)",
-        "eligibility": "Graduating seniors or young alumni under age 28; any academic discipline."
-      },
-      "side_panel": {
-        "jargon_buster": [
-          {
-            "term": "Schwarzman College",
-            "definition": "A residential college within Tsinghua University modeled on the Oxford collegiate system, purpose-built for global leadership development."
-          }
-        ],
-        "source_verification": {
-          "primary_source_name": "Schwarzman Scholars Official Portal",
-          "source_type": "OPPORTUNITY_PORTAL",
-          "credibility_note": "Official foundation admissions wire and international fellowship registry.",
-          "original_url": "https://www.schwarzmanscholars.org",
-          "discussion_or_secondary_url": "https://www.tsinghua.edu.cn/en/"
-        }
-      }
-    },
-    {
-      "id": "opp-riken-summer-student-program-japan-2027",
-      "topic_slug": "opp-riken-summer-student-program-japan-2027",
+      "id": "opp-epfl-summer-fellowship-switzerland-2027",
+      "topic_slug": "opp-epfl-summer-research-internship-fellowship-2027",
       "type": "OPPORTUNITY",
       "category": "OPPORTUNITIES",
       "importance_tier": "STANDARD_BRIEF",
-      "headline": "Call for Applications: RIKEN Summer Student Internship 2027 in Wako & Kobe, Japan",
+      "headline": "EPFL Summer Research Fellowship 2027: Fully Funded Laboratory Placements in Switzerland for Engineering & CS Students",
       "summary_points": [
-        "RIKEN, Japan’s flagship national natural sciences research institute, has announced the 2027 Summer Student Research Program for international undergraduate and master's students.",
-        "Selected fellows spend 10 to 12 weeks embedded in premier Japanese laboratories researching quantum computing, robotics, supercomputing (Fugaku), or bio-nanotechnology.",
-        "The grant covers round-trip international airfare, daily living allowances (approx. ¥160,000/month), and fully subsidized housing."
+        "The École Polytechnique Fédérale de Lausanne (EPFL) has opened calls for its prestigious international summer research program in Lausanne, Switzerland, running for up to three months in summer 2027.",
+        "Selected fellows work embedded within cutting-edge EPFL research units across Computer Science, Electrical Engineering, Microengineering, Robotics, and Materials Science.",
+        "Award covers a monthly living stipend of CHF 1,800 (~BDT 240,000/month), international return airfare, and comprehensive housing arrangements in Lausanne."
       ],
-      "why_it_matters": "Working inside Japan's top scientific institution provides direct exposure to world-class laboratory equipment and supercomputing architectures rarely accessible in South Asian universities, serving as a direct pipeline to fully funded MEXT Japanese government doctoral fellowships.",
+      "why_it_matters": "EPFL is consistently ranked among the world's top 10 engineering institutions. Securing an undergraduate research fellowship here provides MIST and Bangladeshi engineering students an elite gateway into European doctoral pipelines and top-tier industrial R&D roles.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": true,
-        "deadline": "2027-02-15",
-        "funding_or_reward": "Fully Funded (Airfare, ¥160,000/mo allowance, On-campus Housing)",
-        "eligibility": "Undergraduate STEM juniors/seniors and master's students globally."
+        "deadline": "2027-01-31",
+        "funding_or_reward": "Fully Funded (CHF 1,800/month + Return Airfare + Housing)",
+        "eligibility": "Undergraduate & Master's students in Computer Science, EE, Mech, Robotics, or Data Science"
       },
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "RIKEN",
-            "definition": "Japan's largest comprehensive research institution renowned for world-leading research across physics, chemistry, biology, and computational sciences."
+            "term": "EPFL",
+            "definition": "École Polytechnique Fédérale de Lausanne, one of Switzerland's two premier federal institutes of technology renowned for engineering and applied sciences."
           }
         ],
         "source_verification": {
-          "primary_source_name": "RIKEN Global Portal",
+          "primary_source_name": "EPFL Official Academic Portal",
           "source_type": "OPPORTUNITY_PORTAL",
-          "credibility_note": "Official Japanese national institute program announcement.",
-          "original_url": "https://www.riken.jp/en/careers/programs/",
-          "discussion_or_secondary_url": "https://www.riken.jp/en/"
+          "credibility_note": "Verified Swiss federal academic institution summer fellowship registry.",
+          "original_url": "https://www.epfl.ch/education/studies/en/summer-research-fellowship/",
+          "discussion_or_secondary_url": "https://summer.epfl.ch"
         }
       }
     },
     {
-      "id": "opp-startup-bangladesh-deeptech-cohort-2027",
-      "topic_slug": "opp-startup-bangladesh-deeptech-cohort-2027",
+      "id": "opp-amgen-scholars-asia-tokyo-kyoto-2027",
+      "topic_slug": "opp-amgen-scholars-summer-research-japan-asia-2027",
       "type": "OPPORTUNITY",
       "category": "OPPORTUNITIES",
       "importance_tier": "STANDARD_BRIEF",
-      "headline": "Startup Bangladesh Limited Launches 'DeepTech Innovation Grant 2027' for Engineering Prototypes",
+      "headline": "Amgen Scholars Asia Program 2027: Fully Funded Summer Research at University of Tokyo and Kyoto University",
       "summary_points": [
-        "Startup Bangladesh Limited, the sovereign venture fund under the ICT Division, has opened applications for its 2027 DeepTech Seed Incubation Cohort.",
-        "Selected hardware, IoT, and embedded systems startups will receive non-dilutive prototype grants up to BDT 2,500,000 alongside subsidized laboratory access at high-tech parks.",
-        "Priority verticals include agri-robotics, localized industrial power automation, biomedical telemetry, and indigenous drone systems."
+        "The Amgen Foundation is accepting applications for the 2027 Asia cohort, providing undergraduate researchers hands-on immersion in biotechnology, bioengineering, chemical engineering, and computational biology.",
+        "Hosted at premier Japanese partner institutions—including the University of Tokyo and Kyoto University—fellows spend 8-10 weeks conducting full-time mentored laboratory research.",
+        "The award provides complete roundtrip international flights, furnished campus accommodation, a competitive living allowance (JPY 250,000+), and participation in the annual Amgen Scholars Asia Symposium."
       ],
-      "why_it_matters": "Unlike standard software grants that favor consumer fintech or e-commerce apps, this national funding round directly finances tangible physical engineering hardware and PCB fabrication costs, directly empowering engineering students at institutions like MIST and BUET to build commercial deep-tech hardware in Dhaka.",
+      "why_it_matters": "This fellowship eliminates all financial barriers to tier-1 research for Bangladeshi science and engineering undergraduates. It offers direct mentorship under world-class PIs in advanced biomaterials, computational genomics, and nanoscale engineering.",
       "deep_dive_analysis": null,
       "opportunity_meta": {
         "is_opportunity": true,
-        "deadline": "2027-02-28",
-        "funding_or_reward": "Up to BDT 2,500,000 Non-dilutive Grant + Lab Facilities",
-        "eligibility": "Bangladeshi undergraduate engineers, recent graduates, or registered early-stage hardware ventures."
+        "deadline": "2027-02-01",
+        "funding_or_reward": "Fully Funded (Airfare + Accommodation + JPY 250,000+ Stipend)",
+        "eligibility": "Undergraduates globally with at least 1 semester remaining; Biomedical, Chem, EE, or CS majors"
       },
       "side_panel": {
         "jargon_buster": [
           {
-            "term": "Non-dilutive Grant",
-            "definition": "Financial funding awarded to an innovator or company without requiring them to give up equity or ownership shares in return."
+            "term": "PI (Principal Investigator)",
+            "definition": "The lead scientist or engineering professor responsible for directing a specific academic laboratory and its research grants."
           }
         ],
         "source_verification": {
-          "primary_source_name": "Startup Bangladesh Ltd",
+          "primary_source_name": "Amgen Scholars Global Program Office",
           "source_type": "OPPORTUNITY_PORTAL",
-          "credibility_note": "Official sovereign venture fund notification under the Ministry of Posts, Telecommunications and Information Technology.",
-          "original_url": "https://startupbangladesh.vc",
-          "discussion_or_secondary_url": "https://ictd.gov.bd"
+          "credibility_note": "International biomedical and scientific research philanthropy program.",
+          "original_url": "https://amgenscholars.com/asia-program/",
+          "discussion_or_secondary_url": "https://amgenscholars.com"
+        }
+      }
+    },
+    {
+      "id": "opp-ieee-photonics-undergraduate-scholarship-2027",
+      "topic_slug": "opp-ieee-photonics-research-scholarship-grant-2027",
+      "type": "OPPORTUNITY",
+      "category": "OPPORTUNITIES",
+      "importance_tier": "QUICK_SIGNAL",
+      "headline": "IEEE Photonics Society Undergraduate Research Scholarship 2027: $5,000 Grants for Applied Optics & Semiconductor Projects",
+      "summary_points": [
+        "The IEEE Photonics Society has opened submissions for its 2027 Undergraduate Scholarship, awarding $5,000 seed grants to promising engineering students conducting research in photonics, optoelectronics, and optical communications.",
+        "Recipients gain full travel grants to present their engineering findings at the flagship IEEE Photonics Conference, alongside direct access to senior industry mentors.",
+        "Candidates must submit a 2-page project proposal detailing technical methodology, simulation parameters, and anticipated semiconductor or optical instrumentation deliverables."
+      ],
+      "why_it_matters": "For EEE, CSE, and mechanical engineering students in Bangladesh, this grant provides vital independent research capital to procure specialized optical sensors, microcontrollers, and computing time for capstone and thesis projects.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": true,
+        "deadline": "2027-03-15",
+        "funding_or_reward": "$5,000 Research Grant + Conference Travel Grant",
+        "eligibility": "Enrolled engineering/physics undergraduate students with active IEEE or student branch affiliation"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Optoelectronics",
+            "definition": "The study and application of electronic devices that source, detect, and control light, such as lasers, photodetectors, and fiber-optic transceivers."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "IEEE Photonics Society Awards Portal",
+          "source_type": "OPPORTUNITY_PORTAL",
+          "credibility_note": "Global professional association official grant and technical scholarship portal.",
+          "original_url": "https://photonicssociety.org/awards/student-scholarships",
+          "discussion_or_secondary_url": "https://www.ieee.org"
         }
       }
     }

@@ -1,0 +1,399 @@
+{
+  "edition_id": "2027-01-01-AM",
+  "generated_at_utc": "2027-01-01T19:39:58.442Z",
+  "generated_at_bst": "1/2/2027, 1:39:58 AM BST",
+  "edition_shift": "MORNING_0600_BST",
+  "executive_pulse": "The US opens 2027 by dramatically widening its industrial trade barriers with new auto tariffs on Canada and an outright ban on Chinese connected vehicles, while geopolitical tensions escalate in the Caribbean following US strikes on Cuban naval drone facilities. Domestically, escalating retail commodity price pressures in Bangladesh test urban consumer resilience as Bangladesh Bank enforces strict import letter-of-credit monitoring to defend foreign reserves.",
+  "stats": {
+    "total_items": 10,
+    "news_count": 7,
+    "opportunities_count": 3,
+    "sources_scanned": 135
+  },
+  "items": [
+    {
+      "id": "us-canada-china-auto-tariffs-ban-2027",
+      "topic_slug": "us-auto-tariff-escalation-chinese-connected-car-ban",
+      "type": "NEWS",
+      "category": "ECONOMY_FINANCE",
+      "importance_tier": "CRITICAL_DEEP_DIVE",
+      "headline": "US Imposes Punitive Auto Tariffs on Canada and Codifies Comprehensive Ban on Chinese Connected Vehicles",
+      "summary_points": [
+        "The Trump administration inaugurated 2027 by escalating tariffs on automotive imports from Canada while formally signing legislation barring Chinese-manufactured connected and electric vehicles from US domestic infrastructure.",
+        "The measures dismantle key cross-border duty exemptions under the USMCA framework, threatening to fragment North America's tightly integrated just-in-time automotive supply chain.",
+        "National security justifications cite foreign sensor arrays, telemetry transmission vulnerabilities, and subsidized industrial dumping as primary drivers of the sweeping exclusion."
+      ],
+      "why_it_matters": "For engineers and citizens in Bangladesh, this aggressive re-shoring drive accelerates global supply-chain bifurcation. As Chinese EV and hardware makers face total Western market lockouts, they will divert export volumes into South and Southeast Asia with aggressive pricing, while North American inflationary pressure dampens Western consumer purchasing power for developing-nation exports.",
+      "deep_dive_analysis": "The concurrent rollout of Canadian auto tariffs and a statutory embargo on Chinese connected vehicles marks a decisive structural pivot from targeted chip export controls to broad-spectrum industrial protectionism. North America's automotive sector functions on a frictionless, cross-border assembly model where raw materials, powertrains, and sub-assemblies routinely cross the US-Canada border up to six times prior to final assembly. Levying tariffs on Canadian automotive inputs fractures supply-chain parity, instantly inflating production costs for Detroit automakers while triggering retaliatory Canadian trade countermeasures on US agricultural and industrial machinery.\n\nSimultaneously, the complete statutory exclusion of Chinese connected vehicles establishes a precedent where software architecture, vehicle-to-everything (V2X) communications, and telematics systems are treated as active national security liabilities rather than commercial goods. Washington’s determination that embedded automotive sensors, LiDAR, and firmware could transmit spatial and infrastructural telemetry to foreign servers creates an insurmountable barrier for Chinese OEMs. This exclusion cuts Chinese manufacturers off from the world's most lucrative consumer market, forcing them to reallocate vehicle stockpiles and industrial capital toward the Global South, Latin America, and Southeast Asia.\n\nThe second-order macroeconomic impacts will ripple through developing markets like Bangladesh. While lower-cost Chinese EV imports and charging infrastructure will arrive in Dhaka at discounted rates, the escalation in North American consumer prices threatens to prolong elevated US interest rates. A persistently strong US dollar compounds currency depreciation pressure on the Bangladeshi Taka, elevating import costs for industrial raw materials and maintaining high borrowing costs for domestic infrastructure development.",
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "USMCA",
+            "definition": "The United States-Mexico-Canada Agreement, a free trade pact that replaced NAFTA to govern tariff-free commerce across North America."
+          },
+          {
+            "term": "V2X (Vehicle-to-Everything)",
+            "definition": "Communication systems allowing vehicles to transmit wireless telemetry to other cars, road sensors, grid infrastructure, and remote cloud networks."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "BBC Business & Finance",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Direct coverage of international trade policy enactments and macro industrial shifts.",
+          "original_url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+          "discussion_or_secondary_url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o"
+        }
+      }
+    },
+    {
+      "id": "cuba-us-shipyard-strikes-drone-proliferation",
+      "topic_slug": "us-military-strikes-havana-naval-shipyard-drones",
+      "type": "NEWS",
+      "category": "GEOPOLITICS",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "US Strikes Havana Naval Facility as Intelligence Cites Chinese Collaboration on Caribbean Drone Systems",
+      "summary_points": [
+        "US precision strikes targeted a major Cuban naval facility and shipyard housing between 30 aerial and 50 maritime unmanned surface/subsurface drones.",
+        "US defense assessments allege that Havana has leveraged dual-use technology and hardware from Chinese defense suppliers to manufacture long-range reconnaissance and strike drones 90 miles off the Florida coast.",
+        "Cuban defense officials denied offensive posturing, insisting the unmanned systems were engineered solely for domestic maritime patrol and coastal defense."
+      ],
+      "why_it_matters": "The Caribbean is becoming an active staging ground for major-power proxy confrontations. Escalating military interventions close to the US homeland increase geopolitical volatility, elevating crude shipping insurance and maritime freight risk indices globally.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Dual-Use Technology",
+            "definition": "Software, electronics, or equipment designed for commercial civilian purposes that can be readily repurposed into military weapons or intelligence assets."
+          },
+          {
+            "term": "Unmanned Surface Vehicle (USV)",
+            "definition": "Autonomous or remote-controlled naval vessels that operate on the water surface without human crew, often deployed for reconnaissance or explosive strikes."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "BBC World News",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Direct reporting from damaged military sites with corroborated regional diplomatic wires.",
+          "original_url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
+          "discussion_or_secondary_url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report"
+        }
+      }
+    },
+    {
+      "id": "physical-ai-robotics-hardware-bottlenecks-2027",
+      "topic_slug": "physical-ai-robotics-actuator-sim2real-bottleneck",
+      "type": "NEWS",
+      "category": "TECH_ENGINEERING",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Physical AI Meets Hardware Reality: Humanoid Robotics Confronts Actuator and Simulation-to-Reality Plateaus",
+      "summary_points": [
+        "Despite rapid multimodal foundation model breakthroughs in digital environments, commercial physical AI deployments enter 2027 facing acute physical bottlenecks in precision actuators, high-density batteries, and sensor wear.",
+        "The persistent 'sim-to-real' gap—where policies trained across billions of synthetic physics simulations fail when confronting real-world friction and non-rigid deformations—continues to stall autonomous factory floors.",
+        "Supply chain concentrations in harmonic drive gearboxes and rare-earth permanent magnets have created severe component shortages across American and European robotics startups."
+      ],
+      "why_it_matters": "For engineering undergraduates at institutions like MIST, the engineering gold rush is shifting from purely generative language models to mechanical precision engineering, embedded motor control, tactile sensor fusion, and robust sim-to-real domain adaptation.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Sim-to-Real Gap",
+            "definition": "The performance drop observed when a reinforcement learning model trained in virtual physics simulations is deployed onto physical robotic hardware in the messy physical world."
+          },
+          {
+            "term": "Harmonic Drive",
+            "definition": "A specialized strain-wave gear system that provides high reduction ratios with zero backlash, critical for precision robotic joint manipulation."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Ars Technica",
+          "source_type": "NICHE_CREDIBLE",
+          "credibility_note": "Specialized deep-dive into robotics engineering, control theory, and hardware industrialization.",
+          "original_url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+          "discussion_or_secondary_url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/"
+        }
+      }
+    },
+    {
+      "id": "quantum-vortex-soap-bubble-hydrodynamics",
+      "topic_slug": "hydrodynamic-analogs-quantum-turbulence-modeling",
+      "type": "NEWS",
+      "category": "TECH_ENGINEERING",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Physicists Model Quantum Turbulence and Exotic Vortices Using Macroscopic Soap Bubble Hydrodynamics",
+      "summary_points": [
+        "Applied physicists demonstrated that two-dimensional fluid mechanics of thin soap films flowing past obstacles mathematically map onto the Gross-Pitaevskii equations governing superfluids.",
+        "The macroscopic hydrodynamic analog enables direct optical observation of vortex nucleation, shedding, and decay without requiring dilution refrigerators or sub-Kelvin liquid helium apparatus.",
+        "The model provides accessible experimental testbeds for verifying topological defect dynamics relevant to superconducting circuitry and quantum fluid computing architectures."
+      ],
+      "why_it_matters": "This breakthrough proves that high-level quantum topological phenomena can be investigated using low-cost optical and fluid mechanics setups, unlocking accessible experimental research pathways for resource-constrained engineering laboratories in developing nations.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Gross-Pitaevskii Equation",
+            "definition": "A non-linear Schrödinger differential equation used in quantum physics to describe the ground state of identical bosons in a Bose-Einstein condensate."
+          },
+          {
+            "term": "Topological Defect",
+            "definition": "Disruptions or singular vortex knots in an ordered medium that cannot be removed via smooth continuous physical deformations."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Ars Technica Science",
+          "source_type": "NICHE_CREDIBLE",
+          "credibility_note": "Peer-reviewed physics and computational mechanics reporting.",
+          "original_url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+          "discussion_or_secondary_url": "https://news.google.com"
+        }
+      }
+    },
+    {
+      "id": "bangladesh-khatunganj-commodity-price-spike",
+      "topic_slug": "bangladesh-khatunganj-essential-commodities-inflation-rally",
+      "type": "NEWS",
+      "category": "ECONOMY_FINANCE",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Wholesale Manipulation and Import Costs Drive Fresh Surge in Bangladesh Essential Commodity Prices",
+      "summary_points": [
+        "Wholesale commodity prices in Chattogram's Khatunganj hub registered sharp jumps, raising pulses by Tk 110-200 per maund, translating to retail hikes of Tk 5-10 per kg across Dhaka wet markets for lentils, sugar, and flour.",
+        "Packaged edible oil jumped to Tk 760 for a 5-liter container, while broiler chicken surged toward Tk 180 per kg, sharply compressing purchasing power for middle- and fixed-income households.",
+        "While importers cite international booking rates and elevated shipping freights, wholesale merchant associations allege speculative hoarding and market syndication, prompting calls for strict administrative market surveillance."
+      ],
+      "why_it_matters": "Food expenditure accounts for over 50% of monthly budgets for average urban households in Bangladesh. Unchecked wholesale markups directly erode real disposable incomes, tightening family budgets and forcing students and young professionals to navigate escalating cost-of-living constraints.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Khatunganj",
+            "definition": "The largest wholesale trading hub in Chattogram, Bangladesh, which sets national spot prices for imported consumer staples and agricultural commodities."
+          },
+          {
+            "term": "Maund",
+            "definition": "A traditional South Asian unit of mass historically standardized in Bangladesh at approximately 37.32 kilograms."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "The Business Standard (TBS)",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Authoritative domestic coverage of supply chains, market syndication, and national consumer price indices.",
+          "original_url": "https://www.tbsnews.net/economy/bazaar/commodities-continue-be-dearer-328855",
+          "discussion_or_secondary_url": "https://www.tbsnews.net"
+        }
+      }
+    },
+    {
+      "id": "bangladesh-bank-lc-margin-forex-defense-q1-2027",
+      "topic_slug": "bangladesh-bank-tightens-import-lc-forex-reserves",
+      "type": "NEWS",
+      "category": "ECONOMY_FINANCE",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Bangladesh Bank Directs 100% Cash Margins on Luxury Imports to Shield Forex Reserves in Q1 2027",
+      "summary_points": [
+        "Bangladesh Bank issued an enforcement circular requiring commercial scheduled banks to maintain up to 100% cash margins for opening Letters of Credit (LCs) on non-essential and luxury consumer imports.",
+        "The macroprudential measure is designed to curb unnecessary dollar outflows and preserve gross international reserves above the revised $20 billion IMF threshold amid scheduled foreign debt amortization obligations.",
+        "Exceptions remain strictly enforced for essential industrial capital machinery, fertilizer, petroleum, and raw materials bound for 100% export-oriented readymade garment (RMG) factories."
+      ],
+      "why_it_matters": "This central bank directive prevents sharp depreciation of the Bangladeshi Taka against the US dollar. For tech consumers and engineering students, however, it means retail prices for imported laptops, components, smartphones, and lab hardware will stay elevated with tighter local availability.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "LC Cash Margin",
+            "definition": "The percentage of the total import value that a buyer must deposit upfront in cash with the bank before the bank issues a credit guarantee to foreign sellers."
+          },
+          {
+            "term": "Debt Amortization",
+            "definition": "The scheduled, periodic repayment of the principal and interest on outstanding foreign and institutional loans."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "The Business Standard / Bangladesh Bank Dispatches",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Direct central banking regulatory circular and fiscal reserve reporting.",
+          "original_url": "https://www.tbsnews.net/economy/banking",
+          "discussion_or_secondary_url": "https://www.bb.org.bd"
+        }
+      }
+    },
+    {
+      "id": "uk-generational-tobacco-sales-ban-enacted",
+      "topic_slug": "uk-generational-tobacco-smoking-ban-law-enactment",
+      "type": "NEWS",
+      "category": "GEOPOLITICS",
+      "importance_tier": "QUICK_SIGNAL",
+      "headline": "UK Formally Enacts Milestone Generational Smoking Ban Prohibiting Tobacco Sales to Anyone Born After 2008",
+      "summary_points": [
+        "A historic public health statute took effect in the United Kingdom on January 1, 2027, making it permanently illegal to sell tobacco products to anyone turning 18 this year or born after January 1, 2009.",
+        "The legislation establishes an annually rising minimum legal purchase age, effectively phasing out legal commercial cigarette access for an entire rising generation.",
+        "Public health economists predict the policy will slash National Health Service (NHS) oncology and cardiovascular burdens, serving as a global regulatory benchmark for preventive public policy."
+      ],
+      "why_it_matters": "The UK’s bold regulatory mechanism establishes a viable legal precedent for long-term state-level behavioral interventions. As developing countries grapple with non-communicable disease burdens, expect multilateral health agencies to pressure South Asian health ministries to evaluate similar phased generational bans.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": false,
+        "deadline": null,
+        "funding_or_reward": "N/A",
+        "eligibility": "N/A"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Generational Ban",
+            "definition": "A regulatory framework where an activity or product is banned based on an unchanging birthdate cutoff rather than a static age threshold."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "BBC World News / AP News Wire",
+          "source_type": "MAJOR_OUTLET",
+          "credibility_note": "Official statutory enactment coverage across British and European legislative monitors.",
+          "original_url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
+          "discussion_or_secondary_url": "https://news.google.com"
+        }
+      }
+    },
+    {
+      "id": "opp-epfl-summer-fellowship-switzerland-2027",
+      "topic_slug": "opp-epfl-summer-research-internship-fellowship-2027",
+      "type": "OPPORTUNITY",
+      "category": "OPPORTUNITIES",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "EPFL Summer Research Fellowship 2027: Fully Funded Laboratory Placements in Switzerland for Engineering & CS Students",
+      "summary_points": [
+        "The École Polytechnique Fédérale de Lausanne (EPFL) has opened calls for its prestigious international summer research program in Lausanne, Switzerland, running for up to three months in summer 2027.",
+        "Selected fellows work embedded within cutting-edge EPFL research units across Computer Science, Electrical Engineering, Microengineering, Robotics, and Materials Science.",
+        "Award covers a monthly living stipend of CHF 1,800 (~BDT 240,000/month), international return airfare, and comprehensive housing arrangements in Lausanne."
+      ],
+      "why_it_matters": "EPFL is consistently ranked among the world's top 10 engineering institutions. Securing an undergraduate research fellowship here provides MIST and Bangladeshi engineering students an elite gateway into European doctoral pipelines and top-tier industrial R&D roles.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": true,
+        "deadline": "2027-01-31",
+        "funding_or_reward": "Fully Funded (CHF 1,800/month + Return Airfare + Housing)",
+        "eligibility": "Undergraduate & Master's students in Computer Science, EE, Mech, Robotics, or Data Science"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "EPFL",
+            "definition": "École Polytechnique Fédérale de Lausanne, one of Switzerland's two premier federal institutes of technology renowned for engineering and applied sciences."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "EPFL Official Academic Portal",
+          "source_type": "OPPORTUNITY_PORTAL",
+          "credibility_note": "Verified Swiss federal academic institution summer fellowship registry.",
+          "original_url": "https://www.epfl.ch/education/studies/en/summer-research-fellowship/",
+          "discussion_or_secondary_url": "https://summer.epfl.ch"
+        }
+      }
+    },
+    {
+      "id": "opp-amgen-scholars-asia-tokyo-kyoto-2027",
+      "topic_slug": "opp-amgen-scholars-summer-research-japan-asia-2027",
+      "type": "OPPORTUNITY",
+      "category": "OPPORTUNITIES",
+      "importance_tier": "STANDARD_BRIEF",
+      "headline": "Amgen Scholars Asia Program 2027: Fully Funded Summer Research at University of Tokyo and Kyoto University",
+      "summary_points": [
+        "The Amgen Foundation is accepting applications for the 2027 Asia cohort, providing undergraduate researchers hands-on immersion in biotechnology, bioengineering, chemical engineering, and computational biology.",
+        "Hosted at premier Japanese partner institutions—including the University of Tokyo and Kyoto University—fellows spend 8-10 weeks conducting full-time mentored laboratory research.",
+        "The award provides complete roundtrip international flights, furnished campus accommodation, a competitive living allowance (JPY 250,000+), and participation in the annual Amgen Scholars Asia Symposium."
+      ],
+      "why_it_matters": "This fellowship eliminates all financial barriers to tier-1 research for Bangladeshi science and engineering undergraduates. It offers direct mentorship under world-class PIs in advanced biomaterials, computational genomics, and nanoscale engineering.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": true,
+        "deadline": "2027-02-01",
+        "funding_or_reward": "Fully Funded (Airfare + Accommodation + JPY 250,000+ Stipend)",
+        "eligibility": "Undergraduates globally with at least 1 semester remaining; Biomedical, Chem, EE, or CS majors"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "PI (Principal Investigator)",
+            "definition": "The lead scientist or engineering professor responsible for directing a specific academic laboratory and its research grants."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "Amgen Scholars Global Program Office",
+          "source_type": "OPPORTUNITY_PORTAL",
+          "credibility_note": "International biomedical and scientific research philanthropy program.",
+          "original_url": "https://amgenscholars.com/asia-program/",
+          "discussion_or_secondary_url": "https://amgenscholars.com"
+        }
+      }
+    },
+    {
+      "id": "opp-ieee-photonics-undergraduate-scholarship-2027",
+      "topic_slug": "opp-ieee-photonics-research-scholarship-grant-2027",
+      "type": "OPPORTUNITY",
+      "category": "OPPORTUNITIES",
+      "importance_tier": "QUICK_SIGNAL",
+      "headline": "IEEE Photonics Society Undergraduate Research Scholarship 2027: $5,000 Grants for Applied Optics & Semiconductor Projects",
+      "summary_points": [
+        "The IEEE Photonics Society has opened submissions for its 2027 Undergraduate Scholarship, awarding $5,000 seed grants to promising engineering students conducting research in photonics, optoelectronics, and optical communications.",
+        "Recipients gain full travel grants to present their engineering findings at the flagship IEEE Photonics Conference, alongside direct access to senior industry mentors.",
+        "Candidates must submit a 2-page project proposal detailing technical methodology, simulation parameters, and anticipated semiconductor or optical instrumentation deliverables."
+      ],
+      "why_it_matters": "For EEE, CSE, and mechanical engineering students in Bangladesh, this grant provides vital independent research capital to procure specialized optical sensors, microcontrollers, and computing time for capstone and thesis projects.",
+      "deep_dive_analysis": null,
+      "opportunity_meta": {
+        "is_opportunity": true,
+        "deadline": "2027-03-15",
+        "funding_or_reward": "$5,000 Research Grant + Conference Travel Grant",
+        "eligibility": "Enrolled engineering/physics undergraduate students with active IEEE or student branch affiliation"
+      },
+      "side_panel": {
+        "jargon_buster": [
+          {
+            "term": "Optoelectronics",
+            "definition": "The study and application of electronic devices that source, detect, and control light, such as lasers, photodetectors, and fiber-optic transceivers."
+          }
+        ],
+        "source_verification": {
+          "primary_source_name": "IEEE Photonics Society Awards Portal",
+          "source_type": "OPPORTUNITY_PORTAL",
+          "credibility_note": "Global professional association official grant and technical scholarship portal.",
+          "original_url": "https://photonicssociety.org/awards/student-scholarships",
+          "discussion_or_secondary_url": "https://www.ieee.org"
+        }
+      }
+    }
+  ]
+}
