@@ -1,65 +1,5 @@
 [
   {
-    "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo",
-    "title": "Bank of Japan Hikes Policy Rates to Multi-Decade High, Accelerating Global Yen Carry Trade Unwind",
-    "topic_slug": "bank-of-japan-rate-hike-yen-carry-trade-unwind",
-    "timestamp": "2026-12-19T04:42:11.940Z"
-  },
-  {
-    "url": "https://www.bb.org.bd/mediaroom/circulars/brpd/dec182026.pdf",
-    "title": "Bangladesh Bank Slashes Single-Borrower Exposure Limits to 15% to Contain Systemic Corporate Concentration",
-    "topic_slug": "bangladesh-bank-single-borrower-exposure-banking-act",
-    "timestamp": "2026-12-19T04:42:11.940Z"
-  },
-  {
-    "url": "https://www.japantimes.co.jp/news/2026/12/19/national/japan-defense-budget-overhaul/",
-    "title": "Japan Approves Record $410 Billion Multi-Year Defense Overhaul and Counterstrike Architecture",
-    "topic_slug": "japan-record-defense-spending-security-overhaul",
-    "timestamp": "2026-12-19T04:42:11.940Z"
-  },
-  {
-    "url": "https://www.tbsnews.net/bangladesh/energy/berc-issues-automated-monthly-fuel-pricing-order",
-    "title": "BERC Mandates Formula-Based Monthly Fuel and Power Adjustment to Eliminate Hidden Subsidies",
-    "topic_slug": "berc-automated-monthly-fuel-electricity-tariff-pass-through",
-    "timestamp": "2026-12-19T04:42:11.940Z"
-  },
-  {
-    "url": "https://www.reuters.com/world/europe/ukraine-strikes-kerch-rail-bridge-crimea-drone-swarm-2026",
-    "title": "Ukraine Strikes Kerch Strait Railway Link in Coordinated 300-Drone Swarm Operation",
-    "topic_slug": "ukraine-kerch-bridge-drone-swarm-strike",
-    "timestamp": "2026-12-19T04:42:11.940Z"
-  },
-  {
-    "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-    "title": "US State Department Takes Global Internal Systems Offline Following Windows Kernel Zero-Day Incursion",
-    "topic_slug": "us-state-dept-windows-kernel-zero-day-breach",
-    "timestamp": "2026-12-19T04:42:11.940Z"
-  },
-  {
-    "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-    "title": "Chemists Achieve Ambient CO2 Catalysis to Synthesize Fully Mineral-Recyclable Thermoplastics",
-    "topic_slug": "carbon-dioxide-ambient-direct-polymerization-plastics",
-    "timestamp": "2026-12-19T04:42:11.940Z"
-  },
-  {
-    "url": "https://inf.ethz.ch/studies/summer-research-fellowship.html",
-    "title": "ETH Zurich Student Summer Research Fellowship (SSR) 2027: Fully Funded STEM Placement in Switzerland",
-    "topic_slug": "opp-eth-zurich-summer-research-fellowship-2027",
-    "timestamp": "2026-12-19T04:42:11.940Z"
-  },
-  {
-    "url": "https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/",
-    "title": "Rhodes Scholarship at Oxford University (Global & South Asia Constituency): Complete Postgraduate Funding",
-    "topic_slug": "opp-rhodes-scholarship-oxford-bangladesh-2028",
-    "timestamp": "2026-12-19T04:42:11.940Z"
-  },
-  {
-    "url": "https://bhtpa.gov.bd/site/notices/vlsi-fellowship-2027",
-    "title": "BHTPA & ICT Division Launch National VLSI & Semiconductor Design Fellowship 2027",
-    "topic_slug": "opp-bhtpa-ict-division-vlsi-semiconductor-fellowship-2027",
-    "timestamp": "2026-12-19T04:42:11.940Z"
-  },
-  {
     "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
     "title": "Romania Accuses Russia of Striking Three Commercial Cargo Ships Inside NATO Territorial Waters",
     "topic_slug": "romania-nato-black-sea-cargo-strike",
@@ -538,5 +478,65 @@
     "title": "IEEE Photonics Society Undergraduate Research Scholarship 2027: $5,000 Grants for Applied Optics & Semiconductor Projects",
     "topic_slug": "opp-ieee-photonics-research-scholarship-grant-2027",
     "timestamp": "2027-01-01T19:39:58.442Z"
+  },
+  {
+    "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+    "title": "Direct US-Israeli Strikes Hit Iranian Leadership Nodes; Tehran Retaliates as Gulf Airspace Closes",
+    "topic_slug": "us-israel-iran-strikes-escalation-strait-of-hormuz-energy",
+    "timestamp": "2027-01-02T05:39:52.586Z"
+  },
+  {
+    "url": "https://www.tbsnews.net",
+    "title": "NBR Mandates 100% Digital e-Return Filing for Salaried Professionals and Trade License Holders",
+    "topic_slug": "bangladesh-nbr-mandatory-digital-ereturn-rollout-2027",
+    "timestamp": "2027-01-02T05:39:52.586Z"
+  },
+  {
+    "url": "https://www.bb.org.bd",
+    "title": "Bangladesh Bank Adjusts Crawling Peg Upper Bound to 123 BDT/USD Amid Gulf Crisis",
+    "topic_slug": "bangladesh-bank-crawling-peg-remittance-dollar-liquidity",
+    "timestamp": "2027-01-02T05:39:52.586Z"
+  },
+  {
+    "url": "https://petrobangla.org.bd",
+    "title": "Petrobangla Diverts Gas Feedstock to Fertilizer Plants, Curtailing Industrial Captive Power",
+    "topic_slug": "bangladesh-petrobangla-gas-rationing-captive-power-fertilizer",
+    "timestamp": "2027-01-02T05:39:52.586Z"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYkxnUV9HWnFNNkxTUHpncndUcWFiSjQtaTNKNzRscTd5QmE0TzZXVG1nREdkUW9GQWpiZkdMVXBqUHJjay1lWUVDbUZ1dGFuRDRyUUtPcFZKT0ZmSHJLN1ZzQzQzUkl5ZmhodEtKSF80M2ZrLWpIVXMxQ3owMHpTWEFlcGR3UlZzLVhWTlhGbDIyemNlN2NRd0kzRzV2QWhRQmxnYzVoUE4zTmhwV3RIczRCMzUzYUhzWk81MkRpSndyNnBwVkM5UnAybmw1YU1B",
+    "title": "Himalayan Avalanche Kills at Least 72 in Indian Kashmir; Highlights Early-Warning Gaps",
+    "topic_slug": "kashmir-himalayan-avalanche-disaster-early-warning-failure",
+    "timestamp": "2027-01-02T05:39:52.586Z"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+    "title": "Microelectrode Array Calibration Accelerates Speech Decoding in Motor Cortex Implants",
+    "topic_slug": "neural-implant-microelectrode-speech-motor-cortex-decoding",
+    "timestamp": "2027-01-02T05:39:52.586Z"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+    "title": "Rushed Automated AI Patching Triggers Systemic Cloud Outages Across Global Enterprise Infrastructure",
+    "topic_slug": "cybersecurity-automated-patching-ai-discovered-vulnerabilities",
+    "timestamp": "2027-01-02T05:39:52.586Z"
+  },
+  {
+    "url": "https://www.mpi-sws.org/internships/",
+    "title": "Max Planck Institutes for Informatics & Software Systems (MPI) Summer Research Internship 2027",
+    "topic_slug": "opp-max-planck-computer-science-summer-internship-2027",
+    "timestamp": "2027-01-02T05:39:52.586Z"
+  },
+  {
+    "url": "https://vsrp.kaust.edu.sa/",
+    "title": "KAUST Visiting Student Research Program (VSRP) 2027: Fully Funded International Labs",
+    "topic_slug": "opp-kaust-vsrp-undergraduate-research-fellowship-2027",
+    "timestamp": "2027-01-02T05:39:52.586Z"
+  },
+  {
+    "url": "https://big.gov.bd",
+    "title": "Bangabandhu Innovation Grant (BIG) 2027: BDT 1,000,000 Equity-Free Seed Capital for Student Tech Startups",
+    "topic_slug": "opp-bangladesh-ict-big-university-innovation-grant-2027",
+    "timestamp": "2027-01-02T05:39:52.586Z"
   }
 ]
